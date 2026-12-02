@@ -25,6 +25,7 @@ export default function Guias() {
           <div className="guias">
             {GUIAS.map((g) => (
               <Link key={g.slug} href={`/guias/${g.slug}`} className="guia">
+                {g.imagen && <img src={g.imagen} alt={g.imagenAlt || g.titulo} className="guia-foto" loading="lazy" width={1200} height={630} />}
                 <b>{g.titulo}</b>
                 <span>{g.resumen}</span>
               </Link>

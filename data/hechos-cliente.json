@@ -1,0 +1,20 @@
+{
+ "cliente": "CyM Propiedades",
+ "fuente": "lib/sitio.ts (DESCRIPCION), data/cartera-cym.json (conteo de cympropiedades.cl al 2026-12-01) y memoria hub-cym.md, 2-12-2026",
+ "hechos": [
+  "CyM Propiedades es una corredora de propiedades de Santiago de Chile especializada en la venta de casas en Vitacura, La Dehesa (Lo Barnechea), San Carlos de Apoquindo (Las Condes), Las Condes y La Reina.",
+  "CyM acompaña a propietarios y compradores en todo el proceso: tasación sin costo, publicación, visitas, negociación y cierre.",
+  "CyM trabaja con una base de más de 100.000 compradores y tiene 12 años en el mercado.",
+  "Oficina de CyM: Av. La Dehesa 1844, of. 313, Torre Norte (Lo Barnechea). Sitio oficial: cympropiedades.cl.",
+  "CyM tiene un corredor o director por zona (Vitacura, La Dehesa, San Carlos de Apoquindo, Las Condes y La Reina, departamentos).",
+  "Cartera de CyM publicada en cympropiedades.cl al 2026-12-01: 801 propiedades en venta en total; Vitacura: 171 propiedades en venta (144 casas); La Dehesa: 326 propiedades en venta (284 casas); San Carlos de Apoquindo: 62 propiedades en venta (61 casas); Las Condes: 252 propiedades en venta (198 casas); La Reina: 48 propiedades en venta (46 casas).",
+  "Los precios de las propiedades de CyM citados en las guías son precios publicados en las fichas oficiales de cympropiedades.cl (precio publicado, no precio de venta).",
+  "Las guías pueden citar conteos, medianas y cruces calculados sobre el catálogo publicado de CyM en cympropiedades.cl (por ejemplo, Vitacura al 30-11-2026: 149 casas con precio en UF y superficie publicada; casa típica UF 19.890, 170 m² construidos y 325 m² de terreno; mediana UF 55 por m² de terreno). Son datos propios reales, no una encuesta; deben decir que salen del catálogo publicado y su fecha.",
+  "Las cifras con su fuente enlazada en la misma oración (Banco Central, CMF, SII, CChC, INE, municipalidades, MINVU, prensa como Emol, La Tercera, Diario Financiero, BioBioChile, El Diario Inmobiliario, Colliers, GfK, TINSA) son válidas."
+ ],
+ "no_usar": [
+  "arriendo",
+  "comisiones",
+  "otras corredoras o portales nombrados"
+ ]
+}

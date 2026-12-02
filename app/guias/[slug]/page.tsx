@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const g = guia((await params).slug)
   if (!g) return {}
   const titulo = g.tituloSeo || `${g.titulo} | CyM`
-  return { title: titulo, description: g.descripcion, alternates: { canonical: `/guias/${g.slug}` }, openGraph: { title: titulo, description: g.descripcion, url: `/guias/${g.slug}`, type: 'article', images: ['/og-cym.png'] } }
+  return { title: titulo, description: g.descripcion, alternates: { canonical: `/guias/${g.slug}` }, openGraph: { title: titulo, description: g.descripcion, url: `/guias/${g.slug}`, type: 'article', images: [g.imagen || '/og-cym.png'] } }
 }
 
 export default async function PaginaGuia({ params }: Props) {
@@ -41,6 +41,12 @@ export default async function PaginaGuia({ params }: Props) {
           <p className="sobretitulo">Guía · CyM Propiedades</p>
           <h1>{g.titulo}</h1>
           {g.descripcion && <p className="guia-bajada">{g.descripcion}</p>}
+          {g.imagen && (
+            <figure className="guia-portada">
+              <img src={g.imagen} alt={g.imagenAlt || g.titulo} width={1200} height={630} />
+              {g.imagenCredito && <figcaption>{g.imagenCredito}</figcaption>}
+            </figure>
+          )}
         </div>
         <div className="contenedor guia-grid">
           {indice.length > 2 && (
@@ -68,7 +74,7 @@ export default async function PaginaGuia({ params }: Props) {
         data={{
           '@context': 'https://schema.org',
           '@graph': [
-            { '@type': 'Article', headline: g.titulo, description: g.descripcion, url, inLanguage: 'es-CL', author: { '@id': `${SITIO.url}/#cym` }, publisher: { '@id': `${SITIO.url}/#cym` } },
+            { '@type': 'Article', headline: g.titulo, description: g.descripcion, url, image: `${SITIO.url}${g.imagen || '/og-cym.png'}`, inLanguage: 'es-CL', author: { '@id': `${SITIO.url}/#cym` }, publisher: { '@id': `${SITIO.url}/#cym` } },
             {
               '@type': 'BreadcrumbList',
               itemListElement: [

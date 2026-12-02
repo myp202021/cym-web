@@ -10,6 +10,11 @@ const fs = require('fs')
 const path = require('path')
 const largo = require('./lib/largo.cjs')
 const { verificarFuentes } = require('./lib/verificar-fuentes.cjs')
+// 2-12-2026 (regla de Christopher: ningún contenido inventado; imagen destacada obligatoria)
+const C = require('./lib/chequeo-contenido')
+const { imagenGuia } = require('./lib/imagen-guia.cjs')
+const HECHOS = require('../../data/hechos-cliente.json')
+const PRUEBA = process.env.PRUEBA === '1'
 
 const RAIZ = path.join(__dirname, '..', '..')
 const GUIAS = path.join(RAIZ, 'data', 'guias.json')
@@ -125,7 +130,7 @@ const REGLAS = `Escribes para CyM Propiedades, corredora de propiedades del sect
 - La fuente va enlazada dentro de la frase ("según <a ...>la CChC</a>, ..."), nunca como palabra suelta al final del párrafo ni entre paréntesis sin contexto.
 - Normas y zonas: atribuye cada norma solo al sector que el dato nombra; no la extiendas a otros barrios.
 - Los subtítulos <h3> nunca repiten el título de la sección.
-- HTML simple: p, h3, ul, ol, li, strong, table, thead, tbody, tr, th, td, a. Sin estilos ni clases.`
+- HTML simple: p, h3, ul, ol, li, strong, table, thead, tbody, tr, th, td, a. Sin estilos ni clases.` + C.REGLAS_PROMPT
 
 async function chatJSON(sistema, usuario, maxTokens) {
   const j = await openai('chat/completions', { model: MODELO, temperature: 0.4, max_tokens: maxTokens, response_format: { type: 'json_object' }, messages: [{ role: 'system', content: sistema }, { role: 'user', content: usuario }] })
@@ -246,10 +251,24 @@ async function main() {
   const malo = todo.match(PROHIBIDO)
   if (malo) throw new Error('El artículo rompe una regla de CyM ("' + malo[0] + '"): no se publica.')
 
+  // Chequeo anti-invención (gpt-4o): revisa y corrige hasta 3 veces el cuerpo y las FAQ; si no pasa, no se publica
+  const unido = html + '\n<section id="faq-guia">\n' + art.faq.map((f) => `<h3>${f.q}</h3>\n<p>${f.a}</p>`).join('\n') + '\n</section>'
+  const chk = await C.revisarYCorregir({ titulo: art.titulo, html: unido, cliente: HECHOS.cliente, hechos: HECHOS.hechos, openaiKey: KEY, fetch })
+  if (!chk.ok) throw new Error('Contenido inventado tras 3 correcciones: no se publica (' + chk.problemas.map((p) => p.tipo + ': ' + String(p.frase).slice(0, 100)).join(' | ') + ')')
+  const corte = chk.html.indexOf('<section id="faq-guia">')
+  if (corte < 0) throw new Error('El chequeo perdió las FAQ: no se publica')
+  html = chk.html.slice(0, corte).trim()
+  art.faq = [...chk.html.slice(corte).matchAll(/<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g)].map((m) => ({ q: m[1].trim(), a: m[2].trim() }))
+  if (PROHIBIDO.test(html)) throw new Error('La corrección rompió una regla de CyM: no se publica.')
+  largo.exigirLargo(html)
+
   const slug = slugify(art.titulo)
   if (guias.some((g) => g.slug === slug)) throw new Error('Slug repetido: ' + slug)
   const resumen = texto(html.match(/<p>[\s\S]*?<\/p>/)[0]).slice(0, 300)
   const guia = { slug, titulo: art.titulo, descripcion: art.descripcion, resumen, html, faq: art.faq, comuna: t.comuna, tema: t.tema, ia: t.ia || null, fecha: new Date().toISOString().slice(0, 10) }
+  // Imagen destacada obligatoria (foto CC0 en public/guias/<slug>.jpg); sin imagen no se publica
+  if (!(await imagenGuia(guia, { prueba: PRUEBA }))) throw new Error('Sin imagen destacada: no se publica')
+  if (PRUEBA) { console.log(`🧪 PRUEBA=1: guía generada, revisada (anti-invención OK) y con foto elegida; NO se publica (${largo.palabras(html)} palabras)`); return }
   guias.unshift(guia)
   fs.writeFileSync(GUIAS, JSON.stringify(guias, null, 2) + '\n')
   console.log(`OK: ${SITIO}/guias/${slug} — ${largo.palabras(html)} palabras, ${(html.match(/href="https?:/g) || []).length} enlaces externos`)
