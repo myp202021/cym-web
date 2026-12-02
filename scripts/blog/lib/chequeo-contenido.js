@@ -33,6 +33,8 @@ var DUROS = [
 
 function texto(html) { return String(html || '').replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&#8220;|&#8221;|&ldquo;|&rdquo;/g, '"').replace(/&laquo;/g, '«').replace(/&raquo;/g, '»').replace(/&[#\w]+;/g, ' ').replace(/\s+/g, ' ').trim() }
 
+function normalizar(s) { return String(s || '').toLowerCase().replace(/[«»“”"'‘’()¿?¡!.,;:]/g, ' ').replace(/\s+/g, ' ').trim() }
+
 function revisarDuro(html) {
   var t = texto(html), out = []
   DUROS.forEach(function (d) { var m = t.match(d[0]); if (m) out.push({ tipo: d[1], frase: t.slice(Math.max(0, m.index - 60), m.index + 140) }) })
@@ -85,7 +87,16 @@ async function revisar(o) {
   var llm = o.llm || llmOpenAI(o.openaiKey, o.fetch, o.modelo)
   var duros = revisarDuro(o.html)
   var j = parse(await llm(SYS_REVISOR, pedidoRevision(o), true)) || { problemas: [{ tipo: 'revisor', frase: 'el revisor no devolvió JSON' }] }
-  return duros.concat(j.problemas || [])
+  // 2-12-2026: el revisor a veces devuelve como «frase» los ejemplos de sus instrucciones («según expertos», «estudios muestran»)
+  // aunque no estén en el artículo: solo cuentan los problemas cuya frase aparece de verdad en el texto.
+  var plano = normalizar(texto(o.html))
+  var reales = (j.problemas || []).filter(function (p) {
+    if (p.tipo === 'revisor') return true
+    var f = normalizar(p.frase); if (!f) return false
+    var trozo = f.length > 40 ? f.slice(0, 40) : f
+    return plano.indexOf(trozo) >= 0 || plano.indexOf(f.slice(-40)) >= 0
+  })
+  return duros.concat(reales)
 }
 
 async function revisarYCorregir(o) {
