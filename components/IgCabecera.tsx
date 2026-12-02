@@ -8,7 +8,7 @@ import { IconoWA } from './BotonWhatsApp'
 import { listadoOficial, UBICACION } from '@/lib/igListado'
 import { SITIO, waLink, WHATSAPP_AGENTE } from '@/lib/sitio'
 
-export type Sugerencia = { texto: string; detalle: string; href: string }
+export type Sugerencia = { texto: string; detalle: string; href: string; clave?: string }
 
 export const MENSAJE_IG = 'Hola CyM, te escribo desde Instagram. Busco casa en el sector oriente.'
 const sinTilde = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
@@ -47,7 +47,7 @@ export default function IgCabecera({ sugerencias }: { sugerencias: Sugerencia[] 
   }, [capa])
 
   const codigo = q.trim().match(/^\d{3,5}$/)?.[0]
-  const lista = sugerencias.filter((s) => !q.trim() || sinTilde(s.texto).includes(sinTilde(q.trim())))
+  const lista = sugerencias.filter((s) => !q.trim() || sinTilde(`${s.texto} ${s.clave || ''}`).includes(sinTilde(q.trim())))
   const resultado = listadoOficial({ tipo, ubicacion: Number(comuna), ufDesde: desde, ufHasta: hasta })
 
   function buscar(e: React.FormEvent) {
@@ -94,14 +94,14 @@ export default function IgCabecera({ sugerencias }: { sugerencias: Sugerencia[] 
                 </a>
               </>
             )}
-            <h4>{q.trim() ? 'Comunas y sectores' : 'Más buscados'}</h4>
+            {!(codigo && !lista.length) && <h4>{q.trim() ? 'Comunas y sectores' : 'Más buscados'}</h4>}
             {lista.length ? (
               lista.map((s) => (
                 <a key={s.texto} className="ig-sug" href={s.href}>
                   {s.texto} <small>{s.detalle}</small>
                 </a>
               ))
-            ) : (
+            ) : codigo ? null : (
               <p className="ig-nada">Sin coincidencias. Prueba con los filtros.</p>
             )}
             <h4>Filtros</h4>

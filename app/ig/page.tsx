@@ -39,7 +39,7 @@ export default function PaginaInstagram() {
       <IgCabecera sugerencias={SUGERENCIAS} />
 
       <section className="ig-hero">
-        <Image src="/ig/hero-6054.webp" alt="Casa con jardín y piscina en Lo Barnechea, publicada por CyM Propiedades" fill priority sizes="(max-width: 720px) 100vw, 720px" quality={70} />
+        <Image src="/ig/hero-6054.webp" alt="Casa con jardín y piscina en Lo Barnechea, publicada por CyM Propiedades" fill priority unoptimized sizes="(max-width: 720px) 100vw, 720px" />
         <div className="ig-hero-texto">
           <h1>Casas en venta en el sector oriente</h1>
           <p>Vitacura · Lo Barnechea · Las Condes · La Reina</p>

@@ -58,10 +58,20 @@ export function destacadas(n = 8): Destacada[] {
   return orden.map((p) => ({ ...p, sector: sector(p) }))
 }
 
+// Palabras extra para el buscador (la gente escribe «dehesa», no «Lo Barnechea»).
+const ALIAS: Record<string, string> = {
+  'Casas Lo Barnechea': 'la dehesa los trapenses el arrayan',
+  'San Carlos de Apoquindo': 'sca las condes',
+  'Casas Vitacura': 'santa maria de manquehue lo curro',
+  'Deptos Vitacura': 'departamentos',
+  'Deptos Las Condes': 'departamentos',
+  'Deptos Lo Barnechea': 'departamentos la dehesa',
+  'Sitios Lo Barnechea': 'terrenos la dehesa',
+}
 export const SUGERENCIAS = [
   ...SEGMENTOS.map((s) => ({ texto: s.texto, detalle: `${s.total} en venta`, href: s.href })),
   { texto: 'Casas La Reina', detalle: `${FICHAS.filter((p) => p.tipo === 'Casa' && p.comuna === 'La Reina').length} en venta`, href: listadoOficial({ tipo: 'CA', ubicacion: 57 }) },
   { texto: 'Deptos Las Condes', detalle: `${FICHAS.filter((p) => p.tipo === 'Departamento' && p.comuna === 'Las Condes').length} en venta`, href: listadoOficial({ tipo: 'DE', ubicacion: 132 }) },
   { texto: 'Deptos Lo Barnechea', detalle: `${FICHAS.filter((p) => p.tipo === 'Departamento' && p.comuna === 'Lo Barnechea').length} en venta`, href: listadoOficial({ tipo: 'DE', ubicacion: 141 }) },
   { texto: 'Sitios Lo Barnechea', detalle: `${FICHAS.filter((p) => p.tipo === 'Sitio' && p.comuna === 'Lo Barnechea').length} en venta`, href: listadoOficial({ tipo: 'SI', ubicacion: 141 }) },
-]
+].map((s) => ({ ...s, clave: ALIAS[s.texto] || '' }))
