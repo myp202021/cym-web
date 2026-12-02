@@ -55,7 +55,7 @@ export default function PaginaInstagram() {
       </nav>
 
       <div className="ig-acciones">
-        <BotonWA texto="Escríbenos por WhatsApp" origen="ig_inicio" />
+        <BotonWA texto="WhatsApp" origen="ig_inicio" />
         <BotonLlamar origen="ig_inicio" />
       </div>
 
