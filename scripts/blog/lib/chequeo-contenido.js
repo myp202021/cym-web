@@ -35,6 +35,32 @@ function texto(html) { return String(html || '').replace(/<script[\s\S]*?<\/scri
 
 function normalizar(s) { return String(s || '').toLowerCase().replace(/[«»“”"'‘’()¿?¡!.,;:]/g, ' ').replace(/\s+/g, ' ').trim() }
 
+// 2-12-2026: filtro de precisión. gpt-4o marcaba frases generales sin cifra ni atribución («El marketing digital avanza…») y el
+// corrector nunca convergía. Cada tipo exige su señal mínima en la frase; si no la tiene, no es invención.
+var ATRIB = /seg[uú]n|estudio|expert|especialista|informe|reporte|encuesta|investigaci|datos de|cifras de|analistas|se estima|se calcula|INE|CMF|SII|SENCE|Banco Central|CChC|IAB|Google|Meta|OpenAI|Statista|eMarketer|Nielsen|Kantar|ministerio|subsecretar|universidad|C[aá]mara|asociaci/i
+function plausible(p) {
+  var f = String(p.frase || ''), t = String(p.tipo || '').toLowerCase(), num = /\d/.test(f.replace(/\b(19|20)\d{2}\b/g, ''))
+  if (/^(cifra)$/.test(t)) return num
+  if (/fuente/.test(t)) return ATRIB.test(f) || num
+  if (/^cita$/.test(t)) return /[«"“”»]|dijo|dice|afirm|coment|explic|seña|asegur|relat|cuenta que|testimonio/i.test(f)
+  if (/^persona$/.test(t)) return /[A-ZÁÉÍÓÚ][a-záéíóúñ]+\s+[A-ZÁÉÍÓÚ][a-záéíóúñ]+/.test(f)
+  if (/^caso$/.test(t)) return num || /cliente|empresa|caso|marca|tienda|cl[ií]nica|inmobiliaria|logr|redujo|aument|creci/i.test(f)
+  return true
+}
+
+// Último recurso del corrector: borra del HTML las oraciones exactas que siguen marcadas (solo si están dentro de un nodo de texto).
+function quitarFrases(html, problemas) {
+  var out = html
+  problemas.forEach(function (p) {
+    var f = String(p.frase || '').trim(); if (f.length < 25) return
+    var i = out.indexOf(f); if (i < 0) return
+    var antes = out.lastIndexOf('<', i), cierre = out.lastIndexOf('>', i); if (antes > cierre) return // está dentro de una etiqueta
+    var fin = i + f.length; while (/[\s.;,]/.test(out.charAt(fin)) && out.charAt(fin) !== '<' && fin - i - f.length < 3) fin++
+    out = out.slice(0, i) + out.slice(fin)
+  })
+  return out.replace(/<(p|li|td)([^>]*)>\s*<\/\1>/g, '')
+}
+
 function revisarDuro(html) {
   var t = texto(html), out = []
   DUROS.forEach(function (d) { var m = t.match(d[0]); if (m) out.push({ tipo: d[1], frase: t.slice(Math.max(0, m.index - 60), m.index + 140) }) })
@@ -67,7 +93,7 @@ function pedidoRevision(o) {
     '5. ficticio: entidades con letra o genéricas presentadas como reales («Empresa A», «Líder B», «Herramienta B», «Consultora X»).\n' +
     '6. cifra: porcentajes, montos, cantidades o plazos presentados como dato del mercado SIN fuente verificable nombrada en la misma oración (organismo, ley o artículo). NO marques: valores legales con su ley o artículo, hechos del cliente, años, números de artículos de ley, cantidades del propio texto («5 pasos»).\n' +
     '7. fuente_vaga: «según expertos», «estudios muestran», «un informe del sector», o un organismo (INE, SENCE, DT, CMF…) al que se atribuye una cifra o conclusión concreta que no se puede comprobar.\n' +
-    'Sé estricto pero no marques consejos generales ni explicaciones sin cifras.\n' +
+    'Sé estricto pero NO marques consejos generales, opiniones ni explicaciones sin cifras ni atribución: una frase sin número y sin «según…/estudios/expertos» no es invención. Un enlace a una página del propio sitio no es una cita.\n' +
     'Formato: {"problemas":[{"tipo":"cita","frase":"..."}]} (lista vacía si está limpio).\n\nTÍTULO: ' + o.titulo + '\n\nTEXTO:\n' + texto(o.html).slice(0, 60000)
 }
 var SYS_CORRECTOR = 'Eres editor senior de una agencia chilena. Corriges artículos HTML para que no tengan NADA inventado, conservando la estructura, los estilos inline, los enlaces, los H2/H3, las tablas y las preguntas frecuentes. Español de Chile, tuteo, sin voseo.'
@@ -81,6 +107,7 @@ function pedidoCorreccion(o, problemas) {
     '- Devuelve JSON: {"html":"<html corregido completo>"}\n\nTÍTULO: ' + o.titulo + '\n\nHTML:\n' + o.html
 }
 
+function C_texto_largo(h) { return texto(h).length }
 function parse(s) { try { return JSON.parse(String(s).trim().replace(/^```json?\n?/, '').replace(/\n?```$/, '')) } catch (e) { return null } }
 
 async function revisar(o) {
@@ -94,7 +121,8 @@ async function revisar(o) {
     if (p.tipo === 'revisor') return true
     var f = normalizar(p.frase); if (!f) return false
     var trozo = f.length > 40 ? f.slice(0, 40) : f
-    return plano.indexOf(trozo) >= 0 || plano.indexOf(f.slice(-40)) >= 0
+    if (!(plano.indexOf(trozo) >= 0 || plano.indexOf(f.slice(-40)) >= 0)) return false
+    return plausible(p)
   })
   return duros.concat(reales)
 }
@@ -111,7 +139,15 @@ async function revisarYCorregir(o) {
     if (c && c.html && c.html.length > html.length * 0.5) html = c.html
     else console.log('  ⚠️ corrector devolvió algo inválido; se reintenta')
   }
+  // último recurso: quitar las oraciones que siguen marcadas y revisar una vez más
+  var podado = quitarFrases(html, problemas)
+  if (podado !== html && C_texto_largo(podado) > C_texto_largo(o.html) * 0.6) {
+    var resto = await revisar({ titulo: o.titulo, html: podado, cliente: o.cliente, hechos: o.hechos, llm: llm })
+    console.log('  🔎 chequeo tras quitar ' + problemas.length + ' frase(s): ' + (resto.length ? resto.length + ' problema(s)' : 'limpio'))
+    if (!resto.length) return { ok: true, html: podado, problemas: [], intentos: intentos + 1 }
+    return { ok: false, html: podado, problemas: resto, intentos: intentos + 1 }
+  }
   return { ok: false, html: html, problemas: problemas, intentos: intentos }
 }
 
-module.exports = { REGLAS_PROMPT: REGLAS_PROMPT, revisarDuro: revisarDuro, revisar: revisar, revisarYCorregir: revisarYCorregir, texto: texto, llmOpenAI: llmOpenAI }
+module.exports = { plausible: plausible, quitarFrases: quitarFrases, REGLAS_PROMPT: REGLAS_PROMPT, revisarDuro: revisarDuro, revisar: revisar, revisarYCorregir: revisarYCorregir, texto: texto, llmOpenAI: llmOpenAI }
