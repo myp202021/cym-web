@@ -111,3 +111,5 @@ body:has(.igp) { background: #F5F0E8; }
 .ig-tasa .formulario label { min-width: 0; }
 .ig-tasa .formulario input, .ig-tasa .formulario select { width: 100%; min-width: 0; box-sizing: border-box; }
 .ig-tasa .formulario .btn { text-transform: none; letter-spacing: 0; font-size: 15.5px; }
+.ig-filtros label { min-width: 0; }
+.ig-filtros select, .ig-filtros input { width: 100%; min-width: 0; box-sizing: border-box; }

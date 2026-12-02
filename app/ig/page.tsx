@@ -117,7 +117,7 @@ export default function PaginaInstagram() {
         <p>Cuéntanos qué necesitas y un corredor de CyM de tu comuna te responde.</p>
         <div className="ig-acciones">
           <BotonWA texto="WhatsApp" origen="ig_contacto" />
-          <BotonLlamar texto={`Llamar ${SITIO.telefono}`} origen="ig_contacto" />
+          <BotonLlamar origen="ig_contacto" />
         </div>
       </section>
 
