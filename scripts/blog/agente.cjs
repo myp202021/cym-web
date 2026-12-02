@@ -252,15 +252,23 @@ async function main() {
   if (malo) throw new Error('El artículo rompe una regla de CyM ("' + malo[0] + '"): no se publica.')
 
   // Chequeo anti-invención (gpt-4o): revisa y corrige hasta 3 veces el cuerpo y las FAQ; si no pasa, no se publica
-  const unido = html + '\n<section id="faq-guia">\n' + art.faq.map((f) => `<h3>${f.q}</h3>\n<p>${f.a}</p>`).join('\n') + '\n</section>'
-  const chk = await C.revisarYCorregir({ titulo: art.titulo, html: unido, cliente: HECHOS.cliente, hechos: HECHOS.hechos, openaiKey: KEY, fetch })
-  if (!chk.ok) throw new Error('Contenido inventado tras 3 correcciones: no se publica (' + chk.problemas.map((p) => p.tipo + ': ' + String(p.frase).slice(0, 100)).join(' | ') + ')')
-  const corte = chk.html.indexOf('<section id="faq-guia">')
-  if (corte < 0) throw new Error('El chequeo perdió las FAQ: no se publica')
-  html = chk.html.slice(0, corte).trim()
-  art.faq = [...chk.html.slice(corte).matchAll(/<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g)].map((m) => ({ q: m[1].trim(), a: m[2].trim() }))
-  if (PROHIBIDO.test(html)) throw new Error('La corrección rompió una regla de CyM: no se publica.')
-  largo.exigirLargo(html)
+  // (si la corrección deja la guía bajo el mínimo, se amplía y se vuelve a revisar; máx. 3 vueltas)
+  for (let vuelta = 1; ; vuelta++) {
+    const unido = html + '\n<section id="faq-guia">\n' + art.faq.map((f) => `<h3>${f.q}</h3>\n<p>${f.a}</p>`).join('\n') + '\n</section>'
+    const chk = await C.revisarYCorregir({ titulo: art.titulo, html: unido, cliente: HECHOS.cliente, hechos: HECHOS.hechos, openaiKey: KEY, fetch })
+    if (!chk.ok) throw new Error('Contenido inventado tras 3 correcciones: no se publica (' + chk.problemas.map((p) => p.tipo + ': ' + String(p.frase).slice(0, 100)).join(' | ') + ')')
+    const corte = chk.html.indexOf('<section id="faq-guia">')
+    if (corte < 0) throw new Error('El chequeo perdió las FAQ: no se publica')
+    html = chk.html.slice(0, corte).trim()
+    art.faq = [...chk.html.slice(corte).matchAll(/<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g)].map((m) => ({ q: m[1].trim(), a: m[2].trim() }))
+    if (PROHIBIDO.test(html)) throw new Error('La corrección rompió una regla de CyM: no se publica.')
+    let corto = false
+    try { largo.exigirLargo(html) } catch (e) { corto = true }
+    if (!corto) break
+    if (vuelta >= 3) largo.exigirLargo(html)
+    console.log('  La corrección dejó la guía corta: se amplía y se vuelve a revisar')
+    html = await largo.asegurarLargo(html, { tema: art.titulo, sistema, apiKey: KEY })
+  }
 
   const slug = slugify(art.titulo)
   if (guias.some((g) => g.slug === slug)) throw new Error('Slug repetido: ' + slug)
