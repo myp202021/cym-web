@@ -263,6 +263,16 @@ export default async function PaginaRaiz({ params }: Props) {
                     ))}
                   </ul>
                 )}
+                {s.enlaces && s.enlaces.length > 0 && (
+                  <p>
+                    {s.enlaces.map((e, j) => (
+                      <span key={e.url}>
+                        {j > 0 ? ' · ' : ''}
+                        <Link href={e.url.replace(SITIO.url, '') || '/'}>{e.titulo}</Link>
+                      </span>
+                    ))}
+                  </p>
+                )}
               </div>
             </section>
           ))}
