@@ -153,7 +153,7 @@ async function redactar(t, c, datos, contexto) {
   const listaDe = (conCyM) => datos.map((d, i) => (conCyM || !esCyM(d) ? `[${i}] ${d}` : null)).filter(Boolean).join('\n')
   const lista = listaDe(true)
   const baseDe = (conCyM) => `Tema: ${t.tema}\nPalabra clave: ${t.kw}\nSector: ${c.nombre} (comuna de ${c.comuna})\nFecha de hoy: ${hoy()}\n\nDATOS INVESTIGADOS:\n${listaDe(conCyM)}\n\nCONTEXTO VERIFICADO DE LA COMUNA:\n${contexto}`
-  const base = `Tema: ${t.tema}\nPalabra clave: ${t.kw}\nSector: ${c.nombre} (comuna de ${c.comuna})\nFecha de hoy: ${hoy()}\n\nDATOS INVESTIGADOS:\n${lista}\n\nCONTEXTO VERIFICADO DE LA COMUNA:\n${contexto}`
+  const base = `Tema: ${t.tema}\nPalabra clave: ${t.kw}\n${t.ia ? 'Pregunta de IA que esta guía debe responder (la intro la responde directo, sin nombrar otras corredoras): ' + t.ia + '\n' : ''}Sector: ${c.nombre} (comuna de ${c.comuna})\nFecha de hoy: ${hoy()}\n\nDATOS INVESTIGADOS:\n${lista}\n\nCONTEXTO VERIFICADO DE LA COMUNA:\n${contexto}`
   const esquema = await chatJSON(REGLAS, base + `
 
 Arma el esquema de una guía de 3.000 a 3.500 palabras. Responde JSON con:
@@ -249,7 +249,7 @@ async function main() {
   const slug = slugify(art.titulo)
   if (guias.some((g) => g.slug === slug)) throw new Error('Slug repetido: ' + slug)
   const resumen = texto(html.match(/<p>[\s\S]*?<\/p>/)[0]).slice(0, 300)
-  const guia = { slug, titulo: art.titulo, descripcion: art.descripcion, resumen, html, faq: art.faq, comuna: t.comuna, tema: t.tema, fecha: new Date().toISOString().slice(0, 10) }
+  const guia = { slug, titulo: art.titulo, descripcion: art.descripcion, resumen, html, faq: art.faq, comuna: t.comuna, tema: t.tema, ia: t.ia || null, fecha: new Date().toISOString().slice(0, 10) }
   guias.unshift(guia)
   fs.writeFileSync(GUIAS, JSON.stringify(guias, null, 2) + '\n')
   console.log(`OK: ${SITIO}/guias/${slug} — ${largo.palabras(html)} palabras, ${(html.match(/href="https?:/g) || []).length} enlaces externos`)
