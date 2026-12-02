@@ -12,6 +12,7 @@ export default function FormularioContacto({
   propietario = false,
   corto = false,
   boton = 'Enviar por WhatsApp',
+  elegirZona = false,
 }: {
   origen: string
   zona?: string
@@ -20,6 +21,8 @@ export default function FormularioContacto({
   // Formulario de 3 datos (dirección, m², teléfono) para tasación y departamentos: manual Google e IA, semana 2.
   corto?: boolean
   boton?: string
+  // Formulario corto con selector de comuna (página /ig del perfil de Instagram, 1-12-2026). Sin esta prop, igual que antes.
+  elegirZona?: boolean
 }) {
   const [estado, setEstado] = useState<'listo' | 'ok'>('listo')
 
@@ -63,7 +66,19 @@ export default function FormularioContacto({
     return (
       <form className="formulario" onSubmit={enviar}>
         <input type="hidden" name="operacion" value="Tasar mi propiedad" />
-        <input type="hidden" name="zona" value={zona} />
+        {elegirZona ? (
+          <label>
+            Comuna*
+            <select name="zona" defaultValue={zona} required>
+              <option value="">Selecciona</option>
+              {ZONAS.map((z) => (
+                <option key={z}>{z}</option>
+              ))}
+            </select>
+          </label>
+        ) : (
+          <input type="hidden" name="zona" value={zona} />
+        )}
         <div className="fila">
           <label>
             Dirección*
