@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-04",
+"actualizado": "2026-12-05",
 "fuente": "https://www.cympropiedades.cl/i_listing.asp",
 "propiedades": [
 {
@@ -3852,35 +3852,6 @@
 "oficina": "CyM   Propiedades Departamentos"
 },
 {
-"codigo": "5144",
-"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5144",
-"precio": "UF 12.900",
-"operacion": "Venta",
-"tipo": "Casa",
-"m2_construidos": "194",
-"m2_terreno": "240",
-"comuna": "Vitacura",
-"dormitorios": 5,
-"banos": 4,
-"titulo": "ESTADIO CROATA",
-"descripcion": "Casa de 2 pisos, ubicada en sector tranquilo, cercano a servicios, locomoción y con buena conectividad con otras comunas del sector oriente. Esta casa representa una excelente relación precio-ubicación.\nCARACTERÍSTICAS\n- 194/240 m2\n- Terraza\n- 5 dormitorios\n- 2 baños completos\n- 1 baño de visita\n- Living comedor juntos\n- Cocina amplia con comedor de diario\n- Escritorio\n- 2 estacionamientos\nOTROS\n- Orientación Nor Oriente\n- Contribuciones $155.000 aprox. trimestral\n- Parrillera\n- Conexión a lavadora\n- Año 1964",
-"fotos": [
-"https://www.cympropiedades.cl/Fotos/5144a.jpg",
-"https://www.cympropiedades.cl/Fotos/5144b.jpg",
-"https://www.cympropiedades.cl/Fotos/5144c.jpg",
-"https://www.cympropiedades.cl/Fotos/5144d.jpg",
-"https://www.cympropiedades.cl/Fotos/5144e.jpg",
-"https://www.cympropiedades.cl/Fotos/5144f.jpg",
-"https://www.cympropiedades.cl/Fotos/5144g.jpg",
-"https://www.cympropiedades.cl/Fotos/5144h.jpg",
-"https://www.cympropiedades.cl/Fotos/5144i.jpg",
-"https://www.cympropiedades.cl/Fotos/5144j.jpg",
-"https://www.cympropiedades.cl/Fotos/5144k.jpg",
-"https://www.cympropiedades.cl/Fotos/5144l.jpg"
-],
-"oficina": "CyM  Propiedades Vitacura"
-},
-{
 "codigo": "6050",
 "url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6050",
 "precio": "UF 12.900",
@@ -3910,31 +3881,31 @@
 "oficina": "CyM  Propiedades Vitacura"
 },
 {
-"codigo": "5898",
-"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5898",
+"codigo": "5144",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5144",
 "precio": "UF 12.900",
 "operacion": "Venta",
 "tipo": "Casa",
-"m2_construidos": "120",
-"m2_terreno": "287",
+"m2_construidos": "194",
+"m2_terreno": "240",
 "comuna": "Vitacura",
-"dormitorios": 3,
-"banos": 2,
+"dormitorios": 5,
+"banos": 4,
 "titulo": "ESTADIO CROATA",
-"descripcion": "Hermosa casa en sector residencial de 2 pisos. Orientación Nororiente, parcialmente remodelada (techo, sistema eléctrico y calefont). Espacio para 2 estacionamientos, amplio patio delantero y buen patio trasero ideal para crear un espacio familiar.\nPRIMER PISO\nliving comedor\ncocina\n3 dormitorios\n2 baños\nSEGUNDO PISO\namplio sala de estar ideal para hacer un espacio único.",
+"descripcion": "Casa de 2 pisos, ubicada en sector tranquilo, cercano a servicios, locomoción y con buena conectividad con otras comunas del sector oriente. Esta casa representa una excelente relación precio-ubicación.\nCARACTERÍSTICAS\n- 194/240 m2\n- Terraza\n- 5 dormitorios\n- 2 baños completos\n- 1 baño de visita\n- Living comedor juntos\n- Cocina amplia con comedor de diario\n- Escritorio\n- 2 estacionamientos\nOTROS\n- Orientación Nor Oriente\n- Contribuciones $155.000 aprox. trimestral\n- Parrillera\n- Conexión a lavadora\n- Año 1964",
 "fotos": [
-"https://www.cympropiedades.cl/Fotos/5898a.jpg",
-"https://www.cympropiedades.cl/Fotos/5898b.jpg",
-"https://www.cympropiedades.cl/Fotos/5898c.jpg",
-"https://www.cympropiedades.cl/Fotos/5898d.jpg",
-"https://www.cympropiedades.cl/Fotos/5898e.jpg",
-"https://www.cympropiedades.cl/Fotos/5898f.jpg",
-"https://www.cympropiedades.cl/Fotos/5898g.jpg",
-"https://www.cympropiedades.cl/Fotos/5898h.jpg",
-"https://www.cympropiedades.cl/Fotos/5898i.jpg",
-"https://www.cympropiedades.cl/Fotos/5898j.jpg",
-"https://www.cympropiedades.cl/fotos/5898a.jpg",
-"https://www.cympropiedades.cl/fotos/5898b.jpg"
+"https://www.cympropiedades.cl/Fotos/5144a.jpg",
+"https://www.cympropiedades.cl/Fotos/5144b.jpg",
+"https://www.cympropiedades.cl/Fotos/5144c.jpg",
+"https://www.cympropiedades.cl/Fotos/5144d.jpg",
+"https://www.cympropiedades.cl/Fotos/5144e.jpg",
+"https://www.cympropiedades.cl/Fotos/5144f.jpg",
+"https://www.cympropiedades.cl/Fotos/5144g.jpg",
+"https://www.cympropiedades.cl/Fotos/5144h.jpg",
+"https://www.cympropiedades.cl/Fotos/5144i.jpg",
+"https://www.cympropiedades.cl/Fotos/5144j.jpg",
+"https://www.cympropiedades.cl/Fotos/5144k.jpg",
+"https://www.cympropiedades.cl/Fotos/5144l.jpg"
 ],
 "oficina": "CyM  Propiedades Vitacura"
 },
@@ -3966,6 +3937,35 @@
 "https://www.cympropiedades.cl/Fotos/5927l.jpg"
 ],
 "oficina": "CyM  Propiedades Las Condes"
+},
+{
+"codigo": "5898",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5898",
+"precio": "UF 12.900",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "120",
+"m2_terreno": "287",
+"comuna": "Vitacura",
+"dormitorios": 3,
+"banos": 2,
+"titulo": "ESTADIO CROATA",
+"descripcion": "Hermosa casa en sector residencial de 2 pisos. Orientación Nororiente, parcialmente remodelada (techo, sistema eléctrico y calefont). Espacio para 2 estacionamientos, amplio patio delantero y buen patio trasero ideal para crear un espacio familiar.\nPRIMER PISO\nliving comedor\ncocina\n3 dormitorios\n2 baños\nSEGUNDO PISO\namplio sala de estar ideal para hacer un espacio único.",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/5898a.jpg",
+"https://www.cympropiedades.cl/Fotos/5898b.jpg",
+"https://www.cympropiedades.cl/Fotos/5898c.jpg",
+"https://www.cympropiedades.cl/Fotos/5898d.jpg",
+"https://www.cympropiedades.cl/Fotos/5898e.jpg",
+"https://www.cympropiedades.cl/Fotos/5898f.jpg",
+"https://www.cympropiedades.cl/Fotos/5898g.jpg",
+"https://www.cympropiedades.cl/Fotos/5898h.jpg",
+"https://www.cympropiedades.cl/Fotos/5898i.jpg",
+"https://www.cympropiedades.cl/Fotos/5898j.jpg",
+"https://www.cympropiedades.cl/fotos/5898a.jpg",
+"https://www.cympropiedades.cl/fotos/5898b.jpg"
+],
+"oficina": "CyM  Propiedades Vitacura"
 },
 {
 "codigo": "4955",
@@ -4082,6 +4082,35 @@
 "https://www.cympropiedades.cl/fotos/4456c.jpg"
 ],
 "oficina": "CyM  Propiedades La Dehesa"
+},
+{
+"codigo": "6105",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6105",
+"precio": "UF 12.990",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "139",
+"m2_terreno": "286",
+"comuna": "La Reina",
+"dormitorios": 4,
+"banos": 3,
+"titulo": "OSSANDON",
+"descripcion": "PRECIOSA CASA EN CONDOMINO!! Amplia y luminosa casa, con grandes espacios, piscina, estacionamiento para 2 autos. Ideal para familias con niños que buscan la seguridad de un condominio y excelente conectividad.\nPRIMER PISO\nAmplio hall de entrada\nBaño de visita\nEscritorio o 4to dormitorio\nAmplio living y comedor con grandes ventanales y salida a terraza techada y jardín\nCocina con comedor de diario\nLogia, bodega\nPieza y baño de servicio\nSEGUNDO PISO\nHall de distribución/estar\nDormitorio principal en suite\n2 dormitorios\n1 baño completo\nEXTERIOR\nAmplia terraza techada\nPiscina\nJardín formado con riego automático\nCalefacción central con radiadores independientes, ventanas con láminas de seguridad y control solar\nCondominio con conserje de 8:30 a 18:00 hrs. Cerco eléctrico en todo el perímetro. Estacionamiento de visitas en el interior del condominio.",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/6105a.jpg",
+"https://www.cympropiedades.cl/Fotos/6105b.jpg",
+"https://www.cympropiedades.cl/Fotos/6105c.jpg",
+"https://www.cympropiedades.cl/Fotos/6105d.jpg",
+"https://www.cympropiedades.cl/Fotos/6105e.jpg",
+"https://www.cympropiedades.cl/Fotos/6105f.jpg",
+"https://www.cympropiedades.cl/Fotos/6105g.jpg",
+"https://www.cympropiedades.cl/Fotos/6105h.jpg",
+"https://www.cympropiedades.cl/Fotos/6105i.jpg",
+"https://www.cympropiedades.cl/Fotos/6105j.jpg",
+"https://www.cympropiedades.cl/Fotos/6105k.jpg",
+"https://www.cympropiedades.cl/Fotos/6105l.jpg"
+],
+"oficina": "CyM  Propiedades La Reina"
 },
 {
 "codigo": "4817",
@@ -4343,35 +4372,6 @@
 "https://www.cympropiedades.cl/Fotos/6171l.jpg"
 ],
 "oficina": "CyM Propiedades San Carlos de Apoquindo"
-},
-{
-"codigo": "6105",
-"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6105",
-"precio": "UF 13.400",
-"operacion": "Venta",
-"tipo": "Casa",
-"m2_construidos": "139",
-"m2_terreno": "286",
-"comuna": "La Reina",
-"dormitorios": 4,
-"banos": 3,
-"titulo": "OSSANDON",
-"descripcion": "PRECIOSA CASA EN CONDOMINO!! Amplia y luminosa casa, con grandes espacios, piscina, estacionamiento para 2 autos. Ideal para familias con niños que buscan la seguridad de un condominio y excelente conectividad.\nPRIMER PISO\nAmplio hall de entrada\nBaño de visita\nEscritorio o 4to dormitorio\nAmplio living y comedor con grandes ventanales y salida a terraza techada y jardín\nCocina con comedor de diario\nLogia, bodega\nPieza y baño de servicio\nSEGUNDO PISO\nHall de distribución/estar\nDormitorio principal en suite\n2 dormitorios\n1 baño completo\nEXTERIOR\nAmplia terraza techada\nPiscina\nJardín formado con riego automático\nCalefacción central con radiadores independientes, ventanas con láminas de seguridad y control solar\nCondominio con conserje de 8:30 a 18:00 hrs. Cerco eléctrico en todo el perímetro. Estacionamiento de visitas en el interior del condominio.",
-"fotos": [
-"https://www.cympropiedades.cl/Fotos/6105a.jpg",
-"https://www.cympropiedades.cl/Fotos/6105b.jpg",
-"https://www.cympropiedades.cl/Fotos/6105c.jpg",
-"https://www.cympropiedades.cl/Fotos/6105d.jpg",
-"https://www.cympropiedades.cl/Fotos/6105e.jpg",
-"https://www.cympropiedades.cl/Fotos/6105f.jpg",
-"https://www.cympropiedades.cl/Fotos/6105g.jpg",
-"https://www.cympropiedades.cl/Fotos/6105h.jpg",
-"https://www.cympropiedades.cl/Fotos/6105i.jpg",
-"https://www.cympropiedades.cl/Fotos/6105j.jpg",
-"https://www.cympropiedades.cl/Fotos/6105k.jpg",
-"https://www.cympropiedades.cl/Fotos/6105l.jpg"
-],
-"oficina": "CyM  Propiedades La Reina"
 },
 {
 "codigo": "5674",
