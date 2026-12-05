@@ -247,6 +247,12 @@ async function main() {
   html = asegurarEnlaces(quitarEnlacesBloqueados(html), t, c)
   largo.exigirLargo(html)
 
+  // 5-12-2026: antes un solo «arriendo» en un párrafo botaba el artículo entero (falló el 4-12). Ahora se quitan los
+  // párrafos, filas y FAQ que rompen la regla; el título y la descripción siguen siendo bloqueantes, y se exige el largo.
+  const antes = html.length
+  html = html.replace(/<(p|li|tr)\b[^>]*>[\s\S]*?<\/\1>/g, (m) => (PROHIBIDO.test(m) ? '' : m))
+  art.faq = art.faq.filter((f) => !PROHIBIDO.test(f.q + ' ' + f.a))
+  if (html.length !== antes) { console.log('  párrafos con palabras prohibidas de CyM quitados'); largo.exigirLargo(html) }
   const todo = [art.titulo, art.descripcion, html, ...art.faq.map((f) => f.q + ' ' + f.a)].join(' ')
   const malo = todo.match(PROHIBIDO)
   if (malo) throw new Error('El artículo rompe una regla de CyM ("' + malo[0] + '"): no se publica.')
@@ -261,6 +267,8 @@ async function main() {
     if (corte < 0) throw new Error('El chequeo perdió las FAQ: no se publica')
     html = chk.html.slice(0, corte).trim()
     art.faq = [...chk.html.slice(corte).matchAll(/<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g)].map((m) => ({ q: m[1].trim(), a: m[2].trim() }))
+    html = html.replace(/<(p|li|tr)\b[^>]*>[\s\S]*?<\/\1>/g, (m) => (PROHIBIDO.test(m) ? '' : m))
+    art.faq = art.faq.filter((f) => !PROHIBIDO.test(f.q + ' ' + f.a))
     if (PROHIBIDO.test(html)) throw new Error('La corrección rompió una regla de CyM: no se publica.')
     let corto = false
     try { largo.exigirLargo(html) } catch (e) { corto = true }
