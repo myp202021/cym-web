@@ -261,7 +261,22 @@ async function main() {
   // (si la corrección deja la guía bajo el mínimo, se amplía y se vuelve a revisar; máx. 3 vueltas)
   for (let vuelta = 1; ; vuelta++) {
     const unido = html + '\n<section id="faq-guia">\n' + art.faq.map((f) => `<h3>${f.q}</h3>\n<p>${f.a}</p>`).join('\n') + '\n</section>'
-    const chk = await C.revisarYCorregir({ titulo: art.titulo, html: unido, cliente: HECHOS.cliente, hechos: HECHOS.hechos, openaiKey: KEY, fetch })
+    let chk = await C.revisarYCorregir({ titulo: art.titulo, html: unido, cliente: HECHOS.cliente, hechos: HECHOS.hechos, openaiKey: KEY, fetch })
+    // 5-12-2026: si tras 3 correcciones quedan frases dudosas, se quitan los párrafos, filas o FAQ que las contienen
+    // y se vuelve a revisar una vez; solo si sigue fallando no se publica (antes botaba la guía por una sola frase).
+    if (!chk.ok && chk.html) {
+      const plano = (x) => String(x).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim().toLowerCase()
+      const frases = chk.problemas.map((pr) => plano(pr.frase).slice(0, 60)).filter((f) => f.length >= 20)
+      if (frases.length === chk.problemas.length) {
+        const sinFrases = chk.html
+          .replace(/<(p|li|tr)\b[^>]*>[\s\S]*?<\/\1>/g, (m) => (frases.some((f) => plano(m).includes(f)) ? '' : m))
+          .replace(/<h3>[\s\S]*?<\/h3>\s*(?=<h3>|<\/section>)/g, '')
+        if (sinFrases !== chk.html) {
+          console.log('  quitados los párrafos con frases sin respaldo; se revisa de nuevo')
+          chk = await C.revisarYCorregir({ titulo: art.titulo, html: sinFrases, cliente: HECHOS.cliente, hechos: HECHOS.hechos, openaiKey: KEY, fetch })
+        }
+      }
+    }
     if (!chk.ok) throw new Error('Contenido inventado tras 3 correcciones: no se publica (' + chk.problemas.map((p) => p.tipo + ': ' + String(p.frase).slice(0, 100)).join(' | ') + ')')
     const corte = chk.html.indexOf('<section id="faq-guia">')
     if (corte < 0) throw new Error('El chequeo perdió las FAQ: no se publica')
