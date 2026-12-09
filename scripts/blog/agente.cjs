@@ -6,6 +6,7 @@
 //        6) agrega enlaces internos (landing de la comuna, páginas madre) y al sitio oficial cympropiedades.cl.
 // Uso: OPENAI_API_KEY=... node scripts/blog/agente.cjs [--tema N]   (sin --tema = el siguiente tema no publicado)
 // La publicación (commit + deploy + IndexNow) la hace el workflow .github/workflows/blog-cym.yml.
+require('./lib/openai-respaldo').instalar() // 9-12-2026: si OpenAI queda sin crédito (8-12), texto y búsqueda web (web_search_20250305) salen con Claude
 const fs = require('fs')
 const path = require('path')
 const largo = require('./lib/largo.cjs')

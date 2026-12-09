@@ -68,6 +68,7 @@ function revisarDuro(html) {
 }
 
 function llmOpenAI(openaiKey, fetchFn, modelo) {
+  fetchFn = require('./openai-respaldo').envolver(fetchFn) // 9-12-2026: si OpenAI queda sin crédito, revisa Claude
   return async function (system, user, json) {
     for (var i = 0; i < 3; i++) {
       try {

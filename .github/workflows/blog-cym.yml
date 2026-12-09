@@ -26,6 +26,7 @@ jobs:
         id: agente
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY_GRILLAS: ${{ secrets.ANTHROPIC_API_KEY_GRILLAS }}
           PRUEBA: ${{ inputs.prueba && '1' || '' }}
         run: |
           if [ -n "${{ inputs.tema }}" ]; then node scripts/blog/agente.cjs --tema "${{ inputs.tema }}"; else node scripts/blog/agente.cjs; fi
