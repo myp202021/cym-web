@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   applicationName: SITIO.nombre,
   openGraph: { type: 'website', locale: 'es_CL', siteName: SITIO.nombre, images: ['/og-cym.png'] },
   twitter: { card: 'summary_large_image' },
-  icons: { icon: '/icono-cym.png', apple: '/icono-cym.png' },
+  icons: { icon: [{ url: '/favicon.ico' }, { url: '/favicon-cym.png', type: 'image/png' }], apple: '/favicon-cym.png' },
   robots: { index: true, follow: true },
 }
 

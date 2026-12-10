@@ -5,7 +5,7 @@ import { waLink, mensajeWeb, WHATSAPP_ZONA } from '@/lib/sitio'
 import { IconoWA } from './BotonWhatsApp'
 
 // Asistente CyM (10 nov 2026, árbol definido por Christopher):
-// Portada: Venta / Arriendo → comprar o vender (arrendar o dar en arriendo) → zona → nombre → consulta → WhatsApp.
+// Portada: comprar o vender (CyM no hace arriendos, 10-12-2026) → zona → nombre → consulta → WhatsApp.
 // Zonas = 5 comunas (casas) + Departamentos como categoría aparte. Cada zona va a su director
 // (misma regla del orgánico y el pagado, WHATSAPP_ZONA).
 // Página de comuna: ya sabe la zona, no la pregunta. Ficha: parte desde la propiedad que la persona está viendo.
@@ -13,16 +13,11 @@ const ZONAS = ['Vitacura', 'La Dehesa', 'San Carlos de Apoquindo', 'Las Condes',
 
 const NEGOCIOS = [
   { id: 'venta', label: 'Venta' },
-  { id: 'arriendo', label: 'Arriendo' },
 ]
 const OPERACIONES: Record<string, { id: string; label: string }[]> = {
   venta: [
     { id: 'comprar', label: 'Comprar' },
     { id: 'vender', label: 'Vender' },
-  ],
-  arriendo: [
-    { id: 'arrendar', label: 'Busco arrendar' },
-    { id: 'dar', label: 'Quiero dar en arriendo' },
   ],
 }
 const INTERES = [
@@ -41,8 +36,6 @@ function frase(op: string, zona: string) {
   switch (op) {
     case 'comprar': return depto ? 'Quiero comprar un departamento.' : `Quiero comprar en ${zona}.`
     case 'vender': return depto ? 'Quiero vender mi departamento.' : `Quiero vender mi propiedad en ${zona}.`
-    case 'arrendar': return depto ? 'Busco arrendar un departamento.' : `Busco arrendar en ${zona}.`
-    case 'dar': return depto ? 'Quiero dar en arriendo mi departamento.' : `Quiero dar en arriendo mi propiedad en ${zona}.`
   }
   return ''
 }
@@ -50,7 +43,7 @@ function frase(op: string, zona: string) {
 export default function ArbolWhatsApp({ origen = 'arbol_home', zonaInicial = '', propiedad }: { origen?: string; zonaInicial?: string; propiedad?: PropiedadAsistente }) {
   // En una ficha, la zona sale de la propiedad: departamentos → Departamentos; casas → su comuna.
   const zonaFija = propiedad ? (propiedad.tipo === 'Departamento' ? 'Departamentos' : propiedad.zona) : zonaInicial
-  const [negocio, setNegocio] = useState('')
+  const [negocio, setNegocio] = useState('venta')
   const [op, setOp] = useState('')
   const [zona, setZona] = useState(zonaFija)
   const [interes, setInteres] = useState('')
@@ -75,14 +68,14 @@ export default function ArbolWhatsApp({ origen = 'arbol_home', zonaInicial = '',
   ])
 
   function reiniciar() {
-    setNegocio(''); setOp(''); setZona(zonaFija); setInteres(''); setNombre(''); setNombreOk(false); setConsulta(''); setListo(false)
+    setNegocio('venta'); setOp(''); setZona(zonaFija); setInteres(''); setNombre(''); setNombreOk(false); setConsulta(''); setListo(false)
   }
 
   const saludo = propiedad
     ? `Hola, soy el asistente de CyM Propiedades. ¿Te interesa ${tipoArt} código ${propiedad.codigo} en ${propiedad.zona}?`
     : zonaInicial
-      ? `Hola, soy el asistente de ${zonaInicial === 'Departamentos' ? 'Departamentos de CyM Propiedades' : `CyM Propiedades en ${zonaInicial}`}. ¿Buscas venta o arriendo?`
-      : 'Hola, soy el asistente de CyM Propiedades. ¿Buscas venta o arriendo?'
+      ? `Hola, soy el asistente de ${zonaInicial === 'Departamentos' ? 'Departamentos de CyM Propiedades' : `CyM Propiedades en ${zonaInicial}`}. ¿Quieres comprar o vender?`
+      : 'Hola, soy el asistente de CyM Propiedades. ¿Quieres comprar o vender?'
 
   return (
     <div className="arbol" aria-live="polite">
@@ -107,17 +100,8 @@ export default function ArbolWhatsApp({ origen = 'arbol_home', zonaInicial = '',
           )
         ) : (
           <>
-            {!negocio ? (
-              <div className="opciones">
-                {NEGOCIOS.map((n) => <button key={n.id} onClick={() => setNegocio(n.id)}>{n.label}</button>)}
-              </div>
-            ) : (
-              <p className="burbuja yo">{NEGOCIOS.find((n) => n.id === negocio)?.label}</p>
-            )}
-
             {negocio && (
               <>
-                <p className="burbuja">{negocio === 'venta' ? '¿Quieres comprar o vender?' : '¿Buscas arrendar o quieres dar en arriendo?'}</p>
                 {!op ? (
                   <div className="opciones">
                     {OPERACIONES[negocio].map((o) => <button key={o.id} onClick={() => setOp(o.id)}>{o.label}</button>)}
@@ -130,7 +114,7 @@ export default function ArbolWhatsApp({ origen = 'arbol_home', zonaInicial = '',
 
             {op && !zonaInicial && (
               <>
-                <p className="burbuja">{op === 'comprar' || op === 'arrendar' ? '¿En qué zona buscas?' : '¿Dónde está tu propiedad?'}</p>
+                <p className="burbuja">{op === 'comprar' ? '¿En qué zona buscas?' : '¿Dónde está tu propiedad?'}</p>
                 {!zona ? (
                   <div className="opciones">
                     {ZONAS.map((z) => <button key={z} onClick={() => setZona(z)}>{z}</button>)}
