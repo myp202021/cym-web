@@ -178,5 +178,14 @@
   "licencia": "CC0",
   "alt": "Vender departamento en Las Condes: corredora, precio de publicación y plazos",
   "archivo": "/home/runner/work/cym-web/cym-web/public/guias/vender-departamento-en-las-condes-corredora-precio-de-publicacion.jpg"
+ },
+ "guias/corredora-de-propiedades-en-la-reina-guia-para-vender": {
+  "id": "deb7b5c9-590d-41e2-9b6c-7c7196d45f7d",
+  "consulta": "house keys",
+  "fuente": "stocksnap",
+  "url": "https://stocksnap.io/photo/keys-door-Z1TKDI29FZ",
+  "licencia": "CC0",
+  "alt": "Corredora de Propiedades en La Reina: Guía para Vender tu Casa",
+  "archivo": "/home/runner/work/cym-web/cym-web/public/guias/corredora-de-propiedades-en-la-reina-guia-para-vender.jpg"
  }
 }
