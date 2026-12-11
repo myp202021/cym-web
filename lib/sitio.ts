@@ -33,9 +33,10 @@ export const PERFILES = [
 export const WHATSAPP_AGENTE = '56934018822'
 
 export const TRACKING = {
-  gtm: 'GTM-57H283KW',
-  ga4: 'G-52T9G8JFN6', // GA4 oficial de CyM (compartido con cympropiedades.cl)
-  ga4Myp: 'G-K4QL72295Y', // GA4 propio de M&P (christopher@, cuenta 416676506, propiedad 564796635), 17 nov 2026
+  // 11-12-2026: un solo GTM propio de este sitio (cuenta 6409543118 «CyM Propiedades (M&P)», contenedor 327287118).
+  // Dentro van G-K4QL72295Y (M&P) y G-52T9G8JFN6 (oficial de CyM) y los eventos click_whatsapp, generate_lead,
+  // click_llamar y video_start (disparados por los eventos cym_* del dataLayer). No hay gtag directo en el código.
+  gtm: 'GTM-KWFRHBX6',
   pixel: '2684262525251873',
 }
 

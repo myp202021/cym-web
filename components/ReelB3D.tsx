@@ -5,7 +5,7 @@ import { useRef, useState } from 'react'
 import type { Reel } from '@/lib/barrio3d'
 import { videoSrc, posterSrc } from '@/lib/barrio3d'
 
-type W = Window & { gtag?: (...a: unknown[]) => void; dataLayer?: unknown[] }
+type W = Window & { dataLayer?: unknown[] }
 
 export default function ReelB3D({ r, prioridad = false }: { r: Reel; prioridad?: boolean }) {
   const ref = useRef<HTMLVideoElement>(null)
@@ -18,8 +18,7 @@ export default function ReelB3D({ r, prioridad = false }: { r: Reel; prioridad?:
     setActivo(true)
     v.play().catch(() => {})
     const w = window as W
-    w.gtag?.('event', 'video_start', { video_title: `Barrio 3D ${r.n} ${r.titulo}`, origen: 'vender_casa_sector_oriente' })
-    w.dataLayer?.push({ event: 'cym_video', video: r.slug })
+    w.dataLayer?.push({ event: 'cym_video', video: r.slug, video_title: `Barrio 3D ${r.n} ${r.titulo}`, origen: 'vender_casa_sector_oriente' }) // GTM → GA4 video_start
   }
 
   return (

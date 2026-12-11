@@ -52,8 +52,8 @@ export default function IgCabecera({ sugerencias }: { sugerencias: Sugerencia[] 
 
   function buscar(e: React.FormEvent) {
     e.preventDefault()
-    const w = window as Window & { gtag?: (...a: unknown[]) => void }
-    w.gtag?.('event', 'search', { search_term: q || 'filtros', origen: 'ig' })
+    const w = window as Window & { dataLayer?: unknown[] }
+    w.dataLayer?.push({ event: 'cym_busqueda', search_term: q || 'filtros', origen: 'ig' }) // GTM-KWFRHBX6 → GA4 search
     if (codigo) window.location.href = `${SITIO.sitioOficial}/property.asp?Origen=CODIGO&idpro=${codigo}`
     else if (lista.length && q.trim()) window.location.href = lista[0].href
     else window.location.href = resultado
