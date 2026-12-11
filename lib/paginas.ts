@@ -1,4 +1,4 @@
-// Páginas por comuna × operación (corredoras, vender casa, vender departamento, tasación, comprar casa)
+// Páginas por comuna × operación (corredoras, vender casa, vender departamento, tasación, comprar casa, comprar departamento)
 // y la madre de corredoras. Contenido en data/paginas/<slug>.json; se leen en el build.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -6,7 +6,7 @@ import path from 'node:path'
 export type Pagina = {
   slug: string
   comuna: string
-  tipo: 'corredoras' | 'vender-casa' | 'vender-departamento' | 'tasacion' | 'comprar-casa' | 'ranking'
+  tipo: 'corredoras' | 'vender-casa' | 'vender-departamento' | 'tasacion' | 'comprar-casa' | 'comprar-departamento' | 'ranking'
   title: string
   description: string
   h1: string
@@ -44,6 +44,7 @@ export const TIPOS: Record<Pagina['tipo'], string> = {
   'vender-departamento': 'Vender departamento',
   tasacion: 'Tasación de propiedades',
   'comprar-casa': 'Comprar casa',
+  'comprar-departamento': 'Comprar departamento',
   ranking: 'Ranking de corredoras',
 }
 

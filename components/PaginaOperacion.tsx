@@ -23,7 +23,7 @@ export default function PaginaOperacion({ p }: { p: Pagina }) {
   const c = COMUNAS.find((x) => x.slug === p.comuna)
   const url = `${SITIO.url}/${p.slug}`
   const numero = c ? WHATSAPP_ZONA[c.nombre] : undefined
-  const propietario = p.tipo !== 'comprar-casa'
+  const propietario = p.tipo !== 'comprar-casa' && p.tipo !== 'comprar-departamento'
   const hermanas = PAGINAS.filter((x) => x.slug !== p.slug && (x.comuna === p.comuna || (!c && !x.comuna)))
   const fondo = c ? FONDOS[c.slug as keyof typeof FONDOS] : FONDOS.home
   const ranking = p.tipo === 'ranking'
@@ -92,7 +92,7 @@ export default function PaginaOperacion({ p }: { p: Pagina }) {
 
       {p.tipo === 'corredoras' && c && <CarteraCyM slug={c.slug} nombre={c.nombre} />}
       {c && (p.tipo === 'vender-casa' || p.tipo === 'comprar-casa' || p.tipo === 'tasacion') && <MercadoComuna zona={c.slug} nombre={c.nombre} tipo="Casa" />}
-      {c && p.tipo === 'vender-departamento' && <MercadoComuna zona={c.slug} nombre={c.nombre} tipo="Departamento" />}
+      {c && (p.tipo === 'vender-departamento' || p.tipo === 'comprar-departamento') && <MercadoComuna zona={c.slug} nombre={c.nombre} tipo="Departamento" />}
       {p.tipo === 'corredoras' && !c && (
         <section className="seccion" id="cifras">
           <div className="contenedor angosto">
