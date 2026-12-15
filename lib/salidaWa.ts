@@ -26,7 +26,7 @@ export function mensajeDe(p: Pedido) {
   const que = p.tipo ? (p.tipo === 'Casa' ? 'una casa' : 'un departamento') : 'una propiedad'
   const quiero = p.operacion === 'vender' ? `Quiero vender ${p.tipo ? (p.tipo === 'Casa' ? 'mi casa' : 'mi departamento') : 'mi propiedad'}`
     : p.operacion === 'arrendar' ? `Quiero arrendar ${que}`
-    : p.codigo ? `Me interesa la ${p.tipo ? p.tipo.toLowerCase() : 'propiedad'} código ${p.codigo}` : `Quiero comprar ${que}`
+    : p.codigo ? `Me interesa comprar la ${p.tipo ? p.tipo.toLowerCase() : 'propiedad'} código ${p.codigo}` : `Quiero comprar ${que}`
   return `Hola CyM, vengo de ${red}. ${quiero}${p.zona ? ` en ${p.zona}` : ''}.${p.codigo && p.operacion !== 'vender' && !quiero.includes(p.codigo) ? ` Código ${p.codigo}.` : ''}`
 }
 export const enlaceDe = (p: Pedido) => waLink(mensajeDe(p), numeroDe(p))
