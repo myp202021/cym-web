@@ -10,7 +10,7 @@ export const SLUG_ZONA: Record<string, string> = {
 }
 export const OPERACIONES: Record<string, string> = { comprar: 'comprar', arrendar: 'arrendar', vender: 'vender' }
 export const DIRECTOR: Record<string, string> = {
-  '56956994725': 'Alejandro · Vitacura', '56966616220': 'Ejecutiva La Dehesa', '56975474362': 'Benjamín · San Carlos de Apoquindo',
+  '56956994725': 'Alejandro · Vitacura', '56966616220': 'Eugenia · La Dehesa', '56975474362': 'Benjamín · San Carlos de Apoquindo',
   '56923884109': 'Anita · Las Condes y La Reina', '56993327318': 'Caro · Departamentos', [WHATSAPP_AGENTE]: 'Central',
 }
 

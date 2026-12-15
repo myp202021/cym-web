@@ -44,7 +44,7 @@ export const TRACKING = {
 // Departamentos van a Caro Paoletti en cualquier comuna. Sin zona o código desconocido: central.
 export const WHATSAPP_ZONA: Record<string, string> = {
   'Vitacura': '56956994725', // Alejandro Ceballos
-  'La Dehesa': '56966616220',
+  'La Dehesa': '56966616220', // Eugenia Olave (confirmado por Christopher 15-12-2026)
   'San Carlos de Apoquindo': '56975474362', // Benjamín Ceballos
   'Las Condes': '56923884109', // Anita Hernández
   'La Reina': '56923884109', // Anita Hernández
