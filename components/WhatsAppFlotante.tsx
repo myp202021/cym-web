@@ -9,6 +9,7 @@ export default function WhatsAppFlotante({ zona, propiedad }: { zona?: string; p
   const [abierto, setAbierto] = useState(false)
   const ruta = usePathname()
   // En /propiedades/<zona>… la página pone su propio botón con la zona; el del layout no se duplica.
+  if (ruta === '/wa') return null // página de salida de las respuestas de IG y FB
   if (!zona && /^\/propiedades\/[^/]+/.test(ruta || '')) return null
   return (
     <>

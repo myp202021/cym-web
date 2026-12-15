@@ -6,6 +6,7 @@ import { Raleway } from 'next/font/google'
 import JsonLd from '@/components/JsonLd'
 import WhatsAppFlotante from '@/components/WhatsAppFlotante'
 import MenuPrincipal from '@/components/MenuPrincipal'
+import Medicion from '@/components/Medicion'
 import { SITIO, TRACKING, DESCRIPCION, PERFILES } from '@/lib/sitio'
 import { ZONAS } from '@/lib/zonas'
 import './globals.css'
@@ -77,6 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </header>
 
         <main>{children}</main>
+        <Medicion />
 
         <footer className="pie">
           <div className="contenedor pie-grid">
