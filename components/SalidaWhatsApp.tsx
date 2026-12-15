@@ -46,7 +46,7 @@ export default function SalidaWhatsApp({ pedido, via }: { pedido: Pedido; via: s
             )}
             {!pedido.operacion && (
               <p><b>¿Qué quieres hacer?</b><br />
-                {[['comprar', 'Comprar'], ['arrendar', 'Arrendar'], ['vender', 'Vender o tasar']].map(([v, n]) => <button key={v} {...opcion(p.operacion === v)} onClick={() => setP({ ...p, operacion: v })}>{n}</button>)}
+                {[['comprar', 'Comprar'], ['vender', 'Vender o tasar']].map(([v, n]) => <button key={v} {...opcion(p.operacion === v)} onClick={() => setP({ ...p, operacion: v })}>{n}</button>)}
               </p>
             )}
             {!pedido.zona && (
