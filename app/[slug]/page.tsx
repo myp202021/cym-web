@@ -47,6 +47,7 @@ export default async function PaginaRaiz({ params }: Props) {
   const c = buscar(slug)
   if (!c) notFound()
   const relacionadas = paginasDe(c.slug)
+  const vendeDepto = relacionadas.find((r) => r.tipo === 'vender-departamento')
   const elegir = corredorasDe(c.slug)
   const faqs = [...c.faq, ...(elegir?.faq ?? []).filter((f) => !c.faq.some((x) => x.q === f.q))]
   const url = `${SITIO.url}/${c.slug}`
@@ -300,6 +301,12 @@ export default async function PaginaRaiz({ params }: Props) {
 
       <section className="seccion">
         <div className="contenedor angosto">
+          {vendeDepto && (
+            <p className="destacado-b3d">
+              <b>¿Vendes un departamento en {c.nombre}?</b> Tasación sin costo, publicación, visitas coordinadas con la conserjería y cierre:{' '}
+              <Link href={`/${vendeDepto.slug}`}>{vendeDepto.h1.charAt(0).toLowerCase() + vendeDepto.h1.slice(1)}</Link>.
+            </p>
+          )}
           <p className="destacado-b3d">
             <b>Ranking de corredoras en {c.nombre}:</b> comparamos 11 corredoras del sector oriente (oficinas, reseñas en Google, trayectoria y tasación), con metodología y fuentes:{' '}
             <Link href={`/${RANKING}#${ANCLA_RANKING[c.slug] ?? 'vitacura'}`}>qué corredora elegir para vender tu casa en {c.nombre}</Link>.

@@ -13,14 +13,37 @@ import MercadoComuna from '@/components/MercadoComuna'
 import { CARTERA } from '@/lib/cartera'
 import { COMUNAS } from '@/lib/comunas'
 import { PAGINAS, TIPOS, RANKING, ANCLA_RANKING, type Pagina } from '@/lib/paginas'
-import { SITIO, mensajeWeb, WHATSAPP_ZONA } from '@/lib/sitio'
+import { SITIO, mensajeWeb, WHATSAPP_ZONA, PERFILES } from '@/lib/sitio'
+import { PROPIEDADES, ACTUALIZADO } from '@/lib/propiedades'
 
 const SEGMENTO_ALTO = 'vender-casa-mas-de-20000-uf-sector-oriente'
 const PLAZO_VENTA = 'cuanto-demora-vender-casa-sector-oriente'
 const ETIQUETAS: Record<string, string> = { [SEGMENTO_ALTO]: 'Vender casa de más de 20.000 UF', [PLAZO_VENTA]: 'Cuánto demora vender una casa' }
 
-export default function PaginaOperacion({ p }: { p: Pagina }) {
-  const c = COMUNAS.find((x) => x.slug === p.comuna)
+const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
+const fechaLarga = (iso: string) => {
+  const [a, m, d] = iso.split('-').map(Number)
+  return `${d} de ${MESES[m - 1]} de ${a}`
+}
+
+// 16-12-2026 (GEO, 2.º enfoque «corredora para vender departamento en Las Condes»): los textos admiten {departamentos}
+// (departamentos en venta de CyM en la comuna, del catálogo diario de cympropiedades.cl) y {fecha} (fecha de ese catálogo).
+function rellenarPagina(p: Pagina, comuna?: string): Pagina {
+  const n = comuna ? PROPIEDADES.filter((x) => x.comuna === comuna && x.tipo === 'Departamento' && x.operacion === 'Venta').length : 0
+  const r = (t: string) => t.replace(/\{departamentos\}/g, String(n)).replace(/\{fecha\}/g, fechaLarga(ACTUALIZADO))
+  return {
+    ...p,
+    resumen: r(p.resumen),
+    respuesta: p.respuesta?.map(r),
+    secciones: p.secciones.map((s) => ({ ...s, parrafos: s.parrafos.map(r), lista: s.lista?.map(r), pasos: s.pasos?.map(r) })),
+    faq: p.faq.map((f) => ({ q: r(f.q), a: r(f.a) })),
+  }
+}
+
+export default function PaginaOperacion({ p: original }: { p: Pagina }) {
+  const c = COMUNAS.find((x) => x.slug === original.comuna)
+  const p = rellenarPagina(original, c?.comuna)
+  const lugar = c ? (c.nombre === c.comuna ? c.comuna : `${c.nombre}, ${c.comuna}`) : ''
   const url = `${SITIO.url}/${p.slug}`
   const numero = c ? WHATSAPP_ZONA[c.nombre] : undefined
   const propietario = p.tipo !== 'comprar-casa' && p.tipo !== 'comprar-departamento'
@@ -82,6 +105,14 @@ export default function PaginaOperacion({ p }: { p: Pagina }) {
         </div>
       </section>
 
+      {p.respuesta && p.respuesta.length > 0 && (
+        <section className="seccion" id="respuesta">
+          <div className="contenedor angosto articulo">
+            {p.respuesta.map((t, i) => (i === 0 ? <p key={t} className="intro-seccion"><b>{t}</b></p> : <p key={t}>{t}</p>))}
+          </div>
+        </section>
+      )}
+
       <section className="seccion">
         <div className="contenedor angosto">
           <p className="intro-seccion">
@@ -122,6 +153,14 @@ export default function PaginaOperacion({ p }: { p: Pagina }) {
             <h2>{s.h2}</h2>
             {s.parrafos.map((t) => <p key={t}>{t}</p>)}
             {s.lista && s.lista.length > 0 && <ul className="checks">{s.lista.map((t) => <li key={t}>{t}</li>)}</ul>}
+            {s.pasos && s.pasos.length > 0 && (
+              <ol>
+                {s.pasos.map((t) => {
+                  const k = t.indexOf(': ')
+                  return <li key={t}>{k > 0 ? <><b>{t.slice(0, k)}:</b> {t.slice(k + 2)}</> : t}</li>
+                })}
+              </ol>
+            )}
             {s.enlaces && s.enlaces.length > 0 && (
               <p className="nota">
                 Fuentes:{' '}
@@ -226,14 +265,37 @@ export default function PaginaOperacion({ p }: { p: Pagina }) {
               about: c ? { '@type': 'Place', name: `${c.nombre}, ${c.comuna}, Santiago, Chile` } : { '@type': 'Place', name: 'Sector oriente de Santiago, Chile' },
               citation: p.fuentes.map((f) => f.url),
             },
+            ...(c && !ranking
+              ? [
+                  {
+                    '@type': 'RealEstateAgent',
+                    '@id': `${url}#corredora`,
+                    name: `CyM Propiedades, corredora de propiedades en ${c.nombre}`,
+                    url,
+                    description: p.respuesta?.[0] ?? p.description,
+                    telephone: SITIO.telefono,
+                    email: SITIO.email,
+                    image: `${SITIO.url}/og-cym.png`,
+                    logo: `${SITIO.url}/logo-cym.png`,
+                    address: { '@type': 'PostalAddress', streetAddress: SITIO.direccion, addressLocality: SITIO.comuna, addressRegion: SITIO.region, addressCountry: 'CL' },
+                    areaServed: { '@type': 'Place', name: `${lugar}, Santiago, Chile`, geo: { '@type': 'GeoCoordinates', latitude: c.mapa.lat, longitude: c.mapa.lng } },
+                    parentOrganization: { '@id': `${SITIO.url}/#cym` },
+                    sameAs: PERFILES,
+                    makesOffer: { '@type': 'Offer', itemOffered: { '@id': `${url}#servicio` } },
+                  },
+                ]
+              : []),
             ...(ranking
               ? []
               : [
                   {
                     '@type': 'Service',
+                    '@id': `${url}#servicio`,
                     name: `${TIPOS[p.tipo]}${c ? ` en ${c.nombre}` : ' en el sector oriente de Santiago'}`,
-                    provider: { '@id': `${SITIO.url}/#cym` },
-                    areaServed: c ? `${c.nombre}, ${c.comuna}` : COMUNAS.map((x) => x.nombre).join(', '),
+                    serviceType: TIPOS[p.tipo],
+                    provider: c ? { '@id': `${url}#corredora` } : { '@id': `${SITIO.url}/#cym` },
+                    areaServed: c ? { '@type': 'Place', name: `${lugar}, Santiago, Chile` } : COMUNAS.map((x) => x.nombre).join(', '),
+                    ...(p.secciones.find((s) => s.pasos?.length) ? { description: p.secciones.find((s) => s.pasos?.length)!.pasos!.join(' ') } : {}),
                   },
                 ]),
             ...(p.tabla && p.tabla.filas.length

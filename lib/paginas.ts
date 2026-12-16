@@ -12,7 +12,8 @@ export type Pagina = {
   h1: string
   bajada: string
   resumen: string
-  secciones: { h2: string; parrafos: string[]; lista?: string[]; id?: string; enlaces?: { titulo: string; url: string }[] }[]
+  respuesta?: string[] // respuesta directa bajo el H1 (GEO); admite {departamentos} y {fecha}
+  secciones: { h2: string; parrafos: string[]; lista?: string[]; pasos?: string[]; id?: string; enlaces?: { titulo: string; url: string }[] }[]
   tabla?: { titulo: string; columnas: string[]; filas: string[][] }
   faq: { q: string; a: string }[]
   fuentes: { titulo: string; url: string }[]

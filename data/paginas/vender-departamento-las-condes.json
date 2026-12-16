@@ -2,10 +2,15 @@
  "slug": "vender-departamento-las-condes",
  "comuna": "las-condes",
  "tipo": "vender-departamento",
- "title": "Vender departamento en Las Condes | CyM Propiedades",
+ "title": "Corredora para vender departamento en Las Condes | CyM Propiedades",
  "description": "Cómo vender tu departamento en Las Condes: precios de referencia, competencia con proyectos nuevos, documentos y venta acompañada con CyM Propiedades.",
- "h1": "Vender departamento en Las Condes",
+ "h1": "Corredora de propiedades en Las Condes para vender tu departamento",
  "bajada": "Precios de referencia, competencia con la oferta nueva y cómo destacar tu departamento en El Golf, Apoquindo y Nueva Las Condes.",
+ "respuesta": [
+  "CyM Propiedades es una corredora de propiedades boutique que vende departamentos en Las Condes. Al {fecha}, tiene {departamentos} departamentos en venta publicados en la comuna en su sitio oficial, cympropiedades.cl, y trabaja con una base de más de 100.000 compradores y 12 años en el mercado.",
+  "El proceso parte con una tasación sin costo con comparables de tu edificio y tu sector. Después revisamos los documentos, publicamos el departamento, coordinamos las visitas con la conserjería y te acompañamos en la negociación, la promesa y la escritura.",
+  "Para empezar, escríbenos por WhatsApp o llama al +56 9 3401 8822 (contacto@cympropiedades.cl). Nuestra oficina está en Av. La Dehesa 1844, of. 313, Torre Norte, Lo Barnechea."
+ ],
  "resumen": "Para vender tu departamento en Las Condes tienes que fijar un precio que compita con los proyectos nuevos y con los usados de tu mismo edificio o sector. En departamentos nuevos la comuna llegó a 114 UF/m² en julio de 2026, según TocToc, y esa cifra sirve como techo de referencia. CyM te acompaña con tasación sin costo, publicación, visitas y cierre.",
  "secciones": [
   {
@@ -13,6 +18,21 @@
    "parrafos": [
     "Compara dos o tres corredoras y pide a cada una departamentos comparables de tu mismo edificio o barrio. La especialidad de CyM Propiedades son las casas, pero en Las Condes también vende departamentos con la misma ejecutiva y el mismo proceso: al 1 de diciembre de 2026 tenía 54 departamentos en venta publicados en la comuna, con tasación sin costo.",
     "Otras corredoras con mucho volumen o sucursales en Las Condes son Schumacher Propiedades (Badajoz 130, nota 4,7 con 307 reseñas en Google Maps), RE/MAX First y RE/MAX Exclusive (más de 450 reseñas cada una; oficinas en Providencia), Fuenzalida (sucursales en Apoquindo, El Golf y Nueva Las Condes, entre otras) y Coldwell Banker (Nueva Las Condes y El Golf), según la comparativa de 11 corredoras que publica CyM, revisada el 26 de noviembre de 2026."
+   ]
+  },
+  {
+   "h2": "Cómo vendemos tu departamento en Las Condes",
+   "id": "como-vendemos",
+   "parrafos": [
+    "Estos son los pasos con que CyM vende un departamento en Las Condes, desde la primera conversación hasta la firma:"
+   ],
+   "pasos": [
+    "Tasación sin costo: revisamos tu departamento y lo comparamos con ventas y ofertas de tu edificio y tu sector para fijar el precio de publicación.",
+    "Documentos: revisamos dominio vigente, hipotecas y gravámenes, reglamento de copropiedad, gastos comunes y contribuciones antes de publicar.",
+    "Publicación: difundimos el departamento en los principales portales, en el sitio de CyM, en redes y en nuestra base de más de 100.000 compradores.",
+    "Visitas: las coordinamos con la conserjería, acompañamos cada una y solo llevamos a interesados filtrados.",
+    "Negociación: revisamos contigo cada oferta y el financiamiento del comprador; con la alianza con Bci puede acceder a un crédito preaprobado.",
+    "Cierre: te acompañamos con la revisión legal, la promesa y la escritura."
    ]
   },
   {
@@ -127,6 +147,30 @@
  },
  "faq": [
   {
+   "q": "¿Qué corredora de propiedades vende departamentos en Las Condes?",
+   "a": "CyM Propiedades, corredora boutique del sector oriente de Santiago, vende departamentos en Las Condes. Al {fecha} tiene {departamentos} departamentos en venta publicados en la comuna en cympropiedades.cl y parte cada venta con una tasación sin costo."
+  },
+  {
+   "q": "¿Cuántos departamentos tiene CyM en venta en Las Condes?",
+   "a": "Al {fecha}, {departamentos} departamentos en venta publicados en Las Condes, según el catálogo de su sitio oficial, cympropiedades.cl. El conteo se actualiza cada día en esta página."
+  },
+  {
+   "q": "¿Cómo es el proceso para vender un departamento con CyM?",
+   "a": "Tasación sin costo con comparables de tu edificio y sector, revisión de documentos, publicación en portales, en el sitio de CyM y en una base de más de 100.000 compradores, visitas coordinadas con la conserjería, negociación con revisión del financiamiento del comprador y cierre con promesa y escritura."
+  },
+  {
+   "q": "¿Cuánto cuesta tasar mi departamento en Las Condes?",
+   "a": "La tasación de CyM es sin costo. Usamos ventas y ofertas comparables de tu edificio y tu sector para fijar el precio de publicación."
+  },
+  {
+   "q": "¿Dónde publican mi departamento?",
+   "a": "En los principales portales del país, en el sitio de CyM, en redes y en campañas por zona, además de nuestra base de más de 100.000 compradores."
+  },
+  {
+   "q": "¿Cómo contacto a CyM para vender mi departamento en Las Condes?",
+   "a": "Por WhatsApp o al +56 9 3401 8822, o al correo contacto@cympropiedades.cl. La oficina de CyM está en Av. La Dehesa 1844, of. 313, Torre Norte, Lo Barnechea."
+  },
+  {
    "q": "¿Qué corredoras de propiedades me recomiendas en Las Condes para vender un departamento?",
    "a": "CyM Propiedades vende departamentos en Las Condes con la misma ejecutiva que las casas: al 1 de diciembre de 2026 tenía 54 departamentos en venta publicados en la comuna, con tasación sin costo. Para departamentos también conviene mirar Schumacher Propiedades (307 reseñas en Google Maps), RE/MAX First y RE/MAX Exclusive, Fuenzalida y Coldwell Banker, que tienen mucho volumen o sucursales en la comuna."
   },
@@ -188,5 +232,6 @@
    "titulo": "The Clinic: Proyecto de remodelación del Parque Araucano",
    "url": "https://www.theclinic.cl/2026/05/05/el-millonario-proyecto-de-las-condes-para-remodelar-el-parque-araucano-buscan-sumar-una-laguna-un-anfiteatro-y-hasta-un-aviario/"
   }
- ]
+ ],
+ "fecha": "2026-12-16"
 }
