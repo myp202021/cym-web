@@ -297,7 +297,8 @@ async function main() {
   const slug = slugify(art.titulo)
   if (guias.some((g) => g.slug === slug)) throw new Error('Slug repetido: ' + slug)
   const resumen = texto(html.match(/<p>[\s\S]*?<\/p>/)[0]).slice(0, 300)
-  const guia = { slug, titulo: art.titulo, descripcion: art.descripcion, resumen, html, faq: art.faq, comuna: t.comuna, tema: t.tema, ia: t.ia || null, fecha: new Date().toISOString().slice(0, 10) }
+  const descCorta = art.descripcion.length <= 155 ? art.descripcion : art.descripcion.slice(0, 155).replace(/[\s,;:]+\S*$/, '') + '.'
+  const guia = { slug, titulo: art.titulo, descripcion: descCorta, resumen, html, faq: art.faq, comuna: t.comuna, tema: t.tema, ia: t.ia || null, fecha: new Date().toISOString().slice(0, 10) }
   // Imagen destacada obligatoria (foto CC0 en public/guias/<slug>.jpg); sin imagen no se publica
   if (!(await imagenGuia(guia, { prueba: PRUEBA }))) throw new Error('Sin imagen destacada: no se publica')
   if (PRUEBA) { console.log(`🧪 PRUEBA=1: guía generada, revisada (anti-invención OK) y con foto elegida; NO se publica (${largo.palabras(html)} palabras)`); return }

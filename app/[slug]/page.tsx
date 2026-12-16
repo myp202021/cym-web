@@ -63,7 +63,7 @@ export default async function PaginaRaiz({ params }: Props) {
       </nav>
 
       <section className="hero hero-zona">
-        <FondoHero src={FONDOS[c.slug as keyof typeof FONDOS]} />
+        <FondoHero src={FONDOS[c.slug as keyof typeof FONDOS]} alt={`Casa en venta en ${c.nombre}, CyM Propiedades`} />
         <div className="contenedor">
           <p className="sobretitulo">CyM Propiedades · {lugar}</p>
           <h1>{c.h1}</h1>

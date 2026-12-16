@@ -16,11 +16,12 @@ export const FONDOS = {
   contacto: F(26),
 } as const
 
-export default function FondoHero({ src }: { src?: string }) {
+// alt descriptivo (16-12-2026): la auditoría on-page cuenta alt vacío como imagen sin alt.
+export default function FondoHero({ src, alt = 'Casa en venta en el sector oriente de Santiago, CyM Propiedades' }: { src?: string; alt?: string }) {
   if (!src) return null
   return (
     <>
-      <Image src={src} alt="" fill priority sizes="100vw" className="hero-fondo" />
+      <Image src={src} alt={alt} fill priority sizes="100vw" className="hero-fondo" />
       <span className="hero-velo" aria-hidden="true" />
     </>
   )

@@ -46,7 +46,7 @@ export default async function PaginaZona({ params }: Props) {
       </nav>
 
       <section className="hero hero-zona">
-        <FondoHero src={FONDOS[z.slug as keyof typeof FONDOS] || FONDOS.home} />
+        <FondoHero src={FONDOS[z.slug as keyof typeof FONDOS] || FONDOS.home} alt={`Propiedades en venta en ${z.nombre}, CyM Propiedades`} />
         <div className="contenedor">
           <p className="sobretitulo">
             {z.nombre === z.comuna ? 'Comuna de' : 'Sector de'} {z.nombre === z.comuna ? z.comuna : `${z.nombre}, ${z.comuna}`}

@@ -78,8 +78,23 @@ export function formatoUF(n: number) {
   return 'UF ' + n.toLocaleString('es-CL')
 }
 
+// Tildes que faltan en los títulos de cympropiedades.cl y conectores en minúscula (16-12-2026, corrección ortográfica).
+const TILDES: Record<string, string> = {
+  cordova: 'córdova', damian: 'damián', clinica: 'clínica', raul: 'raúl', labbe: 'labbé', rio: 'río', arrayan: 'arrayán',
+  principe: 'príncipe', larrain: 'larraín', ohiggins: "o'Higgins", neveria: 'nevería', duplex: 'dúplex', triplex: 'tríplex', jardin: 'jardín',
+  maria: 'maría', jose: 'josé', colon: 'colón', fernandez: 'fernández', sebastian: 'sebastián', catolica: 'católica',
+  quinchamali: 'quinchamalí', panoramica: 'panorámica', mediterranea: 'mediterránea', frances: 'francés',
+}
+const CONECTORES = new Set(['de', 'del', 'con', 'y', 'e', 'a', 'al', 'en', 'para', 'por', 'sin', 'o'])
+
 export function titulo(p: Propiedad) {
-  const t = p.titulo.toLowerCase().replace(/(^|[\s./(-])\p{L}/gu, (c) => c.toUpperCase())
+  const base = p.titulo.toLowerCase().replace(/[a-záéíóúñü']+/g, (w) => TILDES[w] || w)
+  let primera = true
+  const t = base.replace(/(^|[\s./(-])(\p{L}[\p{L}']*)/gu, (m, sep: string, w: string) => {
+    const conector = !primera && sep === ' ' && CONECTORES.has(w)
+    primera = false
+    return sep + (conector ? w : w.charAt(0).toUpperCase() + w.slice(1))
+  })
   return t.length > 70 ? t.slice(0, 67).trim() + '…' : t
 }
 

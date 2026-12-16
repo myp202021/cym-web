@@ -17,8 +17,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const g = guia((await params).slug)
   if (!g) return {}
-  const titulo = g.tituloSeo || `${g.titulo} | CyM`
-  return { title: titulo, description: g.descripcion, alternates: { canonical: `/guias/${g.slug}` }, openGraph: { title: titulo, description: g.descripcion, url: `/guias/${g.slug}`, type: 'article', images: [g.imagen || '/og-cym.png'] } }
+  // Guarda de largo (16-12-2026): título ≤ 60 y descripción ≤ 155 aunque el agente de blog entregue más.
+  const corta = (t: string, n: number) => (t.length <= n ? t : t.slice(0, n).replace(/[\s,;:·|-]+\S*$/, ''))
+  const titulo = [g.tituloSeo, `${g.titulo} | CyM`, g.titulo].find((t) => t && t.length <= 60) || corta(g.titulo, 60)
+  const descripcion = corta(g.descripcion, 155)
+  return { title: titulo, description: descripcion, alternates: { canonical: `/guias/${g.slug}` }, openGraph: { title: titulo, description: descripcion, url: `/guias/${g.slug}`, type: 'article', images: [g.imagen || '/og-cym.png'] } }
 }
 
 export default async function PaginaGuia({ params }: Props) {

@@ -62,7 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <noscript>
           <iframe src={`https://www.googletagmanager.com/ns.html?id=${TRACKING.gtm}`} height="0" width="0" style={{ display: 'none', visibility: 'hidden' }} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img height="1" width="1" style={{ display: 'none' }} alt="" src={`https://www.facebook.com/tr?id=${TRACKING.pixel}&ev=PageView&noscript=1`} />
+          <img height="1" width="1" style={{ display: 'none' }} alt="Píxel de medición de Meta" src={`https://www.facebook.com/tr?id=${TRACKING.pixel}&ev=PageView&noscript=1`} />
         </noscript>
         <JsonLd data={organizacion} />
         <JsonLd data={{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITIO.nombre, url: SITIO.url, inLanguage: 'es-CL', publisher: { '@id': `${SITIO.url}/#cym` } }} />

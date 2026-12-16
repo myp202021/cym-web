@@ -19,6 +19,10 @@ export function generateStaticParams() {
   return PROPIEDADES.map((p) => ({ zona: p.zona, codigo: p.codigo }))
 }
 
+function primeraQueCabe(max: number, opciones: string[]) {
+  return opciones.find((o) => o.length <= max) || opciones[opciones.length - 1]
+}
+
 function datosPagina(zonaSlug: string, codigo: string) {
   const p = porCodigo(codigo)
   const z = buscarZona(zonaSlug)
@@ -27,13 +31,20 @@ function datosPagina(zonaSlug: string, codigo: string) {
   const zonaTxt = p.sector || z.nombre
   const m2 = p.m2_construidos ? ` de ${p.m2_construidos} m²` : ''
   const h1 = `${p.tipo}${m2} en venta en ${zonaTxt}`
-  const title = `${p.tipo} en venta en ${zonaTxt}, ${p.precio} · Cód. ${p.codigo} | CyM`
-  const description = [
+  // Título y descripción dentro de 60 y 155 caracteres (16-12-2026): se prueba de la forma más completa a la más corta.
+  const title = primeraQueCabe(60, [
+    `${p.tipo} en venta en ${zonaTxt}, ${p.precio} · Cód. ${p.codigo} | CyM`,
+    `${p.tipo} en ${zonaTxt}, ${p.precio} · Cód. ${p.codigo} | CyM`,
+    `${p.tipo} en ${zonaTxt}, ${p.precio} · ${p.codigo} | CyM`,
+    `${p.tipo} en ${zonaTxt}, ${p.precio} | CyM`,
+  ])
+  const desc0 = [
     `${p.tipo}${m2}`,
     p.m2_terreno ? ` en terreno de ${p.m2_terreno} m²` : '',
     p.dormitorios ? ` con ${p.dormitorios} dormitorios${p.banos ? ` y ${p.banos} baños` : ''}` : '',
-    ` en ${zonaTxt}${p.sector || z.nombre !== z.comuna ? `, ${p.comuna}` : ""}. ${p.precio}. Agenda tu visita con CyM Propiedades.`,
+    ` en ${zonaTxt}${p.sector || z.nombre !== z.comuna ? `, ${p.comuna}` : ""}. ${p.precio}.`,
   ].join('')
+  const description = primeraQueCabe(155, [`${desc0} Agenda tu visita con CyM Propiedades.`, `${desc0} Agenda tu visita con CyM.`, desc0, desc0.slice(0, 152).replace(/\s+\S*$/, '') + '…'])
   return { p, z, lugar, title, description, h1 }
 }
 
