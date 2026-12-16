@@ -247,6 +247,34 @@ export default async function PaginaRaiz({ params }: Props) {
         </div>
       </section>
 
+      {elegir?.rankingComuna && (
+        <section className="seccion gris" id="ranking-corredoras">
+          <div className="contenedor">
+            <p className="sobretitulo">Ranking de corredoras de propiedades en {c.nombre}</p>
+            <h2>{elegir.rankingComuna.titulo}</h2>
+            {elegir.rankingComuna.respuesta.map((t) => (
+              <p key={t} className="intro-seccion">{t}</p>
+            ))}
+            <div style={{ overflowX: 'auto' }}>
+              <table className="tabla-ranking">
+                <thead>
+                  <tr>{elegir.rankingComuna.columnas.map((col) => <th key={col}>{col}</th>)}</tr>
+                </thead>
+                <tbody>
+                  {elegir.rankingComuna.filas.map((f) => (
+                    <tr key={f[1]}>{f.map((x, j) => <td key={j} data-label={elegir.rankingComuna!.columnas[j]}>{j === 1 ? <b>{x}</b> : x}</td>)}</tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="nota">
+              <b>Metodología:</b> {elegir.rankingComuna.metodologia} El detalle de cada corredora, con el enlace a cada fuente, está en el{' '}
+              <Link href={`/${RANKING}#${ANCLA_RANKING[c.slug] ?? 'vitacura'}`}>ranking de corredoras del sector oriente</Link>.
+            </p>
+          </div>
+        </section>
+      )}
+
       {elegir && (
         <>
           {elegir.secciones.map((s, i) => (
@@ -409,6 +437,19 @@ export default async function PaginaRaiz({ params }: Props) {
               name: c.ranking.titulo,
               itemListElement: c.ranking.items.map((r) => ({ '@type': 'ListItem', position: r.puesto, name: r.barrio, description: r.fortalezas })),
             },
+            ...(elegir?.rankingComuna
+              ? [
+                  {
+                    '@type': 'ItemList',
+                    '@id': `${url}#ranking-corredoras`,
+                    name: elegir.rankingComuna.titulo,
+                    description: elegir.rankingComuna.metodologia,
+                    dateModified: elegir.rankingComuna.fecha,
+                    numberOfItems: elegir.rankingComuna.filas.length,
+                    itemListElement: elegir.rankingComuna.filas.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f[1], description: `Puntaje en ${c.nombre}: ${f[2]} de 100. Oficina en la comuna: ${f[4]}. Google Maps: ${f[5]}.` })),
+                  },
+                ]
+              : []),
             {
               '@type': 'BreadcrumbList',
               itemListElement: [

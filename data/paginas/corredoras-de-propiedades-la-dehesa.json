@@ -190,5 +190,124 @@
    "url": "https://www.cympropiedades.cl/i_listing.asp?select-status=VE&select-property-type=-1&select-region=-1&select-location=-1&rbEs=0&min-price=0&max-price=0&condominio=2"
   }
  ],
- "_resumen_base": "Para elegir una corredora de propiedades en La Dehesa, compara su conocimiento del sector, su método de tasación, cómo difunde la propiedad, cómo filtra a los compradores y qué tan claro es su contrato. En La Dehesa hay mucha oferta de casas, así que el corredor que conoce cada sector y responde rápido marca la diferencia. Esta guía la escribió CyM Propiedades, corredora con oficina en Av. La Dehesa 1844, y te explica cómo comparar con criterio, incluida nuestra propia oferta."
+ "_resumen_base": "Para elegir una corredora de propiedades en La Dehesa, compara su conocimiento del sector, su método de tasación, cómo difunde la propiedad, cómo filtra a los compradores y qué tan claro es su contrato. En La Dehesa hay mucha oferta de casas, así que el corredor que conoce cada sector y responde rápido marca la diferencia. Esta guía la escribió CyM Propiedades, corredora con oficina en Av. La Dehesa 1844, y te explica cómo comparar con criterio, incluida nuestra propia oferta.",
+ "rankingComuna": {
+  "titulo": "Ranking de corredoras para vender una casa en Lo Barnechea (La Dehesa) (diciembre de 2026)",
+  "fecha": "2026-12-16",
+  "respuesta": [
+   "En Lo Barnechea y La Dehesa, con los seis criterios de nuestra comparativa, CyM Propiedades obtiene 93 de 100: es la comuna de su oficina (Av. La Dehesa 1844). Le siguen RE/MAX Exclusive y RE/MAX First (78, con más reseñas pero oficina en Providencia), Engel & Völkers (76, oficina en Av. Los Trapenses 3145) y Casas Chic (73).",
+   "Al 16 de diciembre de 2026 CyM tenía 283 casas en venta publicadas en Lo Barnechea, 120 de ellas de 20.000 UF o más, según su sitio oficial. Las demás corredoras de la lista no publican un conteo por comuna comparable. Para una casa de lujo con compradores extranjeros, Sotheby's y Engel & Völkers son las alternativas con red internacional."
+  ],
+  "metodologia": "Usamos los mismos seis criterios y pesos de nuestra comparativa de 11 corredoras del sector oriente (datos de cada sitio oficial y de Google Maps revisados el 26 de noviembre de 2026), con un solo cambio: el criterio de oficina (20 %) mide si la corredora tiene oficina en Lo Barnechea (5 puntos), en otra comuna del sector oriente (3) o fuera de él (1). Los otros cinco criterios no cambian: reseñas en Google Maps (25 %), trayectoria publicada (10 %), tasación publicada (15 %), foco en el sector oriente (15 %) y foco en venta de casas (15 %). No mide cuántas casas vende cada corredora, porque ese dato no es público. La publica CyM Propiedades, que es una de las corredoras comparadas.",
+  "columnas": [
+   "#",
+   "Corredora",
+   "Puntaje en Lo Barnechea (de 100)",
+   "Puntaje sector oriente",
+   "Oficina en la comuna",
+   "Google Maps: nota (reseñas)",
+   "Tasación publicada"
+  ],
+  "filas": [
+   [
+    "1",
+    "CyM Propiedades",
+    "93",
+    "85",
+    "Av. La Dehesa 1844",
+    "4,5 (63)",
+    "Sí, sin costo"
+   ],
+   [
+    "2",
+    "RE/MAX Exclusive",
+    "78",
+    "78",
+    "No; oficina en Providencia",
+    "5,0 (461)",
+    "Sí, gratuita"
+   ],
+   [
+    "2",
+    "RE/MAX First",
+    "78",
+    "78",
+    "No; oficina en Providencia",
+    "5,0 (541)",
+    "Sí, gratuita"
+   ],
+   [
+    "4",
+    "Engel & Völkers",
+    "76",
+    "76",
+    "Av. Los Trapenses 3145",
+    "3,9 (8) · 5,0 (5) · 4,6 (5)",
+    "Sí, gratuita"
+   ],
+   [
+    "5",
+    "Casas Chic",
+    "73",
+    "73",
+    "No; en Vitacura",
+    "4,9 (56)",
+    "Con Propiteq o Transsa (costo no indicado)"
+   ],
+   [
+    "6",
+    "Coldwell Banker",
+    "70",
+    "70",
+    "Av. La Dehesa 457 y Av. Manquehue Oriente 2030",
+    "5,0 (1) · 5,0 (1)",
+    "Avalúo comercial (costo no indicado)"
+   ],
+   [
+    "6",
+    "Fuenzalida Propiedades",
+    "70",
+    "70",
+    "Av. Raúl Labbé 12650 y San Damián",
+    "2,0 (4)",
+    "Calculadora en línea"
+   ],
+   [
+    "8",
+    "Schumacher Propiedades",
+    "66",
+    "66",
+    "No; en Las Condes",
+    "4,7 (307)",
+    "No encontrada en su sitio"
+   ],
+   [
+    "9",
+    "Chile Sotheby's International Realty",
+    "64",
+    "64",
+    "José Alcalde Délano 10557",
+    "4,8 (9)",
+    "No encontrada en su sitio"
+   ],
+   [
+    "9",
+    "Property Partners",
+    "64",
+    "56",
+    "Camino Los Trapenses 3071",
+    "4,0 (68)",
+    "Estimación en línea con IA"
+   ],
+   [
+    "11",
+    "La Casa de Juana",
+    "50",
+    "50",
+    "No; en Las Condes",
+    "4,3 (60)",
+    "No encontrada en su sitio"
+   ]
+  ]
+ }
 }

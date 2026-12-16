@@ -616,10 +616,6 @@ export const CODIGOS: Record<string, { zona: string; tipo: string }> = {
     "zona": "Las Condes",
     "tipo": "Departamento"
   },
-  "4641": {
-    "zona": "La Dehesa",
-    "tipo": "Casa"
-  },
   "4646": {
     "zona": "La Dehesa",
     "tipo": "Casa"
@@ -637,10 +633,6 @@ export const CODIGOS: Record<string, { zona: string; tipo: string }> = {
     "tipo": "Casa"
   },
   "4668": {
-    "zona": "La Dehesa",
-    "tipo": "Casa"
-  },
-  "4674": {
     "zona": "La Dehesa",
     "tipo": "Casa"
   },
@@ -1664,10 +1656,6 @@ export const CODIGOS: Record<string, { zona: string; tipo: string }> = {
     "zona": "La Dehesa",
     "tipo": "Casa"
   },
-  "5566": {
-    "zona": "La Dehesa",
-    "tipo": "Casa"
-  },
   "5567": {
     "zona": "Vitacura",
     "tipo": "Casa"
@@ -2508,10 +2496,6 @@ export const CODIGOS: Record<string, { zona: string; tipo: string }> = {
     "zona": "La Reina",
     "tipo": "Casa"
   },
-  "5978": {
-    "zona": "Las Condes",
-    "tipo": "Departamento"
-  },
   "5979": {
     "zona": "San Carlos de Apoquindo",
     "tipo": "Casa"
@@ -2580,10 +2564,6 @@ export const CODIGOS: Record<string, { zona: string; tipo: string }> = {
     "zona": "La Reina",
     "tipo": "Departamento"
   },
-  "6005": {
-    "zona": "Las Condes",
-    "tipo": "Departamento"
-  },
   "6007": {
     "zona": "La Dehesa",
     "tipo": "Departamento"
@@ -2607,10 +2587,6 @@ export const CODIGOS: Record<string, { zona: string; tipo: string }> = {
   "6022": {
     "zona": "San Carlos de Apoquindo",
     "tipo": "Casa"
-  },
-  "6023": {
-    "zona": "Las Condes",
-    "tipo": "Departamento"
   },
   "6024": {
     "zona": "Las Condes",
@@ -2824,6 +2800,10 @@ export const CODIGOS: Record<string, { zona: string; tipo: string }> = {
     "zona": "Vitacura",
     "tipo": "Casa"
   },
+  "6097": {
+    "zona": "Vitacura",
+    "tipo": "Casa"
+  },
   "6098": {
     "zona": "Vitacura",
     "tipo": "Casa"
@@ -3012,10 +2992,6 @@ export const CODIGOS: Record<string, { zona: string; tipo: string }> = {
     "zona": "Las Condes",
     "tipo": "Departamento"
   },
-  "6165": {
-    "zona": "La Dehesa",
-    "tipo": "Casa"
-  },
   "6167": {
     "zona": "San Carlos de Apoquindo",
     "tipo": "Casa"
@@ -3068,6 +3044,10 @@ export const CODIGOS: Record<string, { zona: string; tipo: string }> = {
     "zona": "Vitacura",
     "tipo": "Casa"
   },
+  "6181": {
+    "zona": "Vitacura",
+    "tipo": "Casa"
+  },
   "6184": {
     "zona": "Vitacura",
     "tipo": "Departamento"
@@ -3111,6 +3091,10 @@ export const CODIGOS: Record<string, { zona: string; tipo: string }> = {
   "6209": {
     "zona": "Las Condes",
     "tipo": "Departamento"
+  },
+  "6211": {
+    "zona": "Vitacura",
+    "tipo": "Casa"
   },
   "6212": {
     "zona": "Las Condes",
@@ -3193,6 +3177,34 @@ export const CODIGOS: Record<string, { zona: string; tipo: string }> = {
     "tipo": "Casa"
   },
   "6247": {
+    "zona": "La Dehesa",
+    "tipo": "Casa"
+  },
+  "6250": {
+    "zona": "Las Condes",
+    "tipo": "Casa"
+  },
+  "6251": {
+    "zona": "Vitacura",
+    "tipo": "Casa"
+  },
+  "6252": {
+    "zona": "Las Condes",
+    "tipo": "Casa"
+  },
+  "6253": {
+    "zona": "Vitacura",
+    "tipo": "Casa"
+  },
+  "6254": {
+    "zona": "La Dehesa",
+    "tipo": "Casa"
+  },
+  "6258": {
+    "zona": "La Dehesa",
+    "tipo": "Casa"
+  },
+  "6261": {
     "zona": "La Dehesa",
     "tipo": "Casa"
   }

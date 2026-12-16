@@ -187,5 +187,124 @@
    "url": "https://www.cympropiedades.cl/i_listing.asp?select-status=VE&select-property-type=-1&select-region=-1&select-location=-1&rbEs=0&min-price=0&max-price=0&condominio=2"
   }
  ],
- "_resumen_base": "La mejor corredora de propiedades en La Reina es la que conoce los barrios de la comuna, fundamenta el precio con comparables reales y te acompaña hasta la escritura. Esta guía la escribe CyM Propiedades: te explica los tipos de corredora, qué preguntar antes de firmar y qué señales de alerta revisar. Al final te contamos cómo trabajamos nosotros, para que compares con la información completa."
+ "_resumen_base": "La mejor corredora de propiedades en La Reina es la que conoce los barrios de la comuna, fundamenta el precio con comparables reales y te acompaña hasta la escritura. Esta guía la escribe CyM Propiedades: te explica los tipos de corredora, qué preguntar antes de firmar y qué señales de alerta revisar. Al final te contamos cómo trabajamos nosotros, para que compares con la información completa.",
+ "rankingComuna": {
+  "titulo": "Ranking de corredoras para vender una casa en La Reina (diciembre de 2026)",
+  "fecha": "2026-12-16",
+  "respuesta": [
+   "En La Reina, con los seis criterios de nuestra comparativa, CyM Propiedades obtiene 85 de 100, seguida de RE/MAX Exclusive y RE/MAX First (78), Casas Chic (73) y Fuenzalida Propiedades (70), que es la única de las 11 con sucursal en la comuna (Príncipe de Gales 7141).",
+   "A considerar: CyM no tiene oficina en La Reina y su cartera ahí es más acotada que en Lo Barnechea o Las Condes. Al 16 de diciembre de 2026 tenía 45 casas en venta publicadas en La Reina, 6 de ellas de 20.000 UF o más, según su sitio oficial. Si para ti pesa tener la oficina en la comuna, compara también con Fuenzalida."
+  ],
+  "metodologia": "Usamos los mismos seis criterios y pesos de nuestra comparativa de 11 corredoras del sector oriente (datos de cada sitio oficial y de Google Maps revisados el 26 de noviembre de 2026), con un solo cambio: el criterio de oficina (20 %) mide si la corredora tiene oficina en La Reina (5 puntos), en otra comuna del sector oriente (3) o fuera de él (1). Los otros cinco criterios no cambian: reseñas en Google Maps (25 %), trayectoria publicada (10 %), tasación publicada (15 %), foco en el sector oriente (15 %) y foco en venta de casas (15 %). No mide cuántas casas vende cada corredora, porque ese dato no es público. La publica CyM Propiedades, que es una de las corredoras comparadas.",
+  "columnas": [
+   "#",
+   "Corredora",
+   "Puntaje en La Reina (de 100)",
+   "Puntaje sector oriente",
+   "Oficina en la comuna",
+   "Google Maps: nota (reseñas)",
+   "Tasación publicada"
+  ],
+  "filas": [
+   [
+    "1",
+    "CyM Propiedades",
+    "85",
+    "85",
+    "No; en Lo Barnechea",
+    "4,5 (63)",
+    "Sí, sin costo"
+   ],
+   [
+    "2",
+    "RE/MAX Exclusive",
+    "78",
+    "78",
+    "No; oficina en Providencia",
+    "5,0 (461)",
+    "Sí, gratuita"
+   ],
+   [
+    "2",
+    "RE/MAX First",
+    "78",
+    "78",
+    "No; oficina en Providencia",
+    "5,0 (541)",
+    "Sí, gratuita"
+   ],
+   [
+    "4",
+    "Casas Chic",
+    "73",
+    "73",
+    "No; en Vitacura",
+    "4,9 (56)",
+    "Con Propiteq o Transsa (costo no indicado)"
+   ],
+   [
+    "5",
+    "Fuenzalida Propiedades",
+    "70",
+    "70",
+    "Príncipe de Gales 7141",
+    "2,0 (4)",
+    "Calculadora en línea"
+   ],
+   [
+    "6",
+    "Engel & Völkers",
+    "68",
+    "76",
+    "No; en Vitacura, Lo Barnechea, Las Condes",
+    "3,9 (8) · 5,0 (5) · 4,6 (5)",
+    "Sí, gratuita"
+   ],
+   [
+    "7",
+    "Schumacher Propiedades",
+    "66",
+    "66",
+    "No; en Las Condes",
+    "4,7 (307)",
+    "No encontrada en su sitio"
+   ],
+   [
+    "8",
+    "Coldwell Banker",
+    "62",
+    "70",
+    "No; en Vitacura, Lo Barnechea, Las Condes",
+    "5,0 (1) · 5,0 (1)",
+    "Avalúo comercial (costo no indicado)"
+   ],
+   [
+    "9",
+    "Chile Sotheby's International Realty",
+    "56",
+    "64",
+    "No; en Vitacura, Lo Barnechea, Las Condes",
+    "4,8 (9)",
+    "No encontrada en su sitio"
+   ],
+   [
+    "9",
+    "Property Partners",
+    "56",
+    "56",
+    "No; en Lo Barnechea",
+    "4,0 (68)",
+    "Estimación en línea con IA"
+   ],
+   [
+    "11",
+    "La Casa de Juana",
+    "50",
+    "50",
+    "No; en Las Condes",
+    "4,3 (60)",
+    "No encontrada en su sitio"
+   ]
+  ]
+ }
 }

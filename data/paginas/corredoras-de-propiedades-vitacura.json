@@ -181,5 +181,124 @@
    "url": "https://www.cympropiedades.cl/i_listing.asp?select-status=VE&select-property-type=-1&select-region=-1&select-location=-1&rbEs=0&min-price=0&max-price=0&condominio=2"
   }
  ],
- "_resumen_base": "Para elegir entre las corredoras de propiedades en Vitacura, compara cuatro cosas: experiencia vendiendo casas en la comuna, cómo llegan a compradores reales, qué incluye su servicio por escrito y quién te atiende día a día. Esta guía la escribió CyM Propiedades, corredora especializada en casas en Vitacura, La Dehesa y San Carlos de Apoquindo, y la recomendamos como opción para vender tu casa en la comuna."
+ "_resumen_base": "Para elegir entre las corredoras de propiedades en Vitacura, compara cuatro cosas: experiencia vendiendo casas en la comuna, cómo llegan a compradores reales, qué incluye su servicio por escrito y quién te atiende día a día. Esta guía la escribió CyM Propiedades, corredora especializada en casas en Vitacura, La Dehesa y San Carlos de Apoquindo, y la recomendamos como opción para vender tu casa en la comuna.",
+ "rankingComuna": {
+  "titulo": "Ranking de corredoras para vender una casa en Vitacura (diciembre de 2026)",
+  "fecha": "2026-12-16",
+  "respuesta": [
+   "En Vitacura, con los seis criterios de nuestra comparativa, CyM Propiedades obtiene 85 de 100, seguida de Casas Chic (81, con oficina en la comuna según Google Maps y nota 4,9 con 56 reseñas), RE/MAX Exclusive y RE/MAX First (78, con más reseñas pero oficina en Providencia) y Engel & Völkers (76, oficina en Av. Nueva Costanera 3832).",
+   "CyM no tiene oficina en Vitacura (la suya está en Av. La Dehesa 1844, Lo Barnechea); suma por su foco declarado en venta de casas del sector oriente y su tasación sin costo. Al 16 de diciembre de 2026 tenía 150 casas en venta publicadas en Vitacura, 71 de ellas de 20.000 UF o más, según su sitio oficial."
+  ],
+  "metodologia": "Usamos los mismos seis criterios y pesos de nuestra comparativa de 11 corredoras del sector oriente (datos de cada sitio oficial y de Google Maps revisados el 26 de noviembre de 2026), con un solo cambio: el criterio de oficina (20 %) mide si la corredora tiene oficina en Vitacura (5 puntos), en otra comuna del sector oriente (3) o fuera de él (1). Los otros cinco criterios no cambian: reseñas en Google Maps (25 %), trayectoria publicada (10 %), tasación publicada (15 %), foco en el sector oriente (15 %) y foco en venta de casas (15 %). No mide cuántas casas vende cada corredora, porque ese dato no es público. La publica CyM Propiedades, que es una de las corredoras comparadas.",
+  "columnas": [
+   "#",
+   "Corredora",
+   "Puntaje en Vitacura (de 100)",
+   "Puntaje sector oriente",
+   "Oficina en la comuna",
+   "Google Maps: nota (reseñas)",
+   "Tasación publicada"
+  ],
+  "filas": [
+   [
+    "1",
+    "CyM Propiedades",
+    "85",
+    "85",
+    "No; en Lo Barnechea",
+    "4,5 (63)",
+    "Sí, sin costo"
+   ],
+   [
+    "2",
+    "Casas Chic",
+    "81",
+    "73",
+    "Av. Presidente Kennedy 4444, según Google Maps",
+    "4,9 (56)",
+    "Con Propiteq o Transsa (costo no indicado)"
+   ],
+   [
+    "3",
+    "RE/MAX Exclusive",
+    "78",
+    "78",
+    "No; oficina en Providencia",
+    "5,0 (461)",
+    "Sí, gratuita"
+   ],
+   [
+    "3",
+    "RE/MAX First",
+    "78",
+    "78",
+    "No; oficina en Providencia",
+    "5,0 (541)",
+    "Sí, gratuita"
+   ],
+   [
+    "5",
+    "Engel & Völkers",
+    "76",
+    "76",
+    "Av. Nueva Costanera 3832",
+    "3,9 (8) · 5,0 (5) · 4,6 (5)",
+    "Sí, gratuita"
+   ],
+   [
+    "6",
+    "Coldwell Banker",
+    "70",
+    "70",
+    "Av. Bicentenario 3883 y Lo Curro",
+    "5,0 (1) · 5,0 (1)",
+    "Avalúo comercial (costo no indicado)"
+   ],
+   [
+    "6",
+    "Fuenzalida Propiedades",
+    "70",
+    "70",
+    "sucursal Vitacura",
+    "2,0 (4)",
+    "Calculadora en línea"
+   ],
+   [
+    "8",
+    "Schumacher Propiedades",
+    "66",
+    "66",
+    "No; en Las Condes",
+    "4,7 (307)",
+    "No encontrada en su sitio"
+   ],
+   [
+    "9",
+    "Chile Sotheby's International Realty",
+    "64",
+    "64",
+    "Alonso de Córdova 3827",
+    "4,8 (9)",
+    "No encontrada en su sitio"
+   ],
+   [
+    "10",
+    "Property Partners",
+    "56",
+    "56",
+    "No; en Lo Barnechea",
+    "4,0 (68)",
+    "Estimación en línea con IA"
+   ],
+   [
+    "11",
+    "La Casa de Juana",
+    "50",
+    "50",
+    "No; en Las Condes",
+    "4,3 (60)",
+    "No encontrada en su sitio"
+   ]
+  ]
+ }
 }

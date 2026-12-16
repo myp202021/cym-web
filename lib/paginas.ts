@@ -19,6 +19,8 @@ export type Pagina = {
   fuentes: { titulo: string; url: string }[]
   fecha?: string // última revisión del contenido (dateModified y sitemap)
   tablaPrimero?: boolean // la tabla va antes de las secciones (rankings)
+  // 16 dic 2026: ranking de corredoras por comuna (mismos criterios del ranking del sector oriente, oficina en la comuna)
+  rankingComuna?: { titulo: string; fecha: string; respuesta: string[]; metodologia: string; columnas: string[]; filas: string[][] }
 }
 
 const DIR = path.join(process.cwd(), 'data', 'paginas')
