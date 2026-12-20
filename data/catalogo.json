@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-19",
+"actualizado": "2026-12-20",
 "fuente": "https://www.cympropiedades.cl/i_listing.asp",
 "propiedades": [
 {
@@ -1619,6 +1619,35 @@
 "oficina": "CyM   Propiedades Departamentos"
 },
 {
+"codigo": "4173",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=4173",
+"precio": "UF 10.800",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "108",
+"m2_terreno": "208",
+"comuna": "Vitacura",
+"dormitorios": 3,
+"banos": 2,
+"titulo": "COLEGIO MANQUEHUE",
+"descripcion": "EXCELENTE UBICACIÓN, EN BARRIO RESIDENCIAL, AL INTERIOR DE UN PASAJE.\nAcogedora casa de 2 pisos, en pasaje seguro, cercana a autopistas, plazas, parques, colegios, supermercados, farmacias y comercio.\nPrimer Piso:\n-Living Comedor separados.\n-2 Dormitorios de buen tamaño con closet.\n-1 Baño completo en pasillo.\n-Cocina con salida a patio.\n- Dormitorio y baño de servicio.\nSegundo Piso:\n-Gran dormitorio en suite, aire acondicionado.\nExterior:\n-Antejardín.\n- Patio con terraza, jardín, piscina, espacio para quincho.",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/4173a.jpg",
+"https://www.cympropiedades.cl/Fotos/4173b.jpg",
+"https://www.cympropiedades.cl/Fotos/4173c.jpg",
+"https://www.cympropiedades.cl/Fotos/4173d.jpg",
+"https://www.cympropiedades.cl/Fotos/4173e.jpg",
+"https://www.cympropiedades.cl/Fotos/4173f.jpg",
+"https://www.cympropiedades.cl/Fotos/4173g.jpg",
+"https://www.cympropiedades.cl/Fotos/4173h.jpg",
+"https://www.cympropiedades.cl/Fotos/4173i.jpg",
+"https://www.cympropiedades.cl/Fotos/4173j.jpg",
+"https://www.cympropiedades.cl/Fotos/4173k.jpg",
+"https://www.cympropiedades.cl/Fotos/4173l.jpg"
+],
+"oficina": "CyM  Propiedades Vitacura"
+},
+{
 "codigo": "6161",
 "url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6161",
 "precio": "UF 10.900",
@@ -1996,6 +2025,35 @@
 "oficina": "CyM   Propiedades Departamentos"
 },
 {
+"codigo": "5187",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5187",
+"precio": "UF 11.300",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "125",
+"m2_terreno": "255",
+"comuna": "Las Condes",
+"dormitorios": 4,
+"banos": 2,
+"titulo": "FRANCISCO BILBAO",
+"descripcion": "Encantadora casa independiente en excelente sector de Las Condes, con privilegiada ubicación y gran conectividad, cercana a Av. Francisco Bilbao, Padre Hurtado, Cristóbal Colón y Sebastián Piñera. A pasos de Portal La Reina, Mall Los Dominicos, parques, ciclovías, centros deportivos y destacados colegios.\nLa propiedad destaca por su gran luminosidad natural, excelente orientación, cómodos espacios y hermoso jardín consolidado con árboles, flores y abundante vegetación. Se encuentra en excelente estado de mantención, con interiores renovados y una amplia terraza techada ideal para disfrutar todo el año.\nDistribución:\nPrimer piso: hall de acceso, amplio living-comedor, cocina tradicional con logia, dormitorio principal, baño completo y escritorio o dormitorio de visitas.\nSegundo piso: dos amplios dormitorios y un baño completo.\nCuenta además con protecciones en ventanas y estacionamiento para dos o más vehículos.\nSe vende completamente amoblada, lista para habitar, en un entorno residencial tranquilo y familiar en una de las zonas más valoradas de Las Condes.",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/5187a.jpg",
+"https://www.cympropiedades.cl/Fotos/5187b.jpg",
+"https://www.cympropiedades.cl/Fotos/5187c.jpg",
+"https://www.cympropiedades.cl/Fotos/5187d.jpg",
+"https://www.cympropiedades.cl/Fotos/5187e.jpg",
+"https://www.cympropiedades.cl/Fotos/5187f.jpg",
+"https://www.cympropiedades.cl/Fotos/5187g.jpg",
+"https://www.cympropiedades.cl/Fotos/5187h.jpg",
+"https://www.cympropiedades.cl/Fotos/5187i.jpg",
+"https://www.cympropiedades.cl/Fotos/5187j.jpg",
+"https://www.cympropiedades.cl/Fotos/5187k.jpg",
+"https://www.cympropiedades.cl/fotos/5187a.jpg"
+],
+"oficina": "CyM  Propiedades Las Condes"
+},
+{
 "codigo": "6048",
 "url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6048",
 "precio": "UF 11.400",
@@ -2052,6 +2110,35 @@
 "https://www.cympropiedades.cl/Fotos/4788l.jpg"
 ],
 "oficina": "CyM   Propiedades Departamentos"
+},
+{
+"codigo": "5854",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5854",
+"precio": "UF 11.490",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "90",
+"m2_terreno": "208",
+"comuna": "Las Condes",
+"dormitorios": 3,
+"banos": 3,
+"titulo": "METRO HERNANDO DE MAGALLANES",
+"descripcion": "Oportunidad: Casa completamente remodelada cercana a Metro Hernando de Magallanes.\nUbicada en un tranquilo sector residencial de Las Condes, esta acogedora y moderna casa destaca por su excelente ubicación, a pocos minutos del Metro Hernando de Magallanes y a pasos del Estadio Italiano. Además, cuenta con rápido acceso a Av. Las Condes, lo que garantiza una excelente conectividad, junto con cercanía a colegios, supermercados, comercio, áreas verdes y una amplia variedad de servicios.\nCon 80 m² construidos sobre un terreno de 208 m², la propiedad fue remodelada con materiales de excelente calidad, ofreciendo espacios modernos, funcionales y listos para habitar.\nDistribución:\n2 dormitorios, principal en suite con walk-in closet.\n1 dormitorio de menor tamaño, ideal como escritorio.\n3 baños (2 completos y baño de visitas).\nAmplio y luminoso living-comedor.\nModerna cocina americana.\nExterior:\nJardín con cierre perimetral con deck para quincho.\nPiscina.\nEstacionamiento para 2 autos.\nEquipamiento:\nVentanas de termopanel.\nCalefacción mediante equipos Split frío/calor.\nPorcelanato CHC.\nCocina americana con cubiertas de cuarzo y equipada con artefactos Thor de Teka.\nGriferías y artefactos sanitarios de CHC, Wasser y Bath Co.\nInstalación eléctrica renovada con T1 SEC aprobado.\nDos calefonts Junkers de 16 y 13 litros.\nConexión para riego automático.\nPortón automático con cámara y citófono.\nContribuciones: $130.000 trimestrales.",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/5854a.jpg",
+"https://www.cympropiedades.cl/Fotos/5854b.jpg",
+"https://www.cympropiedades.cl/Fotos/5854c.jpg",
+"https://www.cympropiedades.cl/Fotos/5854d.jpg",
+"https://www.cympropiedades.cl/Fotos/5854e.jpg",
+"https://www.cympropiedades.cl/Fotos/5854f.jpg",
+"https://www.cympropiedades.cl/Fotos/5854g.jpg",
+"https://www.cympropiedades.cl/Fotos/5854h.jpg",
+"https://www.cympropiedades.cl/Fotos/5854i.jpg",
+"https://www.cympropiedades.cl/Fotos/5854j.jpg",
+"https://www.cympropiedades.cl/Fotos/5854k.jpg",
+"https://www.cympropiedades.cl/Fotos/5854l.jpg"
+],
+"oficina": "CyM  Propiedades Las Condes"
 },
 {
 "codigo": "4782",
@@ -2402,6 +2489,35 @@
 "oficina": "CyM   Propiedades Departamentos"
 },
 {
+"codigo": "4541",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=4541",
+"precio": "UF 11.850",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "70",
+"m2_terreno": "240",
+"comuna": "Vitacura",
+"dormitorios": 3,
+"banos": 2,
+"titulo": "COLEGIO ALEMAN",
+"descripcion": "Buena casa con mucho potencial para remodelar a pasos del Colegio Alemán. Casa de 1 piso con piso de parquet.",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/4541a.jpg",
+"https://www.cympropiedades.cl/Fotos/4541b.jpg",
+"https://www.cympropiedades.cl/Fotos/4541c.jpg",
+"https://www.cympropiedades.cl/Fotos/4541d.jpg",
+"https://www.cympropiedades.cl/Fotos/4541e.jpg",
+"https://www.cympropiedades.cl/Fotos/4541f.jpg",
+"https://www.cympropiedades.cl/Fotos/4541g.jpg",
+"https://www.cympropiedades.cl/Fotos/4541h.jpg",
+"https://www.cympropiedades.cl/Fotos/4541i.jpg",
+"https://www.cympropiedades.cl/Fotos/4541j.jpg",
+"https://www.cympropiedades.cl/Fotos/4541k.jpg",
+"https://www.cympropiedades.cl/fotos/4541a.jpg"
+],
+"oficina": "CyM  Propiedades Vitacura"
+},
+{
 "codigo": "5184",
 "url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5184",
 "precio": "UF 11.900",
@@ -2458,6 +2574,35 @@
 "https://www.cympropiedades.cl/Fotos/4381l.jpg"
 ],
 "oficina": "CyM   Propiedades Departamentos"
+},
+{
+"codigo": "1997",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=1997",
+"precio": "UF 11.900",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "180",
+"m2_terreno": "305",
+"comuna": "Las Condes",
+"dormitorios": 3,
+"banos": 4,
+"titulo": "METRO HERNANDO DE MAGALLANES",
+"descripcion": "Casa muy amplia y comoda, ubicada en calle tranquila y segura,en excelente sector de las Condes, a pasos de metro Hernando de Magallanes, comercio, colegios etc.\nPrimer piso : hall de entrada, gran living comedor, baño de visitas, cocina completamente remodelada y equipada, con espacio para refrigerador de dos cuerpos, comedor de diario, despensa, logia, pieza con baño de servicio, patio, linda terraza techada, quincho en obra .\nSegundo piso: dormitorio principal en suite con walking closet,sala de estar y un baño completo.\nTercer piso: Dos grandes dormitorios, uno en suite y el otro con mucho closet .\nEntrada para tres autos .\nContribuciones 148.000",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/1997a.jpg",
+"https://www.cympropiedades.cl/Fotos/1997b.jpg",
+"https://www.cympropiedades.cl/Fotos/1997c.jpg",
+"https://www.cympropiedades.cl/Fotos/1997d.jpg",
+"https://www.cympropiedades.cl/Fotos/1997e.jpg",
+"https://www.cympropiedades.cl/Fotos/1997f.jpg",
+"https://www.cympropiedades.cl/Fotos/1997g.jpg",
+"https://www.cympropiedades.cl/Fotos/1997h.jpg",
+"https://www.cympropiedades.cl/Fotos/1997i.jpg",
+"https://www.cympropiedades.cl/Fotos/1997j.jpg",
+"https://www.cympropiedades.cl/Fotos/1997k.jpg",
+"https://www.cympropiedades.cl/fotos/1997a.jpg"
+],
+"oficina": "CyM  Propiedades Las Condes"
 },
 {
 "codigo": "5891",
@@ -2719,6 +2864,35 @@
 "https://www.cympropiedades.cl/fotos/5471a.jpg"
 ],
 "oficina": "CyM  Propiedades Vitacura"
+},
+{
+"codigo": "5439",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5439",
+"precio": "UF 12.260",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "137",
+"m2_terreno": "203",
+"comuna": "Las Condes",
+"dormitorios": 4,
+"banos": 2,
+"titulo": "GERÓNIMO DE ALDERETE",
+"descripcion": "Excelente y amplia casa pareada de dos pisos, ubicada en un sector muy tranquilo, en un barrio consolidado de Las Condes.\nHall de entrada, living y comedor semi separado, chimenea. Bonito antejardín. Orientación oriente y poniente.\nBaño de visitas remodelado. Cocina con comedor de diario, ampliable a dormitorio de servicio y baño contiguos a la cocina. Logia, lavadero y patio trasero con terraza y una gran bodega que puede ser utilizada también como escritorio o taller.\nProtecciones en todas las ventanas del primer piso.\nSegundo piso: Amplio hall de distribución, cuatro amplios dormitorios con closets, 1 baño completo.\nEstacionamiento para tres autos, terraza semi techada.\nCasa recién pintada, excelente conservación, muy bien cuidada, llegar y habitar.\nCercana a Avda. Las Condes, Pedro de Gamboa y Gerónimo de Alderete, gran variedad de comercio y servicios a pocas cuadras, muy cercana a varios colegios, jardines infantiles, locomoción, bancos y farmacias, plazas, Parque Juan Pablo II, biblioteca de las condes, entre otros lugares.",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/5439a.jpg",
+"https://www.cympropiedades.cl/Fotos/5439b.jpg",
+"https://www.cympropiedades.cl/Fotos/5439c.jpg",
+"https://www.cympropiedades.cl/Fotos/5439d.jpg",
+"https://www.cympropiedades.cl/Fotos/5439e.jpg",
+"https://www.cympropiedades.cl/Fotos/5439f.jpg",
+"https://www.cympropiedades.cl/Fotos/5439g.jpg",
+"https://www.cympropiedades.cl/Fotos/5439h.jpg",
+"https://www.cympropiedades.cl/Fotos/5439i.jpg",
+"https://www.cympropiedades.cl/Fotos/5439j.jpg",
+"https://www.cympropiedades.cl/Fotos/5439k.jpg",
+"https://www.cympropiedades.cl/Fotos/5439l.jpg"
+],
+"oficina": "CyM  Propiedades Las Condes"
 },
 {
 "codigo": "5395",
@@ -3357,6 +3531,35 @@
 "oficina": "CyM  Propiedades Las Condes"
 },
 {
+"codigo": "5256",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5256",
+"precio": "UF 12.900",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "100",
+"m2_terreno": "147",
+"comuna": "Vitacura",
+"dormitorios": 3,
+"banos": 2,
+"titulo": "SPORT FRANCES",
+"descripcion": "Linda, práctica, sólida y muy bien mantenida casa, estilo inglés, en calle tipo pasaje a pasos del Sport Francés.\nPRIMER PISO\nHall de entrada,\nLiving comedor de buen tamaño con salida al patio,\nCocina con comedor de diario y salida a terraza ideal para quincho,\nPieza y baño de servicio que puede ser usado como escritorio y baño de visitas.\nSEGUNDO PISO\nDormitorio principal en suite\n2 dormitorios\nbaño completo\nLa casa cuenta con lindo jardín formado, riego automático y rejas en ventanas.\nTiene aire acondicionado tipo split en el 2 do piso.\nEstacionamiento para 2 autos.\nPara encontrar mas propiedades como esta, puedes ingresar en google a:\nCyMpropiedades y verás la Web, Instagram o el canal que te acomoda.",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/5256a.jpg",
+"https://www.cympropiedades.cl/Fotos/5256b.jpg",
+"https://www.cympropiedades.cl/Fotos/5256c.jpg",
+"https://www.cympropiedades.cl/Fotos/5256d.jpg",
+"https://www.cympropiedades.cl/Fotos/5256e.jpg",
+"https://www.cympropiedades.cl/Fotos/5256f.jpg",
+"https://www.cympropiedades.cl/Fotos/5256g.jpg",
+"https://www.cympropiedades.cl/Fotos/5256h.jpg",
+"https://www.cympropiedades.cl/Fotos/5256i.jpg",
+"https://www.cympropiedades.cl/Fotos/5256j.jpg",
+"https://www.cympropiedades.cl/Fotos/5256k.jpg",
+"https://www.cympropiedades.cl/Fotos/5256l.jpg"
+],
+"oficina": "CyM  Propiedades Vitacura"
+},
+{
 "codigo": "6050",
 "url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6050",
 "precio": "UF 12.900",
@@ -3556,6 +3759,35 @@
 "https://www.cympropiedades.cl/Fotos/5144j.jpg",
 "https://www.cympropiedades.cl/Fotos/5144k.jpg",
 "https://www.cympropiedades.cl/Fotos/5144l.jpg"
+],
+"oficina": "CyM  Propiedades Vitacura"
+},
+{
+"codigo": "5675",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5675",
+"precio": "UF 12.950",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "83",
+"m2_terreno": "185",
+"comuna": "Vitacura",
+"dormitorios": 3,
+"banos": 2,
+"titulo": "SPORT FRANCES/ REMODELADA",
+"descripcion": "Linda casa de 83 m² construidos en un terreno de 185 m², ubicada en uno de los sectores más tranquilos y con mejor conectividad de Vitacura.\nCompletamente remodelada, tanto en parte de su estructura exterior como en el 100% de sus espacios interiores, cuenta con 3 dormitorios, 2 baños, uno de ellos en suite, living y comedor integrados a una terraza, además de un amplio y funcional quincho.\nDispone también de una cómoda cocina completamente rediseñada y estacionamiento para dos autos.\nLa propiedad se esta cuatro cuadras del Colegio Manquehue, a dos cuadras del Colegio San Esteban y a una cuadra de la Plaza Samotracia.",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/5675a.jpg",
+"https://www.cympropiedades.cl/Fotos/5675b.jpg",
+"https://www.cympropiedades.cl/Fotos/5675c.jpg",
+"https://www.cympropiedades.cl/Fotos/5675d.jpg",
+"https://www.cympropiedades.cl/Fotos/5675e.jpg",
+"https://www.cympropiedades.cl/Fotos/5675f.jpg",
+"https://www.cympropiedades.cl/Fotos/5675g.jpg",
+"https://www.cympropiedades.cl/Fotos/5675h.jpg",
+"https://www.cympropiedades.cl/Fotos/5675i.jpg",
+"https://www.cympropiedades.cl/Fotos/5675j.jpg",
+"https://www.cympropiedades.cl/Fotos/5675k.jpg",
+"https://www.cympropiedades.cl/Fotos/5675l.jpg"
 ],
 "oficina": "CyM  Propiedades Vitacura"
 },
@@ -4053,6 +4285,35 @@
 "oficina": "CyM Propiedades San Carlos de Apoquindo"
 },
 {
+"codigo": "5871",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5871",
+"precio": "UF 13.490",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "101",
+"m2_terreno": "255",
+"comuna": "Vitacura",
+"dormitorios": 3,
+"banos": 2,
+"titulo": "LAS HUALTATAS",
+"descripcion": "Casa un piso ubicada en sector residencial Las Hualtatas, con excelente conectividad. Remodelada y en excelentes condiciones, cuenta con termo panel en todas las ventanas y un amplio patio delantero con 2 estacionamientos. 3 Dormitorios, 2 Baños + Servicio. Patio trasero con hermoso quincho edificado hace un año.",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/5871a.jpg",
+"https://www.cympropiedades.cl/Fotos/5871b.jpg",
+"https://www.cympropiedades.cl/Fotos/5871c.jpg",
+"https://www.cympropiedades.cl/Fotos/5871d.jpg",
+"https://www.cympropiedades.cl/Fotos/5871e.jpg",
+"https://www.cympropiedades.cl/Fotos/5871f.jpg",
+"https://www.cympropiedades.cl/Fotos/5871g.jpg",
+"https://www.cympropiedades.cl/Fotos/5871h.jpg",
+"https://www.cympropiedades.cl/Fotos/5871i.jpg",
+"https://www.cympropiedades.cl/Fotos/5871j.jpg",
+"https://www.cympropiedades.cl/Fotos/5871k.jpg",
+"https://www.cympropiedades.cl/Fotos/5871l.jpg"
+],
+"oficina": "CyM  Propiedades Vitacura"
+},
+{
 "codigo": "5207",
 "url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5207",
 "precio": "UF 13.490",
@@ -4515,6 +4776,35 @@
 "https://www.cympropiedades.cl/Fotos/6169l.jpg"
 ],
 "oficina": "CyM   Propiedades Departamentos"
+},
+{
+"codigo": "5559",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5559",
+"precio": "UF 13.900",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "152",
+"m2_terreno": "331",
+"comuna": "Las Condes",
+"dormitorios": 3,
+"banos": 4,
+"titulo": "ALONSO DE CAMARGO",
+"descripcion": "Casa Amplia Remodelada\nPropiedad sólida de construcción original (1964) íntegramente remodelada, ubicada en calle Pontevedra. Se emplaza en un sector residencial consolidado de Las Condes, con la particularidad de contar con salida adicional a un pasaje interior, lo que otorga mayor seguridad y capacidad de estacionamiento.\nInformación Técnica:\n- Superficie: 331 m² de terreno / 152 m² construidos totales.\n- 3 Dormitorios (2 configuradas en suite).\n- 4 Baños en total (3 baños completos y 1 baño de visitas).\nClimatización: Calefacción por radiadores con caldera independiente del sistema de calefont; aire acondicionado en la planta superior.\nEstado: Remodelación completa de instalaciones eléctricas, sanitarias y terminaciones.\nDistribución de Espacios:\n- Living y comedor en ambientes independientes con salida a terraza. Dispone de dos salas de estar, una ubicada en cada nivel.\n- Planta Superior: Cuenta con un dormitorio en suite con walk in closet y una sala de estar adicional.\n- Servicios: Cocina de dimensiones amplias, conectada a logia y patio de servicio funcional.\nExterior:\n- Patio delantero con terraza y quincho en obra.\n- Patio trasero que incluye estacionamiento techado.\nConectividad y Entorno:\nAccesos: Doble acceso (calle principal y pasaje interior), facilitando el tránsito seguro de niños y el flujo vehicular.\nServicios: Próxima a establecimientos educacionales, centros comerciales y servicios del sector oriente.\nAtributos: Programa arquitectónico optimizado que separa claramente las áreas de descanso de las sociales.",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/5559a.jpg",
+"https://www.cympropiedades.cl/Fotos/5559b.jpg",
+"https://www.cympropiedades.cl/Fotos/5559c.jpg",
+"https://www.cympropiedades.cl/Fotos/5559d.jpg",
+"https://www.cympropiedades.cl/Fotos/5559e.jpg",
+"https://www.cympropiedades.cl/Fotos/5559f.jpg",
+"https://www.cympropiedades.cl/Fotos/5559g.jpg",
+"https://www.cympropiedades.cl/Fotos/5559h.jpg",
+"https://www.cympropiedades.cl/Fotos/5559i.jpg",
+"https://www.cympropiedades.cl/Fotos/5559j.jpg",
+"https://www.cympropiedades.cl/Fotos/5559k.jpg",
+"https://www.cympropiedades.cl/Fotos/5559l.jpg"
+],
+"oficina": "CyM  Propiedades Las Condes"
 },
 {
 "codigo": "5451",
@@ -7678,6 +7968,35 @@
 "oficina": "CyM  Propiedades Vitacura"
 },
 {
+"codigo": "5835",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5835",
+"precio": "UF 15.900",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "170",
+"m2_terreno": "214",
+"comuna": "Las Condes",
+"dormitorios": 3,
+"banos": 3,
+"titulo": "COLEGIO VERBO DIVINO",
+"descripcion": "Casa con encanto en ubicación privilegiada,  a pasos del Verbo Divino y Villa María Academy\nUbicada en uno de los sectores más cotizados de la comuna, esta propiedad combina amplitud, calidez y un excelente potencial de valorización.\nSus luminosos espacios interiores, amplia terraza integrada, agradables áreas de convivencia y excelente distribución la convierten en una alternativa ideal para familias que buscan calidad de vida en un entorno residencial consolidado.\nCaracterísticas:\n3 Dormitorios\n3 Baños\n170 m² útiles\n214 m² de terreno\nAmplio living y comedor\nGran terraza integrada\nCocina independiente\nExcelente iluminación natural\nBarrio residencial, tranquilo y seguro\nUbicación privilegiada, a pasos de los colegios Verbo Divino y Villa María Academy, con excelente conectividad y cercanía a servicios, comercio y principales vías de acceso.\nUna propiedad con carácter, lista para convertirse en el próximo hogar de tu familia.",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/5835a.jpg",
+"https://www.cympropiedades.cl/Fotos/5835b.jpg",
+"https://www.cympropiedades.cl/Fotos/5835c.jpg",
+"https://www.cympropiedades.cl/Fotos/5835d.jpg",
+"https://www.cympropiedades.cl/Fotos/5835e.jpg",
+"https://www.cympropiedades.cl/Fotos/5835f.jpg",
+"https://www.cympropiedades.cl/Fotos/5835g.jpg",
+"https://www.cympropiedades.cl/Fotos/5835h.jpg",
+"https://www.cympropiedades.cl/Fotos/5835i.jpg",
+"https://www.cympropiedades.cl/Fotos/5835j.jpg",
+"https://www.cympropiedades.cl/Fotos/5835k.jpg",
+"https://www.cympropiedades.cl/Fotos/5835l.jpg"
+],
+"oficina": "CyM  Propiedades Las Condes"
+},
+{
 "codigo": "4810",
 "url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=4810",
 "precio": "UF 15.900",
@@ -9967,6 +10286,35 @@
 "https://www.cympropiedades.cl/Fotos/4949l.jpg"
 ],
 "oficina": "CyM  Propiedades Vitacura"
+},
+{
+"codigo": "3181",
+"url_ficha": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=3181",
+"precio": "UF 17.400",
+"operacion": "Venta",
+"tipo": "Casa",
+"m2_construidos": "270",
+"m2_terreno": "580",
+"comuna": "Lo Barnechea",
+"dormitorios": 8,
+"banos": 5,
+"titulo": "LA DEHESA CENTRAL",
+"descripcion": "Excelente casa de 2 pisos ubicada en La Dehesa Central en calle cerrada\ncon portón eléctrico\nA pasos de Portal La Dehesa, muy buena conectividad a Costanera Norte\nHall de entrada\nBaño de visita\nLiving y comedor separados con salida al jardín y terraza\nSala de estar\nGran cocina remodelada con comedor de diario\nGran loggia y bodega\n2 dormitorios de servicio con baño\nSegundo piso\nDormitorio en suite con walk in closet\n5 dormitorios que comparten 2 baños completos\nSala de música o sala de estar con entrada independiente por el exterior de la casa\nCalefacción\nTermopanel\nTerrazas\nQuincho\nPiscina\nEstacionamientos para 5 autos",
+"fotos": [
+"https://www.cympropiedades.cl/Fotos/3181a.jpg",
+"https://www.cympropiedades.cl/Fotos/3181b.jpg",
+"https://www.cympropiedades.cl/Fotos/3181c.jpg",
+"https://www.cympropiedades.cl/Fotos/3181d.jpg",
+"https://www.cympropiedades.cl/Fotos/3181e.jpg",
+"https://www.cympropiedades.cl/Fotos/3181f.jpg",
+"https://www.cympropiedades.cl/Fotos/3181g.jpg",
+"https://www.cympropiedades.cl/Fotos/3181h.jpg",
+"https://www.cympropiedades.cl/Fotos/3181i.jpg",
+"https://www.cympropiedades.cl/Fotos/3181j.jpg",
+"https://www.cympropiedades.cl/Fotos/3181k.jpg",
+"https://www.cympropiedades.cl/Fotos/3181l.jpg"
+],
+"oficina": "CyM  Propiedades La Dehesa"
 },
 {
 "codigo": "4696",
