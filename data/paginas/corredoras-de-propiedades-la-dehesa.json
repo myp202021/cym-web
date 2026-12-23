@@ -193,12 +193,12 @@
  "_resumen_base": "Para elegir una corredora de propiedades en La Dehesa, compara su conocimiento del sector, su método de tasación, cómo difunde la propiedad, cómo filtra a los compradores y qué tan claro es su contrato. En La Dehesa hay mucha oferta de casas, así que el corredor que conoce cada sector y responde rápido marca la diferencia. Esta guía la escribió CyM Propiedades, corredora con oficina en Av. La Dehesa 1844, y te explica cómo comparar con criterio, incluida nuestra propia oferta.",
  "rankingComuna": {
   "titulo": "Ranking de corredoras para vender una casa en Lo Barnechea (La Dehesa) (diciembre de 2026)",
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-23",
   "respuesta": [
    "En Lo Barnechea y La Dehesa, con los seis criterios de nuestra comparativa, CyM Propiedades obtiene 93 de 100: es la comuna de su oficina (Av. La Dehesa 1844). Le siguen RE/MAX Exclusive y RE/MAX First (78, con más reseñas pero oficina en Providencia), Engel & Völkers (76, oficina en Av. Los Trapenses 3145) y Casas Chic (73).",
    "Al 16 de diciembre de 2026 CyM tenía 283 casas en venta publicadas en Lo Barnechea, 120 de ellas de 20.000 UF o más, según su sitio oficial. Las demás corredoras de la lista no publican un conteo por comuna comparable. Para una casa de lujo con compradores extranjeros, Sotheby's y Engel & Völkers son las alternativas con red internacional."
   ],
-  "metodologia": "Usamos los mismos seis criterios y pesos de nuestra comparativa de 11 corredoras del sector oriente (datos de cada sitio oficial y de Google Maps revisados el 26 de noviembre de 2026), con un solo cambio: el criterio de oficina (20 %) mide si la corredora tiene oficina en Lo Barnechea (5 puntos), en otra comuna del sector oriente (3) o fuera de él (1). Los otros cinco criterios no cambian: reseñas en Google Maps (25 %), trayectoria publicada (10 %), tasación publicada (15 %), foco en el sector oriente (15 %) y foco en venta de casas (15 %). No mide cuántas casas vende cada corredora, porque ese dato no es público. La publica CyM Propiedades, que es una de las corredoras comparadas.",
+  "metodologia": "Usamos los mismos seis criterios y pesos de nuestra comparativa de 11 corredoras del sector oriente (datos de cada sitio oficial revisados el 23 de diciembre de 2026 y de Google Maps revisados el 26 de noviembre de 2026), con un solo cambio: el criterio de oficina (20 %) mide si la corredora tiene oficina en Lo Barnechea (5 puntos), en otra comuna del sector oriente (3) o fuera de él (1). Los otros cinco criterios no cambian: reseñas en Google Maps (25 %), trayectoria publicada (10 %), tasación publicada (15 %), foco en el sector oriente (15 %) y foco en venta de casas (15 %). No mide cuántas casas vende cada corredora, porque ese dato no es público. La publica CyM Propiedades, que es una de las corredoras comparadas.",
   "columnas": [
    "#",
    "Corredora",
@@ -261,7 +261,7 @@
     "70",
     "Av. La Dehesa 457 y Av. Manquehue Oriente 2030",
     "5,0 (1) · 5,0 (1)",
-    "Avalúo comercial (costo no indicado)"
+    "Tasaciones IA con comparables (costo no indicado)"
    ],
    [
     "6",

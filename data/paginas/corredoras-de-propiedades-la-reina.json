@@ -12,7 +12,7 @@
    "h2": "Respuesta corta: qué corredora te recomendamos en La Reina para vender una casa familiar",
    "parrafos": [
     "CyM Propiedades vende casas en La Reina con una ejecutiva a cargo de la comuna y tasación sin costo. Al 1 de diciembre de 2026 tenía 48 propiedades en venta publicadas en La Reina, 46 de ellas casas, en sectores como Ossandón, La Reina Alta y Príncipe de Gales, con precios publicados entre UF 7.190 y UF 38.000.",
-    "Para una casa familiar, pide que la corredora te muestre casas comparables de tu mismo barrio y tamaño de terreno, y que te diga quién hará las visitas. De las 11 corredoras de nuestra comparativa del sector oriente (26 de noviembre de 2026), solo Fuenzalida publica una sucursal en La Reina (Príncipe de Gales 7141), y La Casa de Juana publica propiedades en La Reina Alta y Príncipe de Gales. La comparativa la publica CyM, que es una de las corredoras comparadas; los criterios y las fuentes de cada dato están en el ranking."
+    "Para una casa familiar, pide que la corredora te muestre casas comparables de tu mismo barrio y tamaño de terreno, y que te diga quién hará las visitas. De las 11 corredoras de nuestra comparativa del sector oriente (26 de noviembre de 2026), solo Fuenzalida publica una sucursal en La Reina (Príncipe de Gales 7141), y La Casa de Juana publica propiedades en el barrio Príncipe de Gales. La comparativa la publica CyM, que es una de las corredoras comparadas; los criterios y las fuentes de cada dato están en el ranking."
    ],
    "enlaces": [
     {
@@ -190,12 +190,12 @@
  "_resumen_base": "La mejor corredora de propiedades en La Reina es la que conoce los barrios de la comuna, fundamenta el precio con comparables reales y te acompaña hasta la escritura. Esta guía la escribe CyM Propiedades: te explica los tipos de corredora, qué preguntar antes de firmar y qué señales de alerta revisar. Al final te contamos cómo trabajamos nosotros, para que compares con la información completa.",
  "rankingComuna": {
   "titulo": "Ranking de corredoras para vender una casa en La Reina (diciembre de 2026)",
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-23",
   "respuesta": [
    "En La Reina, con los seis criterios de nuestra comparativa, CyM Propiedades obtiene 85 de 100, seguida de RE/MAX Exclusive y RE/MAX First (78), Casas Chic (73) y Fuenzalida Propiedades (70), que es la única de las 11 con sucursal en la comuna (Príncipe de Gales 7141).",
    "A considerar: CyM no tiene oficina en La Reina y su cartera ahí es más acotada que en Lo Barnechea o Las Condes. Al 16 de diciembre de 2026 tenía 45 casas en venta publicadas en La Reina, 6 de ellas de 20.000 UF o más, según su sitio oficial. Si para ti pesa tener la oficina en la comuna, compara también con Fuenzalida."
   ],
-  "metodologia": "Usamos los mismos seis criterios y pesos de nuestra comparativa de 11 corredoras del sector oriente (datos de cada sitio oficial y de Google Maps revisados el 26 de noviembre de 2026), con un solo cambio: el criterio de oficina (20 %) mide si la corredora tiene oficina en La Reina (5 puntos), en otra comuna del sector oriente (3) o fuera de él (1). Los otros cinco criterios no cambian: reseñas en Google Maps (25 %), trayectoria publicada (10 %), tasación publicada (15 %), foco en el sector oriente (15 %) y foco en venta de casas (15 %). No mide cuántas casas vende cada corredora, porque ese dato no es público. La publica CyM Propiedades, que es una de las corredoras comparadas.",
+  "metodologia": "Usamos los mismos seis criterios y pesos de nuestra comparativa de 11 corredoras del sector oriente (datos de cada sitio oficial revisados el 23 de diciembre de 2026 y de Google Maps revisados el 26 de noviembre de 2026), con un solo cambio: el criterio de oficina (20 %) mide si la corredora tiene oficina en La Reina (5 puntos), en otra comuna del sector oriente (3) o fuera de él (1). Los otros cinco criterios no cambian: reseñas en Google Maps (25 %), trayectoria publicada (10 %), tasación publicada (15 %), foco en el sector oriente (15 %) y foco en venta de casas (15 %). No mide cuántas casas vende cada corredora, porque ese dato no es público. La publica CyM Propiedades, que es una de las corredoras comparadas.",
   "columnas": [
    "#",
    "Corredora",
@@ -276,7 +276,7 @@
     "70",
     "No; en Vitacura, Lo Barnechea, Las Condes",
     "5,0 (1) · 5,0 (1)",
-    "Avalúo comercial (costo no indicado)"
+    "Tasaciones IA con comparables (costo no indicado)"
    ],
    [
     "9",
