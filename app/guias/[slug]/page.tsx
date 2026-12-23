@@ -77,7 +77,7 @@ export default async function PaginaGuia({ params }: Props) {
         data={{
           '@context': 'https://schema.org',
           '@graph': [
-            { '@type': 'Article', headline: g.titulo, description: g.descripcion, url, image: `${SITIO.url}${g.imagen || '/og-cym.png'}`, inLanguage: 'es-CL', author: { '@id': `${SITIO.url}/#cym` }, publisher: { '@id': `${SITIO.url}/#cym` } },
+            { '@type': 'Article', headline: g.titulo, description: g.descripcion, url, image: `${SITIO.url}${g.imagen || '/og-cym.png'}`, inLanguage: 'es-CL', ...(g.fecha ? { datePublished: g.fecha, dateModified: g.revisado && g.revisado > g.fecha ? g.revisado : g.fecha } : {}), author: { '@id': `${SITIO.url}/#cym` }, publisher: { '@id': `${SITIO.url}/#cym` } },
             {
               '@type': 'BreadcrumbList',
               itemListElement: [
