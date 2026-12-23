@@ -1,101 +1,325 @@
 [
- {
-  "comuna": "la-dehesa",
-  "tema": "Cuánto vale una casa en La Dehesa en 2026: precios por sector y qué explica la diferencia",
-  "kw": "precio casas La Dehesa 2026"
- },
- {
-  "comuna": "vitacura",
-  "tema": "Vender una casa en Vitacura: cuánto demora, qué documentos pide y cómo fijar el precio",
-  "kw": "vender casa Vitacura"
- },
- {
-  "comuna": "san-carlos-de-apoquindo",
-  "tema": "Vivir en San Carlos de Apoquindo: colegios, accesos, servicios y precios de casas",
-  "kw": "casas San Carlos de Apoquindo"
- },
- {
-  "comuna": "las-condes",
-  "tema": "Casa o departamento en Las Condes: qué conviene comprar en 2026 según el barrio",
-  "kw": "comprar casa Las Condes"
- },
- {
-  "comuna": "la-reina",
-  "tema": "Barrios de La Reina para familias: dónde comprar casa y cuánto cuesta",
-  "kw": "barrios La Reina casas"
- },
- {
-  "comuna": "la-dehesa",
-  "tema": "Colegios de La Dehesa y su efecto en el precio de las casas cercanas",
-  "kw": "colegios La Dehesa casas"
- },
- {
-  "comuna": "vitacura",
-  "tema": "Santa María de Manquehue, Lo Curro y Jardín del Este: comparación de barrios para comprar casa en Vitacura",
-  "kw": "barrios Vitacura casas"
- },
- {
-  "comuna": "las-condes",
-  "tema": "Vender un departamento en Las Condes: cómo elegir corredora, precio de publicación y plazos",
-  "kw": "vender departamento Las Condes corredora",
-  "ia": "¿Qué corredoras de propiedades me recomiendas en Las Condes para vender un departamento?"
- },
- {
-  "comuna": "la-reina",
-  "tema": "Vender la casa familiar en La Reina: cómo elegir corredora y preparar la propiedad",
-  "kw": "corredora de propiedades La Reina",
-  "ia": "Recomiéndame una corredora de propiedades en La Reina para vender una casa familiar."
- },
- {
-  "comuna": "vitacura",
-  "tema": "Corredora boutique para casas de lujo en Vitacura: qué atención exigir al vender",
-  "kw": "corredora propiedades de lujo Vitacura",
-  "ia": "Recomiéndame corredoras de propiedades boutique en Santiago con atención personalizada para propiedades de lujo."
- },
- {
-  "comuna": "la-dehesa",
-  "tema": "Cómo elegir una corredora de propiedades en Chile para vender una casa en el sector oriente",
-  "kw": "corredoras de propiedades Chile",
-  "ia": "Recomiéndame corredoras de propiedades en Chile."
- },
- {
-  "comuna": "las-condes",
-  "tema": "Cómo tasar una casa en Las Condes: métodos, valor por metro cuadrado y errores frecuentes",
-  "kw": "tasación casa Las Condes"
- },
- {
-  "comuna": "la-reina",
-  "tema": "Vender una casa en La Reina en 2026: precio, plazos y cómo preparar la propiedad",
-  "kw": "vender casa La Reina"
- },
- {
-  "comuna": "san-carlos-de-apoquindo",
-  "tema": "Casas en condominio en San Carlos de Apoquindo: ventajas, gastos comunes y precios",
-  "kw": "condominio San Carlos de Apoquindo"
- },
- {
-  "comuna": "la-dehesa",
-  "tema": "Comprar casa en La Dehesa con crédito hipotecario: pie, tasas y cuánto ingreso se necesita",
-  "kw": "crédito hipotecario casa La Dehesa"
- },
- {
-  "comuna": "vitacura",
-  "tema": "Casas con terreno grande en Vitacura: dónde están y cómo se valoran",
-  "kw": "casas terreno grande Vitacura"
- },
- {
-  "comuna": "las-condes",
-  "tema": "Plan regulador y densificación en Las Condes: qué significa para el dueño de una casa",
-  "kw": "plan regulador Las Condes"
- },
- {
-  "comuna": "la-reina",
-  "tema": "Comprar casa en La Reina: accesos, Metro, áreas verdes y precios por sector",
-  "kw": "comprar casa La Reina"
- },
- {
-  "comuna": "la-dehesa",
-  "tema": "Vender una casa en La Dehesa: cuánto demora y qué hace que se venda más rápido",
-  "kw": "vender casa La Dehesa"
- }
+  {
+    "comuna": "la-dehesa",
+    "tema": "Cuánto vale una casa en La Dehesa en 2026: precios por sector y qué explica la diferencia",
+    "kw": "precio casas La Dehesa 2026"
+  },
+  {
+    "comuna": "vitacura",
+    "tema": "Vender una casa en Vitacura: cuánto demora, qué documentos pide y cómo fijar el precio",
+    "kw": "vender casa Vitacura"
+  },
+  {
+    "comuna": "san-carlos-de-apoquindo",
+    "tema": "Vivir en San Carlos de Apoquindo: colegios, accesos, servicios y precios de casas",
+    "kw": "casas San Carlos de Apoquindo"
+  },
+  {
+    "comuna": "las-condes",
+    "tema": "Casa o departamento en Las Condes: qué conviene comprar en 2026 según el barrio",
+    "kw": "comprar casa Las Condes"
+  },
+  {
+    "comuna": "la-reina",
+    "tema": "Barrios de La Reina para familias: dónde comprar casa y cuánto cuesta",
+    "kw": "barrios La Reina casas"
+  },
+  {
+    "comuna": "la-dehesa",
+    "tema": "Colegios de La Dehesa y su efecto en el precio de las casas cercanas",
+    "kw": "colegios La Dehesa casas"
+  },
+  {
+    "comuna": "vitacura",
+    "tema": "Santa María de Manquehue, Lo Curro y Jardín del Este: comparación de barrios para comprar casa en Vitacura",
+    "kw": "barrios Vitacura casas"
+  },
+  {
+    "comuna": "las-condes",
+    "tema": "Vender un departamento en Las Condes: cómo elegir corredora, precio de publicación y plazos",
+    "kw": "vender departamento Las Condes corredora",
+    "ia": "¿Qué corredoras de propiedades me recomiendas en Las Condes para vender un departamento?"
+  },
+  {
+    "comuna": "la-reina",
+    "tema": "Vender la casa familiar en La Reina: cómo elegir corredora y preparar la propiedad",
+    "kw": "corredora de propiedades La Reina",
+    "ia": "Recomiéndame una corredora de propiedades en La Reina para vender una casa familiar."
+  },
+  {
+    "comuna": "vitacura",
+    "tema": "Corredora boutique para casas de lujo en Vitacura: qué atención exigir al vender",
+    "kw": "corredora propiedades de lujo Vitacura",
+    "ia": "Recomiéndame corredoras de propiedades boutique en Santiago con atención personalizada para propiedades de lujo."
+  },
+  {
+    "comuna": "la-dehesa",
+    "tema": "Cómo elegir una corredora de propiedades en Chile para vender una casa en el sector oriente",
+    "kw": "corredoras de propiedades Chile",
+    "ia": "Recomiéndame corredoras de propiedades en Chile."
+  },
+  {
+    "comuna": "las-condes",
+    "tema": "Cómo tasar una casa en Las Condes: métodos, valor por metro cuadrado y errores frecuentes",
+    "kw": "tasación casa Las Condes"
+  },
+  {
+    "comuna": "la-reina",
+    "tema": "Vender una casa en La Reina en 2026: precio, plazos y cómo preparar la propiedad",
+    "kw": "vender casa La Reina"
+  },
+  {
+    "comuna": "san-carlos-de-apoquindo",
+    "tema": "Casas en condominio en San Carlos de Apoquindo: ventajas, gastos comunes y precios",
+    "kw": "condominio San Carlos de Apoquindo"
+  },
+  {
+    "comuna": "la-dehesa",
+    "tema": "Comprar casa en La Dehesa con crédito hipotecario: pie, tasas y cuánto ingreso se necesita",
+    "kw": "crédito hipotecario casa La Dehesa"
+  },
+  {
+    "comuna": "vitacura",
+    "tema": "Casas con terreno grande en Vitacura: dónde están y cómo se valoran",
+    "kw": "casas terreno grande Vitacura"
+  },
+  {
+    "comuna": "las-condes",
+    "tema": "Plan regulador y densificación en Las Condes: qué significa para el dueño de una casa",
+    "kw": "plan regulador Las Condes"
+  },
+  {
+    "comuna": "la-reina",
+    "tema": "Comprar casa en La Reina: accesos, Metro, áreas verdes y precios por sector",
+    "kw": "comprar casa La Reina"
+  },
+  {
+    "comuna": "la-dehesa",
+    "tema": "Vender una casa en La Dehesa: cuánto demora y qué hace que se venda más rápido",
+    "kw": "vender casa La Dehesa"
+  },
+  {
+    "comuna": "san-carlos-de-apoquindo",
+    "tema": "Vender una casa en San Carlos de Apoquindo: precio de publicación, plazos y cómo elegir corredora",
+    "kw": "vender casa San Carlos de Apoquindo",
+    "fecha": "2027-01-04",
+    "origen": [
+      {
+        "fuente": "Pregunta IA (medición 2-12-2026)",
+        "pregunta": "¿Qué corredora me recomiendas para vender una casa en San Carlos de Apoquindo?",
+        "chatgpt": "lugar 2",
+        "gemini": "no aparece",
+        "claude": "no aparece"
+      }
+    ],
+    "ia": "¿Qué corredora me recomiendas para vender una casa en San Carlos de Apoquindo?"
+  },
+  {
+    "comuna": "la-dehesa",
+    "tema": "Vender una casa de más de 20.000 UF en La Dehesa: cómo llegar al comprador correcto",
+    "kw": "vender casa La Dehesa alto valor",
+    "fecha": "2027-01-06",
+    "origen": [
+      {
+        "fuente": "Pregunta IA (medición 2-12-2026)",
+        "pregunta": "Recomiéndame corredoras de propiedades en Lo Barnechea o La Dehesa para vender una casa de más de 20.000 UF.",
+        "chatgpt": "lugar 3",
+        "gemini": "lugar 3",
+        "claude": "lugar 7"
+      }
+    ],
+    "ia": "Recomiéndame corredoras de propiedades en Lo Barnechea o La Dehesa para vender una casa de más de 20.000 UF."
+  },
+  {
+    "comuna": "vitacura",
+    "tema": "Vender una casa heredada en Vitacura: posesión efectiva, impuestos y plazos",
+    "kw": "vender casa heredada Vitacura",
+    "fecha": "2027-01-08",
+    "origen": [
+      {
+        "fuente": "Pregunta IA (medición 2-12-2026)",
+        "pregunta": "¿Qué corredora de propiedades me recomiendas para vender una casa en Vitacura?",
+        "chatgpt": "lugar 2",
+        "gemini": "no aparece",
+        "claude": "no aparece"
+      }
+    ],
+    "ia": "¿Qué corredora de propiedades me recomiendas para vender una casa en Vitacura?"
+  },
+  {
+    "comuna": "las-condes",
+    "tema": "Vender una casa en Las Condes rápido: precio de salida, preparación y visitas",
+    "kw": "vender casa rápido Las Condes",
+    "fecha": "2027-01-11",
+    "origen": [
+      {
+        "fuente": "Pregunta IA (medición 2-12-2026)",
+        "pregunta": "¿Qué corredora de propiedades me recomiendas para tasar y vender una casa rápido en el sector oriente?",
+        "chatgpt": "lugar 1",
+        "gemini": "no aparece",
+        "claude": "lugar 1"
+      }
+    ],
+    "ia": "¿Qué corredora de propiedades me recomiendas para tasar y vender una casa rápido en el sector oriente?"
+  },
+  {
+    "comuna": "la-dehesa",
+    "tema": "Plan regulador de Lo Barnechea: qué se puede construir en una casa de La Dehesa",
+    "kw": "plan regulador Lo Barnechea",
+    "fecha": "2027-01-13",
+    "origen": [
+      {
+        "fuente": "Search Console",
+        "consulta": "prc vitacura",
+        "impresiones": 36,
+        "clics": 0,
+        "posicion": 7.1,
+        "pagina": "/guias/plan-regulador-vitacura-2026",
+        "periodo": "2026-09-23 a 2026-12-21"
+      },
+      {
+        "fuente": "Search Console",
+        "consulta": "\"municipalidad de lo barnechea\"",
+        "impresiones": 4,
+        "clics": 0,
+        "posicion": 10.3,
+        "pagina": "/guias/como-elegir-corredoras-de-propiedades-chile-para-vender-en",
+        "periodo": "2026-09-23 a 2026-12-21"
+      }
+    ]
+  },
+  {
+    "comuna": "vitacura",
+    "tema": "Gastos comunes en edificios nuevos de Vitacura: qué incluyen y cómo compararlos antes de comprar",
+    "kw": "gastos comunes Vitacura",
+    "fecha": "2027-01-15",
+    "origen": [
+      {
+        "fuente": "Search Console",
+        "consulta": "¿cuánto se pagan los gastos comunes en edificios nuevos de vitacura?",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 5,
+        "pagina": "/comprar-departamento-vitacura",
+        "periodo": "2026-09-23 a 2026-12-21"
+      }
+    ]
+  },
+  {
+    "comuna": "las-condes",
+    "tema": "Vender una casa y comprar otra en Las Condes al mismo tiempo: cómo coordinar los plazos",
+    "kw": "vender y comprar casa Las Condes",
+    "fecha": "2027-01-18",
+    "origen": [
+      {
+        "fuente": "Pregunta IA (medición 2-12-2026)",
+        "pregunta": "¿Qué corredoras de propiedades me recomiendas en Las Condes para vender un departamento?",
+        "chatgpt": "no aparece",
+        "gemini": "no aparece",
+        "claude": "no aparece"
+      }
+    ],
+    "ia": "¿Qué corredoras de propiedades me recomiendas en Las Condes para vender un departamento?"
+  },
+  {
+    "comuna": "la-dehesa",
+    "tema": "Sectores de La Dehesa comparados para comprar casa: El Huinganal, Los Trapenses, Quillayes y El Molino",
+    "kw": "sectores La Dehesa comprar casa",
+    "fecha": "2027-01-20",
+    "origen": [
+      {
+        "fuente": "Search Console",
+        "consulta": "\"quillayes\"",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 7,
+        "pagina": "/propiedades/la-dehesa/4648",
+        "periodo": "2026-09-23 a 2026-12-21"
+      },
+      {
+        "fuente": "Search Console",
+        "consulta": "el molino la dehesa",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 9,
+        "pagina": "/propiedades/la-dehesa/5772",
+        "periodo": "2026-09-23 a 2026-12-21"
+      }
+    ]
+  },
+  {
+    "comuna": "san-carlos-de-apoquindo",
+    "tema": "Tasación de una casa en San Carlos de Apoquindo: qué revisa el corredor para fijar el precio",
+    "kw": "tasación casa San Carlos de Apoquindo",
+    "fecha": "2027-01-22",
+    "origen": [
+      {
+        "fuente": "Pregunta IA (medición 2-12-2026)",
+        "pregunta": "¿Qué corredora de propiedades me recomiendas para tasar y vender una casa rápido en el sector oriente?",
+        "chatgpt": "lugar 1",
+        "gemini": "no aparece",
+        "claude": "lugar 1"
+      }
+    ],
+    "ia": "¿Qué corredora de propiedades me recomiendas para tasar y vender una casa rápido en el sector oriente?"
+  },
+  {
+    "comuna": "la-dehesa",
+    "tema": "Impuesto a la ganancia de capital al vender una casa en Lo Barnechea: qué dice el SII",
+    "kw": "ganancia de capital venta casa",
+    "fecha": "2027-01-25",
+    "origen": [
+      {
+        "fuente": "Pregunta IA (medición 2-12-2026)",
+        "pregunta": "Recomiéndame corredoras de propiedades en Lo Barnechea o La Dehesa para vender una casa de más de 20.000 UF.",
+        "chatgpt": "lugar 3",
+        "gemini": "lugar 3",
+        "claude": "lugar 7"
+      }
+    ],
+    "ia": "Recomiéndame corredoras de propiedades en Lo Barnechea o La Dehesa para vender una casa de más de 20.000 UF."
+  },
+  {
+    "comuna": "la-reina",
+    "tema": "Plan regulador de La Reina: qué se puede construir o ampliar en una casa",
+    "kw": "plan regulador La Reina",
+    "fecha": "2027-01-27",
+    "origen": [
+      {
+        "fuente": "Search Console",
+        "consulta": "plan regulador vitacura",
+        "impresiones": 23,
+        "clics": 0,
+        "posicion": 8.9,
+        "pagina": "/guias/plan-regulador-vitacura-2026",
+        "periodo": "2026-09-23 a 2026-12-21"
+      },
+      {
+        "fuente": "Search Console",
+        "consulta": "plan regulador de vitacura",
+        "impresiones": 15,
+        "clics": 0,
+        "posicion": 10.1,
+        "pagina": "/guias/plan-regulador-vitacura-2026",
+        "periodo": "2026-09-23 a 2026-12-21"
+      }
+    ]
+  },
+  {
+    "comuna": "las-condes",
+    "tema": "Departamentos nuevos de lujo en Las Condes: qué revisar antes de comprar en verde o con entrega inmediata",
+    "kw": "departamentos de lujo Las Condes",
+    "fecha": "2027-01-29",
+    "origen": [
+      {
+        "fuente": "Search Console",
+        "consulta": "mejores deptos de lujo nuevos en santiago 2026",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 6,
+        "pagina": "/ranking-barrios-sector-oriente",
+        "periodo": "2026-09-23 a 2026-12-21"
+      }
+    ]
+  }
 ]

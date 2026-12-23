@@ -68,7 +68,7 @@ const ANGULOS = [
   'proceso y financiamiento: tasas de crédito hipotecario vigentes (Banco Central, CMF), pie exigido, contribuciones y avalúo fiscal (SII), documentos y trámites para comprar o vender una casa en Chile',
 ]
 async function buscar(t, c, angulo) {
-  const pregunta = `Investiga en fuentes chilenas confiables y recientes (2024-2026) para una guía sobre: "${t.tema}" (sector ${c.nombre}, comuna de ${c.comuna}, Santiago de Chile).
+  const pregunta = `Investiga en fuentes chilenas confiables y recientes (${new Date().getFullYear() - 2}-${new Date().getFullYear()}) para una guía sobre: "${t.tema}" (sector ${c.nombre}, comuna de ${c.comuna}, Santiago de Chile).
 Ángulo de esta búsqueda: ${angulo}.
 Fuentes preferidas: municipalidad, MINVU, SII, Banco Central, CMF, INE, Metro, universidades, CChC, prensa (Emol, La Tercera, DF, El Mercurio Inversiones, Biobío, CNN Chile, Ex-Ante).
 NO uses portales de avisos (Portal Inmobiliario, TocToc, Chilepropiedades, Yapo, Enlace Inmobiliario, GoPlaceIt, Mercado Libre) ni sitios de corredoras o inmobiliarias, ni avisos o fichas individuales de propiedades aunque estén en un diario (por ejemplo Emol Propiedades). Solo estudios, estadísticas, normas y notas de prensa. Nada de arriendo.
@@ -227,11 +227,14 @@ function asegurarEnlaces(html, t, c) {
 }
 
 async function main() {
-  if (!KEY) throw new Error('Falta OPENAI_API_KEY')
+  if (!KEY && !(process.env.SECO === '1' || process.argv.includes('--seco'))) throw new Error('Falta OPENAI_API_KEY')
   const guias = JSON.parse(fs.readFileSync(GUIAS, 'utf8'))
   const publicados = new Set(guias.map((g) => g.tema).filter(Boolean))
   const i = process.argv.indexOf('--tema')
-  const t = i > 0 ? TEMAS[Number(process.argv[i + 1])] : TEMAS.find((x) => !publicados.has(x.tema))
+  // 23-12-2026: temas de enero 2027 (Search Console y preguntas de IA) con 'fecha': entran desde ese día (hora Chile; HOY=AAAA-MM-DD simula)
+  const hoy = process.env.HOY || new Date().toLocaleDateString('en-CA', { timeZone: 'America/Santiago' })
+  const t = i > 0 ? TEMAS[Number(process.argv[i + 1])] : TEMAS.find((x) => !publicados.has(x.tema) && (!x.fecha || x.fecha <= hoy))
+  if (process.env.SECO === '1' || process.argv.includes('--seco')) { console.log('SECO · próximos temas al ' + hoy + ':\n  ' + TEMAS.filter((x) => !publicados.has(x.tema)).map((x) => (x.fecha ? '[' + x.fecha + (x.fecha <= hoy ? '' : ', aún no') + '] ' : '') + x.comuna + ' · ' + x.tema).join('\n  ') + '\nElegiría: ' + (t ? t.tema : '(ninguno)')); return }
   if (!t) { console.log('No quedan temas sin publicar: agregar temas a scripts/blog/temas.json'); return }
   const c = COMUNAS[t.comuna]
   if (!c) throw new Error('Comuna fuera de las de CyM: ' + t.comuna)
