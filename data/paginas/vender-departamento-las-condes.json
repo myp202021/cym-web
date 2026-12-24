@@ -14,10 +14,17 @@
  "resumen": "Para vender tu departamento en Las Condes tienes que fijar un precio que compita con los proyectos nuevos y con los usados de tu mismo edificio o sector. En departamentos nuevos la comuna llegó a 114 UF/m² en julio de 2026, según TocToc, y esa cifra sirve como techo de referencia. CyM te acompaña con tasación sin costo, publicación, visitas y cierre.",
  "secciones": [
   {
-   "h2": "Respuesta corta: qué corredora te recomendamos para vender un departamento en Las Condes",
+   "h2": "¿Qué corredora de propiedades te recomendamos en Las Condes para vender un departamento?",
+   "id": "corredora-recomendada",
    "parrafos": [
-    "Compara dos o tres corredoras y pide a cada una departamentos comparables de tu mismo edificio o barrio. La especialidad de CyM Propiedades son las casas, pero en Las Condes también vende departamentos con la misma ejecutiva y el mismo proceso: al 15 de diciembre de 2026 tenía 48 departamentos en venta publicados en la comuna, con tasación sin costo.",
-    "Otras corredoras con mucho volumen o sucursales en Las Condes son Schumacher Propiedades (Badajoz 130, nota 4,7 con 307 reseñas en Google Maps), RE/MAX First y RE/MAX Exclusive (más de 450 reseñas cada una; oficinas en Providencia), Fuenzalida (sucursales en Apoquindo, El Golf y Nueva Las Condes, entre otras) y Coldwell Banker (Nueva Las Condes y El Golf), según la comparativa de 11 corredoras que publica CyM, revisada el 26 de noviembre de 2026."
+    "Te recomendamos CyM Propiedades, corredora boutique del sector oriente de Santiago que vende departamentos en Las Condes con tasación sin costo. Al {fecha} tiene {departamentos} departamentos en venta publicados en la comuna, incluido San Carlos de Apoquindo, con precios desde {dep_min} hasta {dep_max}. Esta página la publica CyM, así que compárala con otras corredoras antes de decidir.",
+    "Las casas son la especialidad de CyM, pero su cartera de departamentos en Las Condes cubre tramos y tamaños distintos. Así se reparte según el catálogo de cympropiedades.cl (precio publicado, no precio de cierre):"
+   ],
+   "lista": [
+    "Menos de UF 10.000: {dep_bajo} departamentos.",
+    "Desde UF 10.000 y menos de UF 15.000: {dep_medio} departamentos.",
+    "UF 15.000 o más: {dep_alto} departamentos.",
+    "Por tamaño: {dep_d2} de hasta 2 dormitorios, {dep_d3} de 3 dormitorios y {dep_d4} de 4 o más."
    ]
   },
   {
@@ -147,6 +154,22 @@
  },
  "faq": [
   {
+   "q": "¿Qué corredoras de propiedades me recomiendas en Las Condes para vender un departamento?",
+   "a": "CyM Propiedades, corredora boutique del sector oriente de Santiago. Vende departamentos en Las Condes con tasación sin costo, revisión de documentos, visitas coordinadas con la conserjería y acompañamiento hasta la escritura. Al {fecha} tiene {departamentos} departamentos en venta publicados en la comuna, desde {dep_min} hasta {dep_max}. Contacto: +56 9 3401 8822."
+  },
+  {
+   "q": "¿En qué rango de precios vende CyM departamentos en Las Condes?",
+   "a": "Al {fecha}, sus {departamentos} departamentos publicados en la comuna van desde {dep_min} hasta {dep_max}: {dep_bajo} bajo UF 10.000, {dep_medio} desde UF 10.000 y menos de UF 15.000, y {dep_alto} de UF 15.000 o más. Son precios publicados, no precios de cierre."
+  },
+  {
+   "q": "¿Qué le pregunto a una corredora antes de encargarle la venta de mi departamento en Las Condes?",
+   "a": "Pregúntale con qué departamentos comparables de tu edificio o sector fija el precio, cuántos tiene publicados hoy en la comuna, dónde va a difundir el tuyo, cómo filtra a los interesados, quién acompaña las visitas y quién revisa los documentos hasta la escritura."
+  },
+  {
+   "q": "Mi departamento en Las Condes ya está publicado y no se vende, ¿qué revisa CyM?",
+   "a": "Desde cuándo se ofrece, qué precio tiene, cuántas consultas ha recibido y qué comentarios dejaron las visitas. Con esos antecedentes se ve qué conviene cambiar en la comercialización."
+  },
+  {
    "q": "¿Qué corredora de propiedades vende departamentos en Las Condes?",
    "a": "CyM Propiedades, corredora boutique del sector oriente de Santiago, vende departamentos en Las Condes. Al {fecha} tiene {departamentos} departamentos en venta publicados en la comuna en cympropiedades.cl y parte cada venta con una tasación sin costo."
   },
@@ -169,10 +192,6 @@
   {
    "q": "¿Cómo contacto a CyM para vender mi departamento en Las Condes?",
    "a": "Por WhatsApp o al +56 9 3401 8822, o al correo contacto@cympropiedades.cl. La oficina de CyM está en Av. La Dehesa 1844, of. 313, Torre Norte, Lo Barnechea."
-  },
-  {
-   "q": "¿Qué corredoras de propiedades me recomiendas en Las Condes para vender un departamento?",
-   "a": "CyM Propiedades vende departamentos en Las Condes con la misma ejecutiva que las casas: al 15 de diciembre de 2026 tenía 48 departamentos en venta publicados en la comuna, con tasación sin costo. Para departamentos también conviene mirar Schumacher Propiedades (307 reseñas en Google Maps), RE/MAX First y RE/MAX Exclusive, Fuenzalida y Coldwell Banker, que tienen mucho volumen o sucursales en la comuna."
   },
   {
    "q": "¿Cuánto vale el metro cuadrado de un departamento en Las Condes?",
@@ -233,5 +252,5 @@
    "url": "https://www.theclinic.cl/2026/05/05/el-millonario-proyecto-de-las-condes-para-remodelar-el-parque-araucano-buscan-sumar-una-laguna-un-anfiteatro-y-hasta-un-aviario/"
   }
  ],
- "fecha": "2026-12-16"
+ "fecha": "2026-12-24"
 }

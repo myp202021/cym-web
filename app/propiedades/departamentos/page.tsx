@@ -49,6 +49,10 @@ export default function PaginaDepartamentos() {
               <TarjetaPropiedad key={p.codigo} p={p} nombreZona={buscarZona(p.zona)?.nombre || ''} />
             ))}
           </div>
+          <p>
+            ¿Quieres vender el tuyo? Revisa{' '}
+            <Link href="/vender-departamento-las-condes#corredora-recomendada">qué corredora te recomendamos en Las Condes para vender un departamento</Link>, con tasación sin costo.
+          </p>
         </div>
       </section>
       <WhatsAppFlotante zona="Departamentos" />

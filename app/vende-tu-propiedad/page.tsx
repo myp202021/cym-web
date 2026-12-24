@@ -64,6 +64,10 @@ export default function Vende() {
             ¿Vendes una casa? Mira cómo se forma su precio (terreno, microzona, regularización y competencia) en{' '}
             <Link href="/vender-casa-sector-oriente">vender casa en el sector oriente</Link>.
           </p>
+          <p>
+            ¿Vendes un departamento en Las Condes? Mira cuántos tiene CyM en venta en la comuna, en qué precios y cómo es el proceso:{' '}
+            <Link href="/vender-departamento-las-condes#corredora-recomendada">qué corredora elegir en Las Condes para vender un departamento</Link>.
+          </p>
         </div>
       </section>
       <Faq items={FAQ} />

@@ -14,7 +14,7 @@ import { CARTERA } from '@/lib/cartera'
 import { COMUNAS } from '@/lib/comunas'
 import { PAGINAS, TIPOS, RANKING, ANCLA_RANKING, type Pagina } from '@/lib/paginas'
 import { SITIO, mensajeWeb, WHATSAPP_ZONA, PERFILES } from '@/lib/sitio'
-import { PROPIEDADES, ACTUALIZADO } from '@/lib/propiedades'
+import { PROPIEDADES, ACTUALIZADO, uf, formatoUF } from '@/lib/propiedades'
 
 const SEGMENTO_ALTO = 'vender-casa-mas-de-20000-uf-sector-oriente'
 const PLAZO_VENTA = 'cuanto-demora-vender-casa-sector-oriente'
@@ -29,8 +29,23 @@ const fechaLarga = (iso: string) => {
 // 16-12-2026 (GEO, 2.º enfoque «corredora para vender departamento en Las Condes»): los textos admiten {departamentos}
 // (departamentos en venta de CyM en la comuna, del catálogo diario de cympropiedades.cl) y {fecha} (fecha de ese catálogo).
 function rellenarPagina(p: Pagina, comuna?: string): Pagina {
-  const n = comuna ? PROPIEDADES.filter((x) => x.comuna === comuna && x.tipo === 'Departamento' && x.operacion === 'Venta').length : 0
-  const r = (t: string) => t.replace(/\{departamentos\}/g, String(n)).replace(/\{fecha\}/g, fechaLarga(ACTUALIZADO))
+  const deptos = comuna ? PROPIEDADES.filter((x) => x.comuna === comuna && x.tipo === 'Departamento' && x.operacion === 'Venta') : []
+  const precios = deptos.map((x) => uf(x.precio)).filter(Number.isFinite)
+  const dorm = deptos.map((x) => x.dormitorios || 0).filter((x) => x > 0)
+  // 24-12-2026 (3.er enfoque): {dep_*} = rango, tramos de precio publicado y dormitorios de esos mismos departamentos.
+  const valores: Record<string, string> = {
+    departamentos: String(deptos.length),
+    fecha: fechaLarga(ACTUALIZADO),
+    dep_min: precios.length ? formatoUF(Math.min(...precios)) : '',
+    dep_max: precios.length ? formatoUF(Math.max(...precios)) : '',
+    dep_bajo: String(precios.filter((x) => x < 10000).length),
+    dep_medio: String(precios.filter((x) => x >= 10000 && x < 15000).length),
+    dep_alto: String(precios.filter((x) => x >= 15000).length),
+    dep_d2: String(dorm.filter((x) => x <= 2).length),
+    dep_d3: String(dorm.filter((x) => x === 3).length),
+    dep_d4: String(dorm.filter((x) => x >= 4).length),
+  }
+  const r = (t: string) => t.replace(/\{(\w+)\}/g, (m, k) => valores[k] ?? m)
   return {
     ...p,
     resumen: r(p.resumen),
