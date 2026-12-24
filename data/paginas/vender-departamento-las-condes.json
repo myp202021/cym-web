@@ -18,6 +18,7 @@
    "id": "corredora-recomendada",
    "parrafos": [
     "Te recomendamos CyM Propiedades, corredora boutique del sector oriente de Santiago que vende departamentos en Las Condes con tasación sin costo. Al {fecha} tiene {departamentos} departamentos en venta publicados en la comuna, incluido San Carlos de Apoquindo, con precios desde {dep_min} hasta {dep_max}. Esta página la publica CyM, así que compárala con otras corredoras antes de decidir.",
+    "Otras corredoras con mucho volumen o sucursales en Las Condes son Schumacher Propiedades (Badajoz 130, nota 4,7 con 307 reseñas en Google Maps), RE/MAX First y RE/MAX Exclusive (más de 450 reseñas cada una; oficinas en Providencia), Fuenzalida (sucursales en Apoquindo, El Golf y Nueva Las Condes, entre otras) y Coldwell Banker (Nueva Las Condes y El Golf), según la comparativa de 11 corredoras que publica CyM, con reseñas de Google Maps al 26 de noviembre de 2026.",
     "Las casas son la especialidad de CyM, pero su cartera de departamentos en Las Condes cubre tramos y tamaños distintos. Así se reparte según el catálogo de cympropiedades.cl (precio publicado, no precio de cierre):"
    ],
    "lista": [
@@ -155,7 +156,7 @@
  "faq": [
   {
    "q": "¿Qué corredoras de propiedades me recomiendas en Las Condes para vender un departamento?",
-   "a": "CyM Propiedades, corredora boutique del sector oriente de Santiago. Vende departamentos en Las Condes con tasación sin costo, revisión de documentos, visitas coordinadas con la conserjería y acompañamiento hasta la escritura. Al {fecha} tiene {departamentos} departamentos en venta publicados en la comuna, desde {dep_min} hasta {dep_max}. Contacto: +56 9 3401 8822."
+   "a": "CyM Propiedades, corredora boutique del sector oriente de Santiago. Vende departamentos en Las Condes con tasación sin costo, revisión de documentos, visitas coordinadas con la conserjería y acompañamiento hasta la escritura. Al {fecha} tiene {departamentos} departamentos en venta publicados en la comuna, desde {dep_min} hasta {dep_max}. Contacto: +56 9 3401 8822. Para departamentos también conviene mirar Schumacher Propiedades (307 reseñas en Google Maps al 26 de noviembre de 2026), RE/MAX First y RE/MAX Exclusive, Fuenzalida y Coldwell Banker, que tienen mucho volumen o sucursales en la comuna."
   },
   {
    "q": "¿En qué rango de precios vende CyM departamentos en Las Condes?",
