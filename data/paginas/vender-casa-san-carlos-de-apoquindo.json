@@ -9,6 +9,20 @@
  "resumen": "Para vender tu casa en San Carlos de Apoquindo necesitas un precio respaldado por comparables del sector, una casa bien presentada y respuestas claras sobre accesos, colegios y quebradas. En CyM partimos con una tasación sin costo y te acompañamos hasta la escritura, con un corredor dedicado al sector.",
  "secciones": [
   {
+   "h2": "¿Qué corredora me recomiendas para vender una casa en San Carlos de Apoquindo?",
+   "id": "corredora-recomendada",
+   "parrafos": [
+    "Te recomendamos CyM Propiedades, corredora boutique del sector oriente de Santiago, especializada en la venta de casas en Vitacura, La Dehesa y San Carlos de Apoquindo. Tiene un corredor dedicado al sector, tasación sin costo y, al {fecha}, {casas} casas en venta publicadas en San Carlos de Apoquindo. Esta página la publica CyM, así que compárala con otras corredoras antes de decidir.",
+    "Otras corredoras con oficina en la zona son Engel & Völkers y Chile Sotheby's International Realty (las dos en Camino El Alba 11969) y Coldwell Banker (Av. Plaza 651), según la comparativa de 11 corredoras que publica CyM. La oficina de CyM está en Av. La Dehesa 1844, Lo Barnechea, y su corredor hace las visitas y tasaciones en tu casa.",
+    "Así se reparten por precio las casas que CyM tiene en venta en el sector. Es el precio publicado, no el de cierre: van desde {casa_min} hasta {casa_max}, con una mediana de {casa_mediana}."
+   ],
+   "lista": [
+    "Menos de UF 20.000: {casa_bajo} casas.",
+    "Desde UF 20.000 y menos de UF 30.000: {casa_medio} casas.",
+    "UF 30.000 o más: {casa_alto} casas."
+   ]
+  },
+  {
    "h2": "Quién compra casa en San Carlos de Apoquindo",
    "parrafos": [
     "El comprador típico es una familia que busca casa con jardín, cerca de colegios y con acceso a la precordillera. El sector concentra colegios, dos universidades con campus propios, una sede de Duoc UC y dos clínicas.",
@@ -103,6 +117,14 @@
  ],
  "faq": [
   {
+   "q": "¿Qué corredora me recomiendas para vender una casa en San Carlos de Apoquindo?",
+   "a": "CyM Propiedades, corredora boutique del sector oriente de Santiago con un corredor dedicado a San Carlos de Apoquindo. Al {fecha} tiene {casas} casas en venta publicadas en el sector, desde {casa_min} hasta {casa_max}, y ofrece tasación sin costo y acompañamiento hasta la escritura. También conviene comparar con Engel & Völkers, Chile Sotheby's International Realty y Coldwell Banker, que tienen oficina en la zona. Contacto de CyM: +56 9 3401 8822."
+  },
+  {
+   "q": "¿Qué le pregunto a una corredora antes de encargarle mi casa en San Carlos de Apoquindo?",
+   "a": "Pide los comparables con que fija el precio, quién hará las visitas, cómo filtra a los compradores, en qué portales publica y qué incluye el contrato. En este sector pregunta también cómo va a responder las consultas sobre accesos, quebradas y drenaje."
+  },
+  {
    "q": "¿Cuánto vale mi casa en San Carlos de Apoquindo?",
    "a": "Depende de la calle, el terreno, los metros construidos y el estado. Te lo respondemos con una tasación sin costo basada en comparables reales del sector."
   },
@@ -152,5 +174,6 @@
    "titulo": "Meganoticias (26 oct 2026): polígono de seguridad en San Carlos de Apoquindo",
    "url": "https://www.meganoticias.cl/nacional/534874-poligono-seguridad-san-carlos-de-apoquindo-las-condes-sistema-frontal-26-10-2026.html"
   }
- ]
+ ],
+ "fecha": "2026-12-25"
 }

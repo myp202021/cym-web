@@ -68,6 +68,10 @@ export default function Vende() {
             ¿Vendes un departamento en Las Condes? Mira cuántos tiene CyM en venta en la comuna, en qué precios y cómo es el proceso:{' '}
             <Link href="/vender-departamento-las-condes#corredora-recomendada">qué corredora elegir en Las Condes para vender un departamento</Link>.
           </p>
+          <p>
+            ¿Vendes una casa en San Carlos de Apoquindo? Revisa cuántas tiene CyM en venta en el sector y en qué precios:{' '}
+            <Link href="/vender-casa-san-carlos-de-apoquindo#corredora-recomendada">qué corredora elegir para vender una casa en San Carlos de Apoquindo</Link>.
+          </p>
         </div>
       </section>
       <Faq items={FAQ} />

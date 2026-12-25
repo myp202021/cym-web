@@ -15,6 +15,7 @@ import { COMUNAS } from '@/lib/comunas'
 import { PAGINAS, TIPOS, RANKING, ANCLA_RANKING, type Pagina } from '@/lib/paginas'
 import { SITIO, mensajeWeb, WHATSAPP_ZONA, PERFILES } from '@/lib/sitio'
 import { PROPIEDADES, ACTUALIZADO, uf, formatoUF } from '@/lib/propiedades'
+import { segmento } from '@/lib/mercado'
 
 const SEGMENTO_ALTO = 'vender-casa-mas-de-20000-uf-sector-oriente'
 const PLAZO_VENTA = 'cuanto-demora-vender-casa-sector-oriente'
@@ -29,6 +30,9 @@ const fechaLarga = (iso: string) => {
 // 16-12-2026 (GEO, 2.º enfoque «corredora para vender departamento en Las Condes»): los textos admiten {departamentos}
 // (departamentos en venta de CyM en la comuna, del catálogo diario de cympropiedades.cl) y {fecha} (fecha de ese catálogo).
 function rellenarPagina(p: Pagina, comuna?: string): Pagina {
+  // 25-12-2026 (San Carlos de Apoquindo): {casas} y {casa_*} salen del mismo segmento que muestra MercadoComuna en la página.
+  const seg = p.comuna ? segmento(p.comuna, 'Casa') : null
+  const preciosCasa = (seg?.avisos ?? []).map((x) => uf(x.precio))
   const deptos = comuna ? PROPIEDADES.filter((x) => x.comuna === comuna && x.tipo === 'Departamento' && x.operacion === 'Venta') : []
   const precios = deptos.map((x) => uf(x.precio)).filter(Number.isFinite)
   const dorm = deptos.map((x) => x.dormitorios || 0).filter((x) => x > 0)
@@ -44,6 +48,17 @@ function rellenarPagina(p: Pagina, comuna?: string): Pagina {
     dep_d2: String(dorm.filter((x) => x <= 2).length),
     dep_d3: String(dorm.filter((x) => x === 3).length),
     dep_d4: String(dorm.filter((x) => x >= 4).length),
+    ...(seg
+      ? {
+          casas: String(seg.n),
+          casa_mediana: formatoUF(seg.mediana),
+          casa_min: formatoUF(Math.min(...preciosCasa)),
+          casa_max: formatoUF(Math.max(...preciosCasa)),
+          casa_bajo: String(preciosCasa.filter((x) => x < 20000).length),
+          casa_medio: String(preciosCasa.filter((x) => x >= 20000 && x < 30000).length),
+          casa_alto: String(preciosCasa.filter((x) => x >= 30000).length),
+        }
+      : {}),
   }
   const r = (t: string) => t.replace(/\{(\w+)\}/g, (m, k) => valores[k] ?? m)
   return {
