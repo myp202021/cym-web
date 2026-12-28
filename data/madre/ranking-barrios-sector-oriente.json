@@ -265,6 +265,13 @@
   ],
   "secciones": [
     {
+      "h2": "¿Cuál es el sector oriente de Santiago?",
+      "parrafos": [
+        "El sector oriente de Santiago, también llamado zona oriente, es la parte de la ciudad más cercana a la cordillera. Suele incluir Las Condes, Vitacura, Lo Barnechea, La Reina, Providencia y Ñuñoa; algunas fuentes suman Peñalolén. Es un nombre de uso común y sus límites cambian según quién lo use.",
+        "La Dehesa y San Carlos de Apoquindo no son comunas: La Dehesa es un sector de Lo Barnechea y San Carlos de Apoquindo está en Las Condes. Este ranking cubre las zonas donde trabaja CyM: Vitacura, La Dehesa, San Carlos de Apoquindo, Las Condes y La Reina."
+      ]
+    },
+    {
       "h2": "Comparación por comuna: qué ofrece cada zona del sector oriente",
       "parrafos": [
         "Las cinco comunas del ranking están en el nivel alto del Índice de Calidad de Vida Urbana 2025, que elaboran la Cámara Chilena de la Construcción y el Instituto de Estudios Urbanos y Territoriales de la UC sobre 99 comunas. En la lista de comunas con nivel alto, Las Condes aparece primera, Vitacura segunda, Lo Barnechea quinta y La Reina sexta. En la práctica, elegir entre ellas es elegir entre buenas opciones con distintas prioridades.",
@@ -353,6 +360,10 @@
     }
   ],
   "faq": [
+    {
+      "q": "¿Cuál es el sector oriente de Santiago?",
+      "a": "Es la parte de la ciudad más cercana a la cordillera. Suele incluir Las Condes, Vitacura, Lo Barnechea, La Reina, Providencia y Ñuñoa, y algunas fuentes suman Peñalolén. La Dehesa pertenece a Lo Barnechea y San Carlos de Apoquindo, a Las Condes."
+    },
     {
       "q": "¿Cuál es el mejor barrio para vivir en el sector oriente de Santiago?",
       "a": "En el ranking 2026 de CyM Propiedades, el primer lugar es La Dehesa central, con 7,6 de 10, empatado con San Carlos de Apoquindo en torno a Camino El Alba. Les siguen Los Trapenses y Santa María de Manquehue, con 7,5. La Dehesa gana por seguridad y colegios; San Carlos de Apoquindo, por equilibrio entre precio, terreno y ubicación."
