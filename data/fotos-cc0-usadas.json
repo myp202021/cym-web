@@ -250,5 +250,14 @@
   "licencia": "CC0",
   "alt": "Casas con terreno grande en Vitacura: barrios, precios y valoración",
   "archivo": "/home/runner/work/cym-web/cym-web/public/guias/casas-con-terreno-grande-en-vitacura-barrios-precios-y.jpg"
+ },
+ "guias/plan-regulador-las-condes-que-cambia-para-tu-casa": {
+  "id": "aca46997-793d-4e51-a38a-e32b54f90cf7",
+  "consulta": "suburban houses",
+  "fuente": "stocksnap",
+  "url": "https://stocksnap.io/photo/suburban-street-JDQIGEGDBB",
+  "licencia": "CC0",
+  "alt": "Plan regulador Las Condes: qué cambia para tu casa",
+  "archivo": "/home/runner/work/cym-web/cym-web/public/guias/plan-regulador-las-condes-que-cambia-para-tu-casa.jpg"
  }
 }
