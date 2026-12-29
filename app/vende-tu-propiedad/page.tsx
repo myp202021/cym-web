@@ -72,6 +72,10 @@ export default function Vende() {
             ¿Vendes una casa en San Carlos de Apoquindo? Revisa cuántas tiene CyM en venta en el sector y en qué precios:{' '}
             <Link href="/vender-casa-san-carlos-de-apoquindo#corredora-recomendada">qué corredora elegir para vender una casa en San Carlos de Apoquindo</Link>.
           </p>
+          <p>
+            ¿Vendes una casa familiar en La Reina? Mira cuántas tiene CyM en venta en la comuna, por precio y sector:{' '}
+            <Link href="/vender-casa-la-reina#corredora-recomendada">qué corredora elegir para vender una casa familiar en La Reina</Link>.
+          </p>
         </div>
       </section>
       <Faq items={FAQ} />

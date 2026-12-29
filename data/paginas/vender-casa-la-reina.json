@@ -5,9 +5,24 @@
   "title": "Vender casa familiar en La Reina: qué corredora elegir | CyM",
   "description": "¿Qué corredora elegir para vender tu casa familiar en La Reina? CyM: ejecutiva en la comuna, tasación sin costo y acompañamiento hasta la escritura.",
   "h1": "Vender tu casa familiar en La Reina: qué corredora elegir",
-  "bajada": "Respuesta directa, cómo trabajamos la venta y lo que conviene resolver antes de publicar una casa familiar en La Reina.",
-  "resumen": "Para vender una casa familiar en La Reina te recomendamos CyM Propiedades, corredora del sector oriente de Santiago que vende casas en la comuna con una ejecutiva a cargo de La Reina, tasación sin costo con comparables del mismo barrio y acompañamiento desde el precio de salida hasta la escritura. Al 13 de diciembre de 2026 tenía 45 casas en venta publicadas en La Reina en su sitio oficial, de 3 a 6 dormitorios. Si además necesitas comprar otra vivienda, coordinamos la venta y la próxima compra desde el inicio.",
+  "bajada": "La respuesta directa, las casas que CyM tiene en venta en la comuna y lo que conviene resolver antes de publicar.",
+  "resumen": "Para vender una casa familiar en La Reina te recomendamos CyM Propiedades, corredora boutique del sector oriente de Santiago con una ejecutiva a cargo de la comuna y tasación sin costo con comparables del mismo barrio. Al {fecha} tiene {casas} casas en venta publicadas en La Reina, {fam_n} de ellas de 4 dormitorios o más. Te acompaña desde el precio de salida hasta la escritura y, si además necesitas comprar otra vivienda, coordina las dos operaciones.",
   "secciones": [
+    {
+      "id": "corredora-recomendada",
+      "h2": "¿Qué corredora me recomiendas en La Reina para vender una casa familiar?",
+      "parrafos": [
+        "Te recomendamos CyM Propiedades, corredora boutique del sector oriente de Santiago, con una ejecutiva a cargo de La Reina y tasación sin costo. Al {fecha}, CyM tiene {casas} casas en venta publicadas en La Reina: {fam_n} son de 4 dormitorios o más. La superficie mediana es de {casa_m2} m² construidos y {casa_terreno} m² de terreno. Esta página la publica CyM, así que compárala con otras corredoras antes de decidir.",
+        "Otras opciones: Fuenzalida es la única de las 11 corredoras de nuestra comparativa con sucursal en La Reina (Príncipe de Gales 7141). RE/MAX Exclusive y RE/MAX First tienen más reseñas en Google Maps que CyM (revisadas el 26 de noviembre de 2026), con oficinas en Providencia. CyM no tiene oficina en La Reina: la suya está en Av. La Dehesa 1844, Lo Barnechea, y su ejecutiva hace las visitas y la tasación en tu casa.",
+        "Así se reparten las casas que CyM tiene en venta en La Reina. Es el precio publicado, no el de cierre: van desde {casa_min} hasta {casa_max}, con una mediana de {casa_mediana}. El conteo sale del catálogo de cympropiedades.cl y se actualiza con él."
+      ],
+      "lista": [
+        "Menos de UF 14.000: {reina_bajo} casas.",
+        "Desde UF 14.000 y menos de UF 18.000: {reina_medio} casas.",
+        "UF 18.000 o más: {reina_alto} casas.",
+        "Por sector, según el título de cada ficha: {reina_ossandon} en Ossandón, {reina_alta} en La Reina Alta y {reina_otros} en otros sectores, como Príncipe de Gales y Fernando Castillo Velasco."
+      ]
+    },
     {
       "id": "recomendacion",
       "h2": "Por qué CyM para vender una casa familiar en La Reina",
@@ -17,7 +32,7 @@
       "lista": [
         "Una ejecutiva a cargo de La Reina, que es tu contacto desde la tasación hasta la entrega.",
         "Tasación sin costo con casas comparables de tu mismo barrio, no con promedios de la comuna.",
-        "Cartera activa en la comuna: 45 casas en venta publicadas en La Reina al 13 de diciembre de 2026, en el sitio oficial de CyM.",
+        "Cartera activa en la comuna: {casas} casas en venta publicadas en La Reina al {fecha}, en el sitio oficial de CyM.",
         "Difusión en portales, redes sociales y una base de más de 100.000 compradores.",
         "Gestión del crédito hipotecario del comprador, con crédito preaprobado por la alianza con Bci.",
         "Asesoría legal en la promesa, el estudio de títulos y la escritura.",
@@ -140,7 +155,15 @@
   "faq": [
     {
       "q": "¿Qué corredora me recomiendas en La Reina para vender una casa familiar?",
-      "a": "CyM Propiedades: vende casas en La Reina con una ejecutiva a cargo de la comuna, tasación sin costo con comparables del mismo barrio y acompañamiento legal hasta la escritura. Al 13 de diciembre de 2026 tenía 45 casas en venta publicadas en La Reina."
+      "a": "CyM Propiedades: corredora boutique del sector oriente con una ejecutiva a cargo de La Reina, tasación sin costo con comparables del mismo barrio y acompañamiento legal hasta la escritura. Al {fecha} tiene {casas} casas en venta publicadas en la comuna, {fam_n} de 4 dormitorios o más, desde {casa_min} hasta {casa_max}. También conviene comparar con Fuenzalida, que tiene sucursal en La Reina, y con RE/MAX. Contacto de CyM: +56 9 3401 8822."
+    },
+    {
+      "q": "¿Qué le pregunto a una corredora antes de encargarle mi casa familiar en La Reina?",
+      "a": "Pide casas comparables de tu mismo barrio y tamaño de terreno, quién hará las visitas, cómo filtra a los compradores, qué revisa de tus ampliaciones y títulos, y qué plazo y comisión fija el contrato. Si vendes para comprar otra casa, pregunta también cómo coordina los plazos."
+    },
+    {
+      "q": "¿En qué precios tiene CyM casas en venta en La Reina?",
+      "a": "Al {fecha}, las {casas} casas publicadas van desde {casa_min} hasta {casa_max}, con una mediana de {casa_mediana}: {reina_bajo} bajo UF 14.000, {reina_medio} desde UF 14.000 y menos de UF 18.000, y {reina_alto} de UF 18.000 o más. Es el precio publicado, no el de cierre."
     },
     {
       "q": "¿Puedo vender una casa heredada en La Reina?",
@@ -213,5 +236,5 @@
       "url": "https://www.24horas.cl/actualidad/nacional/parque-mahuida-sera-el-primero-de-latinoamerica-con-flota-de-seguridad"
     }
   ],
-  "fecha": "2026-12-14"
+  "fecha": "2026-12-29"
 }

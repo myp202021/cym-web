@@ -27,6 +27,9 @@ const fechaLarga = (iso: string) => {
   return `${d} de ${MESES[m - 1]} de ${a}`
 }
 
+const OSSANDON = /OSSAND[OÓ]N/i
+const REINA_ALTA = /REINA ALTA/i
+
 // 16-12-2026 (GEO, 2.º enfoque «corredora para vender departamento en Las Condes»): los textos admiten {departamentos}
 // (departamentos en venta de CyM en la comuna, del catálogo diario de cympropiedades.cl) y {fecha} (fecha de ese catálogo).
 function rellenarPagina(p: Pagina, comuna?: string): Pagina {
@@ -57,6 +60,16 @@ function rellenarPagina(p: Pagina, comuna?: string): Pagina {
           casa_bajo: String(preciosCasa.filter((x) => x < 20000).length),
           casa_medio: String(preciosCasa.filter((x) => x >= 20000 && x < 30000).length),
           casa_alto: String(preciosCasa.filter((x) => x >= 30000).length),
+          // 29-12-2026 (La Reina, casa familiar): mismas casas, con tramos propios de la comuna, 4+ dormitorios y sector según el título de la ficha.
+          casa_m2: seg.m2 ? String(seg.m2) : '',
+          casa_terreno: seg.terreno ? String(seg.terreno) : '',
+          fam_n: String(seg.avisos.filter((x) => (x.dormitorios || 0) >= 4).length),
+          reina_bajo: String(preciosCasa.filter((x) => x < 14000).length),
+          reina_medio: String(preciosCasa.filter((x) => x >= 14000 && x < 18000).length),
+          reina_alto: String(preciosCasa.filter((x) => x >= 18000).length),
+          reina_ossandon: String(seg.avisos.filter((x) => OSSANDON.test(x.titulo)).length),
+          reina_alta: String(seg.avisos.filter((x) => REINA_ALTA.test(x.titulo) && !OSSANDON.test(x.titulo)).length),
+          reina_otros: String(seg.avisos.filter((x) => !OSSANDON.test(x.titulo) && !REINA_ALTA.test(x.titulo)).length),
         }
       : {}),
   }
@@ -197,7 +210,7 @@ export default function PaginaOperacion({ p: original }: { p: Pagina }) {
                 {s.enlaces.map((e, j) => (
                   <span key={e.url}>
                     {j > 0 && ' · '}
-                    <a href={e.url} target="_blank" rel="noopener nofollow">{e.titulo}</a>
+                    {e.url.startsWith(SITIO.url) ? <Link href={e.url.slice(SITIO.url.length)}>{e.titulo}</Link> : <a href={e.url} target="_blank" rel="noopener nofollow">{e.titulo}</a>}
                   </span>
                 ))}
               </p>
