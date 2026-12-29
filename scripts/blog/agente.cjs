@@ -46,6 +46,14 @@ const DESCRIPCION_CYM =
 const hoy = () => new Date().toLocaleDateString('es-CL', { timeZone: 'America/Santiago', day: '2-digit', month: '2-digit', year: 'numeric' }).replace(/\//g, '-')
 const slugify = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').split('-').slice(0, 9).join('-')
 const texto = (html) => html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
+// Resumen de la guía: frases completas del primer párrafo hasta 300 caracteres (la primera va entera aunque sea más larga).
+const resumir = (html, max = 300) => {
+  const t = html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
+  const frases = t.split(/(?<=[.!?…])(?<!\b(?:Av|Avda|Sr|Sra|Dr|Dra|art|of|N)\.)\s+(?=[\p{Lu}¿¡«"\d])/u)
+  let r = frases[0]
+  for (const f of frases.slice(1)) { if ((r + ' ' + f).length > max) break; r += ' ' + f }
+  return r
+}
 
 async function openai(url, body) {
   for (let i = 0; i < 3; i++) {
@@ -299,7 +307,7 @@ async function main() {
 
   const slug = slugify(art.titulo)
   if (guias.some((g) => g.slug === slug)) throw new Error('Slug repetido: ' + slug)
-  const resumen = texto(html.match(/<p>[\s\S]*?<\/p>/)[0]).slice(0, 300)
+  const resumen = resumir(html.match(/<p>[\s\S]*?<\/p>/)[0])
   const descCorta = art.descripcion.length <= 155 ? art.descripcion : art.descripcion.slice(0, 155).replace(/[\s,;:]+\S*$/, '') + '.'
   const guia = { slug, titulo: art.titulo, descripcion: descCorta, resumen, html, faq: art.faq, comuna: t.comuna, tema: t.tema, ia: t.ia || null, fecha: new Date().toISOString().slice(0, 10) }
   // Imagen destacada obligatoria (foto CC0 en public/guias/<slug>.jpg); sin imagen no se publica
