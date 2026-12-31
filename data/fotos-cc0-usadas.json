@@ -259,5 +259,14 @@
   "licencia": "CC0",
   "alt": "Plan regulador Las Condes: qué cambia para tu casa",
   "archivo": "/home/runner/work/cym-web/cym-web/public/guias/plan-regulador-las-condes-que-cambia-para-tu-casa.jpg"
+ },
+ "guias/comprar-casa-en-la-reina-accesos-metro-y-precios": {
+  "id": "5145bd22-6344-4e61-b42b-202c651ffd98",
+  "consulta": "modern house",
+  "fuente": "stocksnap",
+  "url": "https://stocksnap.io/photo/home-interior-TDNJ1H4VYN",
+  "licencia": "CC0",
+  "alt": "Comprar casa en La Reina: accesos, Metro y precios por sector",
+  "archivo": "/home/runner/work/cym-web/cym-web/public/guias/comprar-casa-en-la-reina-accesos-metro-y-precios.jpg"
  }
 }
