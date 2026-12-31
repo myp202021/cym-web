@@ -32,7 +32,9 @@ jobs:
           if [ -n "${{ inputs.tema }}" ]; then node scripts/blog/agente.cjs --tema "${{ inputs.tema }}"; else node scripts/blog/agente.cjs; fi
       - name: Compilar (si falla, no se publica)
         if: ${{ !inputs.prueba }}
-        run: npm run build
+        # 31-12-2026: Google Fonts a veces no responde y botaba la guía ya escrita (run del 30-12); se reintenta 3 veces
+        run: |
+          for i in 1 2 3; do npm run build && exit 0; echo "Intento $i falló"; rm -rf .next; sleep 60; done; exit 1
       - name: Publicar
         if: ${{ !inputs.prueba }}
         run: |
