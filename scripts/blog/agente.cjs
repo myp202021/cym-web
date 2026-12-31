@@ -45,6 +45,8 @@ const DESCRIPCION_CYM =
 
 const hoy = () => new Date().toLocaleDateString('es-CL', { timeZone: 'America/Santiago', day: '2-digit', month: '2-digit', year: 'numeric' }).replace(/\//g, '-')
 const slugify = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').split('-').slice(0, 9).join('-')
+// 31-12-2026: las FAQ se muestran como texto y van al FAQPage; un <a> del modelo salía como código a la vista. Siempre texto plano.
+const planoFaq = (s) => String(s || '').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim()
 const texto = (html) => html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
 // Resumen de la guía: frases completas del primer párrafo hasta 300 caracteres (la primera va entera aunque sea más larga).
 const resumir = (html, max = 300) => {
@@ -138,6 +140,8 @@ const REGLAS = `Escribes para CyM Propiedades, corredora de propiedades del sect
 - Tablas: solo con cifras que aparezcan tal cual en los datos, y cada fila con su propia fuente. Si no hay al menos 3 filas con datos reales, no hagas tabla.
 - La fuente va enlazada dentro de la frase ("según <a ...>la CChC</a>, ..."), nunca como palabra suelta al final del párrafo ni entre paréntesis sin contexto.
 - Normas y zonas: atribuye cada norma solo al sector que el dato nombra; no la extiendas a otros barrios.
+- Di qué mide cada cifra y su período. Los informes de stock, ventas o meses para agotar stock de las inmobiliarias (USS-Tinsa, CChC, Colliers) son de viviendas NUEVAS: nunca los presentes como casas usadas ni concluyas de ellos que una casa usada se vende rápido. No mezcles cifras de departamentos con casas.
+- Tasas, avalúos, montos exentos y contribuciones: siempre con su mes o semestre; el monto exento no es lo mismo que el tramo de tasa.
 - Los subtítulos <h3> nunca repiten el título de la sección.
 - HTML simple: p, h3, ul, ol, li, strong, table, thead, tbody, tr, th, td, a. Sin estilos ni clases.` + C.REGLAS_PROMPT
 
@@ -174,7 +178,7 @@ Arma el esquema de una guía de 3.000 a 3.500 palabras. Responde JSON con:
 "titulo" (máx. 70 caracteres, con la palabra clave), "descripcion" (meta description de 140-155 caracteres),
 "intro" (párrafo HTML <p> de 60-90 palabras que responde directo la pregunta del título, con al menos una cifra y su fuente enlazada),
 "secciones": 9 a 11 objetos {"h2": título con forma de pregunta o tema concreto, "enfoque": qué responde y qué la diferencia de las demás, "datos": índices de DATOS INVESTIGADOS que usa (2 a 5, sin repetir entre secciones cuando se pueda), "tabla": true si conviene una tabla comparativa}. Al menos una sección con tabla. La penúltima sección explica cómo trabaja CyM en ${c.nombre}; la última es "Qué hacer ahora" con pasos concretos.
-"faq": 6 objetos {"q","a"} con preguntas reales de personas; respuestas de 2-4 frases solo con datos de la lista.`, 6000)
+"faq": 6 objetos {"q","a"} con preguntas reales de personas; respuestas de 2-4 frases solo con datos de la lista, en texto plano: nombra la fuente, sin HTML ni enlaces.`, 6000)
   const titulos = esquema.secciones.map((x) => x.h2)
   if (sinRespaldo(esquema.intro, respaldo).length) console.log('    intro con cifras sin respaldo: ' + sinRespaldo(esquema.intro, respaldo).join(', '))
   let html = esquema.intro.replace(/<p\b[^>]*>[\s\S]*?<\/p>/g, (m) => (sinRespaldo(m, respaldo).length ? '' : m))
@@ -293,7 +297,7 @@ async function main() {
     const corte = chk.html.indexOf('<section id="faq-guia">')
     if (corte < 0) throw new Error('El chequeo perdió las FAQ: no se publica')
     html = chk.html.slice(0, corte).trim()
-    art.faq = [...chk.html.slice(corte).matchAll(/<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g)].map((m) => ({ q: m[1].trim(), a: m[2].trim() }))
+    art.faq = [...chk.html.slice(corte).matchAll(/<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g)].map((m) => ({ q: planoFaq(m[1]), a: planoFaq(m[2]) }))
     html = html.replace(/<(p|li|tr)\b[^>]*>[\s\S]*?<\/\1>/g, (m) => (PROHIBIDO.test(m) ? '' : m))
     art.faq = art.faq.filter((f) => !PROHIBIDO.test(f.q + ' ' + f.a))
     if (PROHIBIDO.test(html)) throw new Error('La corrección rompió una regla de CyM: no se publica.')
