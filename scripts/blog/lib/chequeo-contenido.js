@@ -128,6 +128,19 @@ function pedidoCorreccion(o, problemas) {
 function C_texto_largo(h) { return texto(h).length }
 function parse(s) { try { return JSON.parse(String(s).trim().replace(/^```json?\n?/, '').replace(/\n?```$/, '')) } catch (e) { return null } }
 
+// 1-1-2027: la lista «Fuentes» del final (título del documento + organización + año, con enlace) no es una afirmación.
+// El revisor la marcaba como fuente_vaga y el artículo no se publicaba (Blog GEO de M&P, 31-12-2026).
+function esFichaFuente(frase, html) {
+  var f = normalizar(String(frase || '').replace(/[\[\]—–|-]/g, ' ')), li = String(html || '').match(/<li[^>]*>[\s\S]*?<\/li>/gi) || []
+  for (var i = 0; i < li.length; i++) {
+    var a = li[i].match(/<a[^>]+href=["']https?:\/\/[^>]*>([\s\S]*?)<\/a>/i); if (!a) continue
+    var n = normalizar(texto(a[1]).replace(/[\[\]—–|-]/g, ' ')), t = normalizar(texto(li[i]).replace(/[\[\]—–|-]/g, ' '))
+    if (n.length < 15 || t.length - n.length > 80) continue
+    if (t.indexOf(f) >= 0 || (f.indexOf(n) >= 0 && f.length - n.length < 80)) return true
+  }
+  return false
+}
+
 async function revisar(o) {
   var llm = o.llm || llmOpenAI(o.openaiKey, o.fetch, o.modelo)
   var duros = revisarDuro(o.html)
@@ -139,6 +152,7 @@ async function revisar(o) {
     if (p.tipo === 'revisor') return true
     var f = normalizar(p.frase); if (!f) return false
     var trozo = f.length > 40 ? f.slice(0, 40) : f
+    if (/fuente|cifra|cita|estudio/i.test(p.tipo) && esFichaFuente(p.frase, o.html)) return false
     if (!(plano.indexOf(trozo) >= 0 || plano.indexOf(f.slice(-40)) >= 0)) return false
     return plausible(p)
   })
@@ -174,4 +188,4 @@ async function revisarYCorregir(o) {
   return { ok: false, html: html, problemas: problemas, intentos: intentos }
 }
 
-module.exports = { sinEscapes: sinEscapes, plausible: plausible, quitarFrases: quitarFrases, REGLAS_PROMPT: REGLAS_PROMPT, revisarDuro: revisarDuro, revisar: revisar, revisarYCorregir: revisarYCorregir, texto: texto, llmOpenAI: llmOpenAI }
+module.exports = { esFichaFuente: esFichaFuente, sinEscapes: sinEscapes, plausible: plausible, quitarFrases: quitarFrases, REGLAS_PROMPT: REGLAS_PROMPT, revisarDuro: revisarDuro, revisar: revisar, revisarYCorregir: revisarYCorregir, texto: texto, llmOpenAI: llmOpenAI }
