@@ -268,5 +268,14 @@
   "licencia": "CC0",
   "alt": "Comprar casa en La Reina: accesos, Metro y precios por sector",
   "archivo": "/home/runner/work/cym-web/cym-web/public/guias/comprar-casa-en-la-reina-accesos-metro-y-precios.jpg"
+ },
+ "guias/vender-casa-en-la-dehesa-cuanto-demora-y-como": {
+  "id": "1335afac-3aa0-4e12-bc8a-b5073029529e",
+  "consulta": "modern house",
+  "fuente": "stocksnap",
+  "url": "https://stocksnap.io/photo/solar-building-EPYDFKPLZJ",
+  "licencia": "CC0",
+  "alt": "Vender casa en La Dehesa: cuánto demora y cómo venderla rápido",
+  "archivo": "/home/runner/work/cym-web/cym-web/public/guias/vender-casa-en-la-dehesa-cuanto-demora-y-como.jpg"
  }
 }
