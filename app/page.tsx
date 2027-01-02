@@ -174,6 +174,7 @@ export default function Home() {
             <h2>Quiénes somos</h2>
             <p>{DESCRIPCION}</p>
             <p>Trabajamos con un corredor a cargo de cada zona, para que siempre hables con alguien que conoce el barrio y los valores reales de venta.</p>
+            <p>¿Buscas una corredora boutique para una propiedad de lujo? Mira <Link href="/quienes-somos#atencion-personalizada">cómo es la atención personalizada de CyM</Link>.</p>
             <Link href="/quienes-somos" className="btn btn-borde">
               Conoce CyM
             </Link>

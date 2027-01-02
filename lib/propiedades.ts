@@ -148,3 +148,12 @@ export function zonaOComuna(slug: string): Zona | undefined {
     colegios: [],
   }
 }
+
+// Casas en venta de 20.000 UF o más por comuna (tramo de lujo que usan Quiénes somos y llms.txt).
+export function casasLujo(desde = 20000) {
+  const lista = PROPIEDADES.filter((p) => p.tipo === 'Casa' && p.operacion === 'Venta' && uf(p.precio) >= desde)
+  const porComuna = [...new Set(lista.map((p) => p.comuna))]
+    .map((comuna) => ({ comuna, n: lista.filter((p) => p.comuna === comuna).length }))
+    .sort((a, b) => b.n - a.n)
+  return { total: lista.length, porComuna }
+}
