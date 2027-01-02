@@ -270,6 +270,15 @@
   "archivo": "/home/runner/work/cym-web/cym-web/public/guias/comprar-casa-en-la-reina-accesos-metro-y-precios.jpg"
  },
  "guias/vender-casa-en-la-dehesa-cuanto-demora-y-como": {
+  "id": "2b739227-2ec6-4440-99db-9f5df808d1e3",
+  "consulta": "house exterior",
+  "fuente": "stocksnap",
+  "url": "https://stocksnap.io/photo/house-home-LJ515CPAKI",
+  "licencia": "CC0",
+  "alt": "Foto ilustrativa de una casa de dos pisos con jardín delantero",
+  "archivo": "/home/runner/work/cym-web/cym-web/public/guias/vender-casa-en-la-dehesa-cuanto-demora-y-como.jpg"
+ },
+ "guias/vender-casa-en-la-dehesa-cuanto-demora-y-como#descartada": {
   "id": "1335afac-3aa0-4e12-bc8a-b5073029529e",
   "consulta": "modern house",
   "fuente": "stocksnap",
