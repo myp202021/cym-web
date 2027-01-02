@@ -21,7 +21,7 @@ async function chat(fetchBase, req) {
   if (!msgs.length || msgs[0].role !== "user") msgs.unshift({ role: "user", content: "Sigue las instrucciones." });
   system.push("Si la respuesta es JSON: JSON válido, sin texto alrededor; dentro de los textos usa comillas «» en vez de comillas dobles.");
   if (req.response_format && /json/.test(req.response_format.type || "")) system.push("Responde SOLO con JSON válido, sin texto adicional ni bloques de código.");
-  var cuerpo = { model: MODELO, max_tokens: Math.min(Math.max(req.max_tokens || req.max_completion_tokens || 8000, 4000), 32000), messages: msgs };
+  var cuerpo = { model: MODELO, max_tokens: Math.min(Math.max(req.max_tokens || req.max_completion_tokens || 8000, 8000), 32000), messages: msgs };
   if (system.length) cuerpo.system = system.join("\n\n");
   var r = await fetchBase("https://api.anthropic.com/v1/messages", {
     method: "POST",
@@ -34,7 +34,8 @@ async function chat(fetchBase, req) {
   // 10-12-2026: Claude devolvió texto vacío (wiseplan-seo, ranking): se repite 1 vez antes de seguir
   if (!texto.trim() && !req.__vacio) {
     console.log("   ⚠️ Claude devolvió texto vacío (stop_reason " + j.stop_reason + "): repito 1 vez");
-    return chat(fetchBase, Object.assign({}, req, { __vacio: true }));
+    // 2-1-2027: si se vació por largo (el razonamiento de Claude también gasta max_tokens), repetir con el mismo tope no sirve: se duplica
+    return chat(fetchBase, Object.assign({}, req, { __vacio: true, max_tokens: j.stop_reason === "max_tokens" ? Math.min(cuerpo.max_tokens * 2, 32000) : req.max_tokens }));
   }
   // Si se pidió JSON, deja solo el objeto o arreglo (Claude a veces agrega texto o bloques de código alrededor)
   var ultimo = msgs.length ? msgs[msgs.length - 1].content : "";
@@ -66,7 +67,7 @@ async function respuestas(fetchBase, req) {
     return typeof m.content === "string" ? m.content : (m.content || []).map(function (p) { return p.text || ""; }).join("\n");
   }).join("\n\n");
   var web = (req.tools || []).filter(function (t) { return /web_search/.test(t.type || ""); })[0];
-  var cuerpo = { model: MODELO, max_tokens: 8000, messages: [{ role: "user", content: entrada }] };
+  var cuerpo = { model: MODELO, max_tokens: 16000, messages: [{ role: "user", content: entrada }] };
   if (req.instructions) cuerpo.system = req.instructions;
   if (web) {
     var herr = { type: "web_search_20250305", name: "web_search", max_uses: 6 };
