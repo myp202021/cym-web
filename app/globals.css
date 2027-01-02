@@ -230,6 +230,8 @@ img { max-width: 100%; }
 .articulo a{color:#eb3d60;text-decoration:underline}
 .bajada-ficha{color:#666;margin:-4px 0 10px}
 .cifras.oscuro{color:inherit;margin:16px 0 22px}
+.cifras.oscuro li{color:#555}
+.cifras.oscuro b{color:#222}
 
 /* asistente CyM flotante (demo del agente, 10 nov 2026) */
 .wa-flotante { border: 0; cursor: pointer; }
